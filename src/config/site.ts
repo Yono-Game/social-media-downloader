@@ -1,0 +1,143 @@
+export type SiteConfig = typeof siteConfig
+
+// Canonical site URL. Driven by NEXT_PUBLIC_SITE_URL in deploys; falls back to
+// the production domain. Any trailing slash is stripped so `${siteUrl}/path`
+// never produces a double slash.
+const siteUrl = (
+  process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.socialdownloader.space'
+).replace(/\/+$/, '')
+
+export const siteConfig = {
+  name: 'Social Media Downloader',
+  shortName: 'Social Downloader',
+  /**
+   * How the site describes itself everywhere — title, meta, OG, JSON-LD.
+   *
+   * Deliberately framed around *original quality* rather than the removal of
+   * anything. A downloader that advertises stripping a platform's mark reads
+   * as a circumvention tool to a payment reviewer, and the merchant of record
+   * reads these strings during account review. The behaviour is unchanged:
+   * we save the source file a platform serves for a public post. Say that.
+   */
+  tagline:
+    'Download TikTok, X, Instagram, Facebook & YouTube videos in original quality',
+  description:
+    'Free downloader for public TikTok, X, Instagram, Facebook & YouTube posts — save HD videos, Reels & Shorts, extract MP3 audio, or grab photo carousels.',
+  url: siteUrl,
+  ogImage: `${siteUrl}/opengraph-image`,
+  ogImageAlt:
+    'Social Media Downloader — paste a TikTok, X, Instagram, Facebook, or YouTube link to save the HD video, MP3 audio, or images from a public post.',
+  locale: 'en_US',
+  foundingYear: 2024,
+  /**
+   * The one public contact address, for support, billing receipts and takedown
+   * notices alike.
+   *
+   * The owner's own inbox (owner, 2026-11-28: "direct one"). It used to be
+   * support@socialdownloader.space, which Email Routing forwarded to a
+   * different inbox (Yahoo) than the one the supporter mail is handled in.
+   * There is no merchant of record any more (supporting is arranged by email),
+   * so a free-provider address is no longer refused anywhere. The old address
+   * still forwards, so a link already out there is not lost.
+   */
+  supportEmail: 'booogado@gmail.com',
+  author: {
+    name: 'Mohamed Gado',
+    url: 'https://www.mohamedgado.com',
+    twitter: '@Sadge1996',
+    jobTitle: 'Software Engineer',
+  },
+  links: {
+    twitter: 'https://twitter.com/Sadge1996',
+    github: 'https://github.com/Vette1123/social-media-downloader',
+    portfolio: 'https://www.mohamedgado.com',
+    /** Our other site: the streaming/discovery app. Sister link, both ways. */
+    reely: 'https://www.reely.space',
+    /** The same downloader as a Telegram bot (src/lib/telegram.ts). */
+    telegram: 'https://t.me/SocialDownloaderSpaceBot',
+  },
+  twitterTag: '@Sadge1996',
+  /**
+   * Meta keywords. Google has ignored this tag since 2009, so it carries no
+   * ranking weight — but it is machine-readable text on the page a payment
+   * reviewer reads. Nothing here may describe removing a platform's mark, and
+   * nothing here may trade on another downloader's brand name.
+   */
+  keywords: [
+    // Primary intent
+    'TikTok downloader',
+    'TikTok video downloader',
+    'TikTok HD video downloader',
+    'download public TikTok videos',
+    'TikTok video saver',
+    'save TikTok videos',
+    'TikTok HD downloader',
+    'TikTok 1080p downloader',
+    'TikTok 4K downloader',
+    // Audio
+    'TikTok MP3 downloader',
+    'TikTok to MP3',
+    'TikTok audio extractor',
+    'TikTok sound downloader',
+    'extract sound from TikTok',
+    // Slideshow / images
+    'TikTok slideshow downloader',
+    'TikTok photo carousel downloader',
+    'TikTok image downloader',
+    'TikTok slideshow to ZIP',
+    'download TikTok slideshow with music',
+    // Twitter / X
+    'Twitter video downloader',
+    'Twitter/X video downloader',
+    'X video downloader',
+    'x.com video downloader',
+    'download Twitter videos',
+    'save Twitter videos',
+    'Twitter GIF downloader',
+    'Twitter HD video downloader',
+    // Instagram
+    'Instagram video downloader',
+    'Instagram reels downloader',
+    'Instagram reel downloader',
+    'download Instagram reels',
+    'Instagram photo downloader',
+    'Instagram carousel downloader',
+    'save Instagram videos',
+    'Instagram downloader no login',
+    // YouTube
+    'YouTube video downloader',
+    'YouTube downloader',
+    'YouTube Shorts downloader',
+    'download YouTube videos',
+    'YouTube to MP3',
+    'YouTube MP3 downloader',
+    'YouTube HD downloader',
+    'save YouTube videos',
+    'YouTube 1080p downloader',
+    // Facebook
+    'Facebook video downloader',
+    'Facebook reels downloader',
+    'download Facebook videos',
+    'fb video downloader',
+    'fb.watch downloader',
+    'Facebook HD video downloader',
+    'save Facebook videos',
+    'Facebook downloader no login',
+    // Generic
+    'social media downloader',
+    'free video downloader',
+    'HD video downloader',
+    'online video downloader',
+    'social video saver',
+    'MP4 downloader online',
+    'MP3 audio extractor',
+    'photo carousel downloader',
+    'tiktok downloader online',
+    'tiktok downloader free no login',
+    // Device / platform
+    'TikTok downloader mobile',
+    'TikTok downloader iPhone',
+    'TikTok downloader Android',
+    'TikTok downloader PC',
+  ],
+}

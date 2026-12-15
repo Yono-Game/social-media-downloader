@@ -1,0 +1,213 @@
+{
+  "id": "/",
+  "name": "Social Media Downloader",
+  "short_name": "Social Downloader",
+  "description": "Download public TikTok, X, Instagram, Facebook, and YouTube videos in their original quality. Extract MP3 audio and save photo carousels — free, no sign-up, in your browser.",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": [
+    "utilities",
+    "multimedia",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/favicon.svg?v=4",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/192?v=4",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/512?v=4",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/maskable?v=4",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/opengraph-image",
+      "sizes": "1200x630",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Paste a TikTok, X, Instagram, Facebook, or YouTube link to download video, audio, or slideshow images."
+    },
+    {
+      "src": "/screenshots/narrow",
+      "sizes": "720x1280",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Paste a TikTok, X, Instagram, Facebook, or YouTube link to download video, audio, or slideshow images."
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Any video downloader",
+      "short_name": "Any link",
+      "description": "Paste a link from any site and save the video, audio, or images.",
+      "url": "/video-downloader",
+      "icons": [
+        {
+          "src": "/icons/192?v=4",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "TikTok downloader",
+      "short_name": "TikTok",
+      "description": "Paste a public TikTok URL to save the video in HD.",
+      "url": "/tiktok-downloader",
+      "icons": [
+        {
+          "src": "/icons/192?v=4",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Twitter / X video downloader",
+      "short_name": "X video",
+      "description": "Save twitter.com or x.com videos in HD.",
+      "url": "/twitter-video-downloader",
+      "icons": [
+        {
+          "src": "/icons/192?v=4",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Instagram reels & photo downloader",
+      "short_name": "Instagram",
+      "description": "Download Instagram reels and photo carousels.",
+      "url": "/instagram-downloader",
+      "icons": [
+        {
+          "src": "/icons/192?v=4",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "YouTube & Shorts downloader",
+      "short_name": "YouTube",
+      "description": "Save YouTube videos and Shorts as MP4 or MP3.",
+      "url": "/youtube-downloader",
+      "icons": [
+        {
+          "src": "/icons/192?v=4",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Facebook video & reels downloader",
+      "short_name": "Facebook",
+      "description": "Download Facebook videos, watch clips, and reels.",
+      "url": "/facebook-downloader",
+      "icons": [
+        {
+          "src": "/icons/192?v=4",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Pinterest downloader",
+      "short_name": "Pinterest",
+      "description": "Save Pinterest videos and images from a public pin.",
+      "url": "/pinterest-downloader",
+      "icons": [
+        {
+          "src": "/icons/192?v=4",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Reddit video downloader",
+      "short_name": "Reddit",
+      "description": "Save Reddit videos with sound in HD.",
+      "url": "/reddit-video-downloader",
+      "icons": [
+        {
+          "src": "/icons/192?v=4",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Threads video & photo downloader",
+      "short_name": "Threads",
+      "description": "Download videos and photos from public Threads posts.",
+      "url": "/threads-video-downloader",
+      "icons": [
+        {
+          "src": "/icons/192?v=4",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Snapchat Spotlight downloader",
+      "short_name": "Snapchat",
+      "description": "Save public Snapchat Spotlight videos in HD.",
+      "url": "/snapchat-downloader",
+      "icons": [
+        {
+          "src": "/icons/192?v=4",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ],
+  "share_target": {
+    "action": "/",
+    "method": "GET",
+    "enctype": "application/x-www-form-urlencoded",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  },
+  "launch_handler": {
+    "client_mode": "navigate-existing"
+  },
+  "handle_links": "not-preferred",
+  "theme_color": "#08080a",
+  "background_color": "#08080a",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui",
+    "browser"
+  ],
+  "start_url": "/",
+  "scope": "/",
+  "orientation": "any",
+  "prefer_related_applications": false
+}

@@ -1,0 +1,236 @@
+name: Deploy to Cloudflare Workers
+
+# Push to main deploys, and once a day on schedule. Pull requests build and
+# size-check only — never deploy, so a PR can't take production down or race
+# the live Worker.
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+  # Daily rebuild so sitemap.xml is regenerated at least once a day (Bing:
+  # "sitemaps should be updated at least once a day"). Lastmod stays each
+  # page's last commit, IndexNow sends only changed URLs, and the release job
+  # runs on push only, so a quiet day republishes the same site.
+  schedule:
+    # 04:23 UTC: off the hour, clear of platform-monitor (05:41).
+    - cron: '23 4 * * *'
+
+concurrency:
+  # One deploy at a time. Queued pushes supersede each other rather than racing
+  # two `wrangler deploy` calls at the same Worker.
+  group: cloudflare-deploy-${{ github.ref }}
+  cancel-in-progress: false
+
+# Read-only by default. The release job below raises its own scope to
+# contents:write, so the deploy job — which runs build scripts off the
+# lockfile — never holds a token that can write to the repo.
+permissions:
+  contents: read
+  # Read-only: scripts/layout-changed.mjs finds the last commit the layout check passed on.
+  actions: read
+
+env:
+  # youtube-dl-exec's preinstall hard-fails when it can't find a Python
+  # interpreter. The binary is aliased away in the Worker bundle and never runs
+  # on workerd anyway, so the check is pure friction here.
+  YOUTUBE_DL_SKIP_PYTHON_CHECK: '1'
+  # NEXT_PUBLIC_* is inlined at build time, so it has to be set for `next build`
+  # — a Worker var would be read too late to affect the bundle.
+  # Override via GitHub repository variable NEXT_PUBLIC_SITE_URL for your own domain.
+  NEXT_PUBLIC_SITE_URL: ${{ vars.NEXT_PUBLIC_SITE_URL || 'https://social-media-downloader.tiktokinsta.workers.dev' }}
+  # PostHog's public project token: write-only, safe in the browser bundle.
+  NEXT_PUBLIC_POSTHOG_KEY: phc_xXRMkwEcag6BgdMj83dadkuPsyoYCGLKu7B3WF9hKU3L
+  # Stamped on every event, so an error can be traced to the deploy that made it.
+  NEXT_PUBLIC_APP_VERSION: ${{ github.sha }}
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      # Full history: sitemap lastmod is each page's last commit (src/config/build.ts).
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      # No `version:` input on purpose — package.json's `packageManager` field
+      # pins the exact pnpm release, and the action errors out if both are set.
+      - uses: pnpm/action-setup@v6
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      # No separate typecheck or lint step on purpose.
+      #
+      # `next build` type-checks the project itself (nothing sets
+      # typescript.ignoreBuildErrors), so a `tsc --noEmit` step could only ever
+      # fail where the build would already have failed — it just spent another
+      # ~30s doing it. Lint was `continue-on-error: true`, so it gated nothing
+      # and only produced output nobody read. Both belong on a developer's
+      # machine before pushing, which is where they now run — `pnpm verify`.
+      #
+      # The corollary worth knowing: the build type-checks *test* files too,
+      # which `pnpm test` does not. A type error in a `.test.ts` fails the
+      # deploy, not the test run. That is why `pnpm verify` starts with tsc.
+      # A bot's pull request has no developer machine behind it, so `pnpm verify`
+      # runs here. Pushes still rely on the build, as above.
+      - name: Verify
+        if: github.event_name == 'pull_request'
+        run: pnpm verify
+
+      # Static export into out/ (pages, images, robots, sitemap) plus the
+      # _headers file and the completeness checks in scripts/cf-postbuild.mjs.
+      - name: Build static site
+        run: pnpm cf:build
+
+      # Fails the run before deploying on either budget the Worker has to stay
+      # inside: the free plan's 3 MiB gzipped upload limit, and the bundle size
+      # that decides how much CPU a new isolate spends compiling before it can
+      # answer anything. See scripts/worker-startup.mjs for why the second one
+      # is the tighter constraint in practice. Runs on pull requests too, where
+      # nothing deploys.
+      - name: Check bundle size and isolate startup cost
+        run: |
+          pnpm exec wrangler deploy --dry-run --outdir .worker-size-check
+          pnpm cf:startup .worker-size-check
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+      # Every sitemap page must be indexable as built: title, description,
+      # self-canonical, no noindex, hreflang inside the sitemap. Runs on PRs too,
+      # so a broken head fails before it can ship.
+      - name: SEO check (build)
+        run: node scripts/seo-verify.mjs
+
+      # Skips the check below when nothing that can move a pixel changed (docs,
+      # tests, tooling) since the last commit the check PASSED on, read from this
+      # workflow's run history; the step log names the files that decided it. A
+      # manual run always checks.
+      - name: Did anything layout-relevant change?
+        id: layout
+        run: |
+          if [ "$EVENT" = "workflow_dispatch" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; echo "manual run: check"; exit 0; fi
+          node scripts/layout-changed.mjs "" "$GITHUB_SHA"
+        env:
+          EVENT: ${{ github.event_name }}
+          GITHUB_TOKEN: ${{ github.token }}
+
+      # Reloads the built home page (LTR and RTL) as a free, a returning and a
+      # supporter visitor on a throttled phone and fails on any layout shift.
+      # The full sweep is `pnpm cls --routes ...`; this is the slice that runs
+      # on a push that can affect layout (about 2.5 min).
+      - name: Layout shift check (build)
+        if: steps.layout.outputs.run == 'true'
+        run: node scripts/cls-audit.mjs --routes /,/ar --settle 3000
+
+      # Compares each built page with the one live now, before the deploy replaces it,
+      # so the ping below sends only the pages whose content changed.
+      - name: Plan IndexNow (built pages vs live)
+        if: github.event_name != 'pull_request'
+        run: node scripts/indexnow.mjs --plan .indexnow-plan.json
+
+      - name: Deploy
+        if: github.event_name != 'pull_request'
+        run: pnpm exec wrangler deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+      # Runs after the deploy is live, because it tells engines to fetch these
+      # pages now. The script swallows its own failures — a flaky search-engine
+      # endpoint must never fail a deploy.
+      - name: Ping IndexNow
+        if: github.event_name != 'pull_request'
+        run: node scripts/indexnow.mjs --submit .indexnow-plan.json
+        env:
+          # When URLs changed, the sitemap is resubmitted to Search Console and
+          # Bing Webmaster too (scripts/lib/search-engines.mjs). Absent, skipped.
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+          BING_API_KEY: ${{ secrets.BING_API_KEY }}
+
+      # The deploy is live; the edge must now serve the head we built, for every
+      # sitemap URL, with no redirect. Retries for propagation before failing.
+      - name: SEO verify (live)
+        if: github.event_name != 'pull_request'
+        run: node scripts/seo-verify.mjs --live
+
+  # The deploy is not the verification. This is: 148 assertions against the
+  # live origin — every API route, the static-asset headers that prove pages are
+  # not being served by Worker code, and an explicit look for 1101/1102, the
+  # exception and CPU-limit codes that only appear in production.
+  #
+  # After the deploy rather than before it, because there is nothing to assert
+  # against until the version is live; a failure here is a page, not a gate.
+  # No install: the script has no imports at all.
+  smoke:
+    needs: deploy
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - name: Smoke the deployment
+        run: node scripts/cf-smoke.mjs
+
+  # A public, dated record of what each deploy carried. The repo is public and
+  # the site has no version number, so without this the only way to see what a
+  # deploy changed is the commit log.
+  #
+  # Its own job for one reason: publishing needs contents:write, and widening
+  # the deploy job would hand that token to every build script it runs off the
+  # lockfile. `needs: deploy` means a release only ever describes something
+  # that actually reached production.
+  release:
+    needs: deploy
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          # Tags and full history: the notes are the commits since the previous
+          # `v*` tag, and the default shallow clone has neither.
+          fetch-depth: 0
+          # `gh release create` authenticates with GH_TOKEN and creates the tag
+          # through the API, so nothing here pushes over git.
+          persist-credentials: false
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - name: Build release notes
+        id: notes
+        run: |
+          node scripts/release-notes.mjs > release-notes.md
+          cat release-notes.md
+        env:
+          GITHUB_REPOSITORY: ${{ github.repository }}
+
+      # Skipped when the push carried nothing but docs, tests, tooling or
+      # refactors — those are counted in the notes of the next release that has
+      # something to say, rather than getting one of their own.
+      - name: Publish release
+        if: steps.notes.outputs.has_visible == 'true'
+        run: |
+          gh release create "$TAG" --title "$TAG" --notes-file release-notes.md --target "$GITHUB_SHA"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.notes.outputs.tag }}

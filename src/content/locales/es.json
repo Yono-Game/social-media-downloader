@@ -1,0 +1,1571 @@
+{
+  "copy": {
+    "nav": {
+      "home": "Inicio",
+      "breadcrumb": "Ruta de navegación",
+      "otherDownloaders": "Otros descargadores",
+      "perPlatform": "Descargadores por plataforma",
+      "currentPage": "(página actual)",
+      "allPlatforms": "← Todas las plataformas"
+    },
+    "chips": {
+      "free": "Gratis para siempre",
+      "noLoginToDownload": "Sin iniciar sesión para descargar",
+      "noLoginRequired": "Sin iniciar sesión",
+      "noLimits": "Sin límites de descarga",
+      "hd": "Calidad HD",
+      "anyLink": "Cualquier enlace público"
+    },
+    "home": {
+      "metaTitle": "Descargar videos de redes sociales en HD, gratis",
+      "metaDescription": "Descarga videos públicos de TikTok, X, Instagram, Facebook, YouTube y más. Video HD, audio MP3 y galerías de fotos, gratis y sin iniciar sesión.",
+      "heroLabels": {
+        "tiktok-downloader": "Descargar videos de TikTok",
+        "twitter-video-downloader": "Descargar videos de Twitter/X",
+        "instagram-downloader": "Descargar reels y fotos de Instagram",
+        "facebook-downloader": "Descargar videos y reels de Facebook",
+        "youtube-downloader": "Descargar YouTube y Shorts"
+      },
+      "h1Lead": "Descargar videos públicos de redes sociales,",
+      "h1Accent": "en su calidad original",
+      "intro": "Guarda el video, extrae el audio en MP3 o descarga galerías completas de imágenes de publicaciones públicas de TikTok, X, Instagram, Facebook, YouTube, Pinterest, Reddit, Threads, Snapchat, Twitch, Vimeo, Dailymotion, LinkedIn y Telegram.",
+      "featuresTitle": "Todo desde un solo enlace",
+      "featuresSub": "Un pegado, cuatro formas de guardarlo. Sin app, sin cuenta, sin instalar nada.",
+      "features": {
+        "video": {
+          "label": "Video HD",
+          "sub": "El MP4 original en calidad completa, no una grabación de pantalla: puedes avanzar y retroceder sin problema."
+        },
+        "audio": {
+          "label": "Audio MP3",
+          "sub": "Extrae la banda sonora, ideal para sonidos en tendencia."
+        },
+        "gallery": {
+          "label": "Galerías de fotos",
+          "sub": "Los carruseles llegan a resolución completa para que elijas."
+        },
+        "zip": {
+          "label": "ZIP en lote",
+          "sub": "Descarga todas las imágenes de una presentación en una sola descarga."
+        }
+      },
+      "stepsTitle": "Tres pasos, unos segundos",
+      "stepsSub": "Sin tutoriales. Sin ajustes. Pega y listo.",
+      "steps": [
+        {
+          "title": "Copia la URL de un video",
+          "sub": "TikTok, X, Instagram, YouTube o cualquier enlace público de video."
+        },
+        {
+          "title": "Pega y descarga",
+          "sub": "Resolvemos el contenido en segundos, directo en tu navegador."
+        },
+        {
+          "title": "Guárdalo",
+          "sub": "Video, MP3 o la galería completa de imágenes. Listo."
+        }
+      ],
+      "jumpTitle": "Ve a un descargador dedicado",
+      "jumpSub": "¿Prefieres una página hecha para una sola plataforma? Elige la tuya.",
+      "whyEyebrow": "Por qué funciona",
+      "seoTitle": "Descargar videos de TikTok, X, Instagram, Facebook y YouTube, gratis",
+      "seoParagraphs": [
+        "Guarda cualquier publicación pública de TikTok, Twitter/X, Instagram, Facebook o YouTube en un par de clics. Pega el enlace, previsualiza el contenido y descarga el video en calidad completa, la banda sonora original en MP3 o todas las imágenes de un carrusel de fotos.",
+        "Todo ocurre en tu navegador: sin app, sin registro y sin límite de lo que puedes guardar. Solo se puede acceder a publicaciones visibles públicamente, y eres responsable de tener los derechos de lo que descargues."
+      ],
+      "formatsEyebrow": "Formatos de enlace compatibles",
+      "faqTitle": "Preguntas frecuentes",
+      "whatsNewTitle": "Añadido recientemente",
+      "whatsNewSub": "La herramienta está en desarrollo activo. Esto es lo que cambió últimamente.",
+      "whatsNew": [
+        {
+          "date": "16 nov",
+          "title": "Un bot de Telegram",
+          "detail": "Envía un enlace a @SocialDownloaderSpaceBot y el video vuelve al chat, en tu idioma."
+        },
+        {
+          "date": "16 nov",
+          "title": "Enlaces compartidos de Threads",
+          "detail": "Los enlaces copiados desde la app de Threads se descargan, y también las publicaciones solo con fotos."
+        },
+        {
+          "date": "13 nov",
+          "title": "Primero los botones de descarga",
+          "detail": "Un resultado se abre con sus controles de descarga, y el progreso se lee en una sola línea de estado en lugar de un aviso."
+        },
+        {
+          "date": "31 oct",
+          "title": "Cada página en tu idioma",
+          "detail": "Español, portugués, indonesio y árabe (RTL) en todas las páginas y mensajes. Elige uno en el pie de página."
+        }
+      ]
+    },
+    "landing": {
+      "featuresTitle": "Con este descargador de {name} puedes",
+      "othersTitle": "Prueba también nuestros otros descargadores",
+      "othersSub": "Una herramienta por plataforma: elige la que necesites.",
+      "whyEyebrow": "Por qué funciona",
+      "seoTitle": "{brand} gratis: {tagline}",
+      "formatsEyebrow": "Formatos de URL de {name} compatibles",
+      "faqTitle": "Descargador de {name}: preguntas frecuentes",
+      "stepsTitle": "Cómo descargar vídeos de {name}"
+    },
+    "support": {
+      "compactTitle": "Este sitio es gratis y no tiene límites.",
+      "compactBody": "Mantener los servicios de resolución en marcha cuesta dinero. ${monthly} al mes cubre una parte y activa la cola por lotes.",
+      "coffee": "Apoya esto",
+      "title": "Gratis para siempre. Pero mantenerlo cuesta.",
+      "body": "Cada descarga aquí es gratis, sin cuenta y sin límites, y eso no va a cambiar. Una membresía cubre una parte de lo que cuesta mantener en marcha los servicios de resolución, y activa estas cuatro funciones para ti.",
+      "monthly": "Apoyar: ${monthly}/mes",
+      "lifetime": "O ${lifetime} una sola vez, para siempre",
+      "note": "Por ahora el apoyo se gestiona por correo. Cancela cuando quieras con un solo correo.",
+      "allBenefits": "Ver las {count} funciones",
+      "benefits": [
+        {
+          "title": "La cola por lotes",
+          "body": "Pega hasta 20 enlaces y deja que se resuelvan uno tras otro: los videos se guardan solos a medida que terminan."
+        },
+        {
+          "title": "Importar colecciones con un solo pegado",
+          "body": "Una lista de reproducción de YouTube, un subreddit o perfil de Reddit, un tablero de Pinterest o un canal de Vimeo se convierte en filas de la cola al instante, sin duplicados y con un tope por lote."
+        },
+        {
+          "title": "Velocidad de lote ajustable",
+          "body": "Usa de 1 a 3 carriles en paralelo. Rápido cuando tienes prisa; baja el ritmo cuando una fuente empieza a rechazar el tráfico."
+        },
+        {
+          "title": "Subtítulos que se recuerdan",
+          "body": "Guarda cualquier pista de subtítulos de YouTube como SRT o VTT, incluidos los generados automáticamente, y tu idioma preferido encabeza la lista la próxima vez, sincronizado con tu cuenta."
+        },
+        {
+          "title": "Resolución prioritaria",
+          "body": "Tus enlaces se consultan primero en nuestros propios servicios de resolución: sin límite de peticiones y sin compartirlos con el resto de internet."
+        },
+        {
+          "title": "Paquetes ZIP con un toque",
+          "body": "Un lote completo se reúne en un solo archivo: veinte enlaces entran, un archivo sale, en lugar de veinte descargas sueltas."
+        },
+        {
+          "title": "Guardar sin preguntar",
+          "body": "Actívalo y un enlace pegado empieza a descargarse en cuanto se resuelve. Los carruseles siguen esperando a que elijas."
+        },
+        {
+          "title": "MP3 con sus datos",
+          "body": "El audio extraído llega etiquetado, con pista, artista, álbum y portada incluidos, para que tu biblioteca de música lo archive en lugar de mostrar un nombre de archivo."
+        },
+        {
+          "title": "Ambos archivos, un toque",
+          "body": "Cuando una publicación tiene un video y una banda sonora aparte, guarda el MP4 y el MP3 juntos en lugar de resolverla dos veces."
+        },
+        {
+          "title": "Vigila tu portapapeles",
+          "body": "Copia un enlace donde quieras, vuelve a la pestaña y ya se está resolviendo. Con el ajuste anterior, el archivo ya se está guardando."
+        },
+        {
+          "title": "Nombres de archivo a tu manera",
+          "body": "Define el formato una vez ({date}, {platform}, {author}, {title}, {index}) y cada descarga llega con el nombre que usa tu biblioteca, en todos los dispositivos donde inicies sesión."
+        },
+        {
+          "title": "Sin tarjeta de patrocinador",
+          "body": "En todo el sitio, de inmediato, en cada página."
+        }
+      ]
+    },
+    "footer": {
+      "builtBy": "Creado por",
+      "portfolio": "Portafolio",
+      "privacy": "Privacidad",
+      "terms": "Términos",
+      "support": "Apoyo",
+      "languages": "Idiomas",
+      "questions": "Consultas o avisos de retirada:",
+      "disclaimer": "Solo publicaciones públicas. {site} es una herramienta independiente, sin afiliación ni respaldo de TikTok, X, Instagram, Facebook, YouTube, Pinterest, Reddit, Threads, Snapchat, Twitch, Vimeo, Dailymotion, LinkedIn ni Telegram; sus nombres y logotipos pertenecen a sus dueños e indican qué enlaces acepta esta herramienta."
+    },
+    "howTo": {
+      "homeName": "Cómo descargar un video público de TikTok, X, Instagram, Facebook o YouTube",
+      "homeDescription": "Guarda cualquier video público de TikTok, Twitter/X, Instagram, Facebook o YouTube, el audio en MP3 o una imagen de carrusel en tres pasos, sin iniciar sesión ni instalar nada.",
+      "homeSupply": "URL de una publicación de TikTok, Twitter/X, Instagram, Facebook o YouTube",
+      "homeTool": "Una URL de TikTok, Twitter/X, Instagram, Facebook o YouTube",
+      "browserTool": "Cualquier navegador web moderno",
+      "platformName": "Cómo descargar desde {name}",
+      "platformDescription": "Guarda cualquier video, foto o MP3 público de {name} en cuatro pasos, sin iniciar sesión ni instalar nada.",
+      "platformSupply": "La URL de una publicación pública de {name}",
+      "platformTool": "Una URL de publicación de {name}"
+    },
+    "legal": {
+      "shared": {
+        "back": "Volver al descargador",
+        "backArrow": "← Volver al descargador",
+        "lastUpdated": "Última actualización: {date}",
+        "translationNote": "Esta página es una traducción para tu comodidad. Si difiere de la {english}, se aplica la versión en inglés.",
+        "englishVersion": "versión en inglés"
+      },
+      "pro": {
+        "metaTitle": "Apoya Social Media Downloader",
+        "metaDescription": "Este descargador es gratis y seguirá siéndolo. Quienes apoyan reciben también cola por lotes, listas, subtítulos, ZIP y prioridad.",
+        "badge": "Apoyo",
+        "h1Lead": "Gratis para siempre.",
+        "h1Accent": "Pero mantenerlo cuesta.",
+        "intro": "Cada descarga de este sitio es gratis, sin cuenta y sin límites, y eso no va a cambiar. Una membresía cubre una parte de lo que cuesta mantener en marcha los servicios de resolución, y activa algunas funciones que te ahorran estar pendiente.",
+        "membership": "Empieza a apoyar",
+        "membershipPrice": "${monthly}/mes · ${yearly}/año",
+        "lifetime": "De por vida",
+        "lifetimePrice": "${lifetime} una sola vez · no se renueva",
+        "howItSwitches": "Cualquiera de los dos botones abre un correo para mí. Una respuesta automática enlaza el nivel de GitHub Sponsors con el que pagar, y los extras se activan para la dirección con la que inicias sesión en cuanto se completa el pago.",
+        "extrasTitle": "Quienes apoyan reciben los extras",
+        "levels": "La mensual cubre este descargador; la vitalicia cubre todos los proyectos que creo, incluidos los que aún no existen. Inicia sesión aquí con la dirección que indicaste en el correo y los extras ya estarán activos.",
+        "oneOff": "¿Iniciaste sesión con una dirección distinta de la que indicaste? Escribe a {email} y lo paso, normalmente el mismo día.",
+        "directTitle": "Y una línea directa conmigo.",
+        "directBody": "Quienes apoyan reciben mi número: escríbeme cuando quieras, sobre lo que sea. Pide una función y la construiré si se puede construir. La lista es corta, así que es una promesa real y no una frase bonita.",
+        "closing": "Todo lo anterior trata de hacer el mismo trabajo sin estar encima: una cola en lugar de un enlace a la vez, una tanda completa en un solo archivo en lugar de veinte, una lista de reproducción en lugar de veinte pegados, y descargas con el nombre que usas para ordenar tus cosas. Ninguna de estas funciones llega a nada que un visitante sin ellas no pueda descargar ya, y ninguna implica que este sitio inicie sesión en algún lugar en tu nombre. Todo lo que hoy es gratis seguirá siéndolo, apoye alguien esto o no.",
+        "tip": "Apoyar esto es una propina, no una compra: no hay factura nuestra ni política de reembolso, porque no se vende nada. Por ahora se gestiona por correo, y dejarlo cuesta un solo correo. Preguntas: {email}, las responde {author}."
+      },
+      "privacy": {
+        "metaTitle": "Política de privacidad — Social Media Downloader",
+        "metaDescription": "Cómo {site} trata tus datos: sin registro, inicio con Google solo para Pro, analíticas de uso y sin rastreo entre sitios.",
+        "title": "Política de privacidad",
+        "sections": [
+          {
+            "heading": "Si nunca inicias sesión",
+            "paragraphs": [
+              "Sin cuenta y sin registro. Tu lista de Recientes se guarda en el almacenamiento local de tu propio navegador y nunca sale del dispositivo. El uso se mide como se describe más abajo en Analíticas."
+            ]
+          },
+          {
+            "heading": "Si inicias sesión para Pro",
+            "paragraphs": [
+              "Iniciar sesión con Google crea una cuenta. Guardamos tu correo electrónico, el ID de tu cuenta de Google, tu nombre visible y el enlace a tu foto de perfil de Google, además de una lista de las sesiones (dispositivos o navegadores) que tienen la sesión iniciada. Esa lista es la que te permite cerrar la sesión de un dispositivo desde otro y la que aplica el límite de 5 dispositivos. El nombre y la foto solo se usan para mostrarte con qué cuenta has iniciado sesión. No guardamos ninguna contraseña; Google se encarga de la autenticación y nosotros nunca vemos una.",
+              "Tu nombre, tu correo y el enlace de tu foto también se guardan en el almacenamiento de tu propio navegador, para que el botón de la cuenta se muestre sin consultar a nuestro servidor en cada página. Al cerrar sesión se borra esa copia.",
+              "No guardamos direcciones IP. Eliminar tu cuenta, desde {account}, borra al instante tu registro y todas las sesiones. Los eventos de analíticas se conservan, pero nada los vincula ya contigo."
+            ]
+          },
+          {
+            "heading": "Analíticas",
+            "paragraphs": [
+              "Usamos PostHog para ver cómo se usa el sitio y para detectar y corregir errores. Esto abarca las páginas y los botones que se usan y lo que se descarga: la plataforma, el enlace, el título y el autor y, para los enlaces que no se pudieron obtener, el nombre de dominio del sitio (nunca el resto de la dirección). Una pequeña muestra de visitas se graba como reproducción de sesión, con el texto escrito oculto. Los eventos llevan un ID aleatorio, o el ID de tu cuenta si has iniciado sesión, y nunca tu nombre ni tu correo. No usa cookies. También usamos Cloudflare Web Analytics para contar las visitas a las páginas."
+            ]
+          },
+          {
+            "heading": "Enlaces de patrocinadores",
+            "paragraphs": [
+              "Después de una descarga correcta podemos mostrar tarjetas de patrocinadores. Si haces clic en una, irás al sitio de esa empresa y podemos ganar una comisión por una compra, sin costo adicional para ti. Solo vemos que se hizo un clic, informado de forma agregada por el anunciante. Nunca vendemos tus datos y no mostramos ventanas emergentes, ventanas emergentes ocultas ni redirecciones."
+            ]
+          },
+          {
+            "heading": "Pagos",
+            "paragraphs": [
+              "En este sitio no se vende nada, así que no recibimos pagos a través de él ni guardamos datos de facturación. Si apoyas el proyecto, eso se gestiona por correo, y nunca vemos los datos de tu tarjeta.",
+              "Guardamos la dirección de correo para la que se activa el apoyo, y si es mensual, anual o vitalicio, para que los extras se activen para esa dirección, incluso antes de que inicies sesión aquí. Se elimina cuando termina el apoyo; el registro vitalicio se conserva para que los extras sigan siendo tuyos. Eliminar tu cuenta no borra este registro, porque pertenece al apoyo y no a la cuenta: escribe a {email} y lo borraremos."
+            ]
+          },
+          {
+            "heading": "Manejo de los archivos",
+            "paragraphs": [
+              "Los enlaces se resuelven a petición y nada de lo que descargas se guarda en nuestros servidores. Cuando un archivo pasa por un proxy, se transmite y se descarta."
+            ]
+          },
+          {
+            "heading": "Tu portapapeles",
+            "paragraphs": [
+              "El botón Pegar lee tu portapapeles una sola vez, cuando lo pulsas. Quienes apoyan también pueden activar un ajuste que lo lee cuando vuelves a la pestaña, para que un enlace copiado en otro lugar se resuelva solo. Está desactivado salvo que lo actives, tu navegador pide permiso antes de la primera lectura y la lectura ocurre en tu navegador: si el portapapeles contiene un enlace, ese enlace se envía a nuestro servicio de resolución exactamente como si lo hubieras pegado, y si contiene cualquier otra cosa, el texto se descarta en el acto y no se envía a ninguna parte. No se lee nada mientras la pestaña está en segundo plano: los navegadores no lo permiten, y nosotros tampoco lo haríamos."
+            ]
+          },
+          {
+            "heading": "Contacto",
+            "paragraphs": [
+              "Las consultas de privacidad, o una solicitud para eliminar los datos que tenemos, van a {email}, atendido por {author}. También puedes eliminar tu cuenta y todas las sesiones tú mismo, en cualquier momento, desde {account}."
+            ]
+          }
+        ]
+      },
+      "terms": {
+        "metaTitle": "Términos del servicio — Social Media Downloader",
+        "metaDescription": "Los términos para usar {site}: servicio tal cual, tu responsabilidad sobre los derechos del contenido y lo que incluye apoyar el proyecto.",
+        "title": "Términos del servicio",
+        "notAffiliated": "no está afiliada, respaldada ni patrocinada por",
+        "sections": [
+          {
+            "heading": "Se ofrece tal cual",
+            "paragraphs": [
+              "{site} se ofrece “tal cual”, sin garantía de ningún tipo, expresa o implícita. No garantizamos el acceso ininterrumpido, que todos los enlaces se resuelvan ni que una plataforma concreta siga funcionando."
+            ]
+          },
+          {
+            "heading": "Tu responsabilidad",
+            "paragraphs": [
+              "Eres responsable de tener derecho a descargar cualquier contenido que proceses en este sitio: tus propias publicaciones, contenido que tienes permiso para guardar o material que, por lo demás, te pertenece legalmente para descargar. No alojamos ni revisamos los archivos a los que enlazas."
+            ]
+          },
+          {
+            "heading": "Sin redistribución comercial",
+            "paragraphs": [
+              "Los archivos descargados son para uso personal. No puedes revender, volver a subir con fines de lucro ni redistribuir comercialmente de otro modo contenido que no hayas creado ni licenciado."
+            ]
+          },
+          {
+            "heading": "Lo que este sitio no hará",
+            "paragraphs": [
+              "{site} solo llega a lo que ya es de acceso público. No elude DRM, no supera un muro de pago, no inicia sesión en tu nombre ni accede a cuentas privadas, publicaciones solo para suscriptores ni a nada más que una plataforma sirva únicamente a quien ha iniciado sesión. Apoyar el proyecto no cambia esto: lo que reciben quienes apoyan afecta a cómo se ponen en cola los trabajos y a cómo se empaquetan los resultados, nunca a lo que un enlace puede alcanzar.",
+              "Usar este sitio para infringir derechos de autor, o para acceder a material al que no tienes derecho, incumple estos términos. Podemos negar el servicio o cerrar una cuenta por ello."
+            ]
+          },
+          {
+            "heading": "Marcas y afiliación",
+            "paragraphs": [
+              "{site} es una herramienta independiente y {notAffiliated} TikTok, X, Instagram, Facebook, YouTube, Pinterest, Reddit, Threads, Snapchat, Twitch, Vimeo, Dailymotion, LinkedIn, Telegram ni ninguna otra plataforma mencionada en este sitio. Esos nombres y logotipos pertenecen a sus respectivos dueños y se usan solo para describir qué enlaces acepta esta herramienta."
+            ]
+          },
+          {
+            "heading": "Titulares de derechos",
+            "paragraphs": [
+              "No alojamos, almacenamos ni indexamos archivos. Los archivos se obtienen de la plataforma de origen en el momento en que los pides y nunca se guardan en nuestros servidores, así que aquí no hay nada que retirar. Si crees que este servicio se está usando para infringir tus derechos, escribe a {email} y responderemos."
+            ]
+          },
+          {
+            "heading": "Apoyar este proyecto",
+            "paragraphs": [
+              "Nada en {site} se vende a través del sitio, y el sitio nunca te cobra. Si alguna vez te cobra algo que dice ser este sitio y que no acordaste por correo con nosotros, no somos nosotros, y nos gustaría saberlo.",
+              "Puedes apoyar el proyecto de forma voluntaria por correo: con una membresía mensual o anual que dura hasta que pidas terminarla, o con un nivel vitalicio pagado una sola vez. Escribe y la respuesta te dice cómo pagar. El apoyo activa algunas comodidades para la dirección que indiques, una vez que inicies sesión aquí con esa dirección: una cola por lotes, empaquetado ZIP de una tanda, resolución prioritaria, nombres de archivo personalizados y sin tarjeta de patrocinio. Las comodidades de una membresía terminan cuando termina la membresía. Si iniciaste sesión con otra dirección, escríbenos y la pasaremos a mano.",
+              "Esas comodidades son un regalo y no un derecho adquirido. Podemos cambiarlas o retirarlas en cualquier momento y, como no vendemos nada, no hay nada que debamos reembolsar. Ninguna cambia lo que un enlace puede alcanzar; consulta lo anterior.",
+              "Si quieres revertir un pago, escribe a {email}."
+            ]
+          },
+          {
+            "heading": "Cambios en el servicio",
+            "paragraphs": [
+              "El servicio puede cambiar, limitarse o suspenderse en cualquier momento y sin previo aviso."
+            ]
+          },
+          {
+            "heading": "Contacto",
+            "paragraphs": [
+              "Las solicitudes de ayuda y los avisos de retirada van a {email}, atendido por {author}."
+            ]
+          }
+        ]
+      },
+      "account": {
+        "metaTitle": "Tu cuenta — Social Media Downloader",
+        "badge": "Cuenta",
+        "h1Lead": "Tu plan.",
+        "h1Accent": "Tú decides.",
+        "intro": "Gestiona tu suscripción, tus preferencias de descarga y los dispositivos con sesión iniciada en esta cuenta."
+      }
+    },
+    "webApp": {
+      "description": "Descargador gratuito de publicaciones públicas de TikTok, X, Instagram, Facebook y YouTube: guarda videos HD, Reels y Shorts, extrae audio MP3 o descarga carruseles de fotos.",
+      "browserRequirements": "Requiere JavaScript. Requiere HTML5.",
+      "featureList": [
+        "Descarga videos públicos de TikTok en HD",
+        "Descarga videos de Twitter/X en HD (incluidos los videos GIF)",
+        "Descarga reels, videos y fotos de Instagram",
+        "Descarga videos y Shorts de YouTube en HD",
+        "Descarga videos, clips de Watch y reels de Facebook en HD",
+        "Extrae audio MP3 de videos de TikTok y Facebook (YouTube para quienes apoyan)",
+        "Descarga presentaciones de TikTok (carruseles de fotos) con su música original",
+        "Descarga carruseles de fotos de Instagram: cada imagen por separado o en un ZIP",
+        "Previsualiza el video, el audio y las imágenes antes de descargar",
+        "Guarda las imágenes una a una o en un archivo ZIP",
+        "Funciona en escritorio, iPhone, iPad y Android, sin instalar ninguna app",
+        "Sin inicio de sesión, sin límite diario y sin registro"
+      ],
+      "dedicated": "Descargadores específicos para {platforms}"
+    }
+  },
+  "homeFaqs": [
+    {
+      "q": "¿Este descargador de videos es gratis?",
+      "a": "Sí. La herramienta es totalmente gratuita, no requiere registro ni cuenta y no tiene límite diario de descargas."
+    },
+    {
+      "q": "¿Qué calidad tienen los videos descargados?",
+      "a": "El archivo original tal como la plataforma lo ofrece para una publicación pública: hasta 1080p HD, sin recodificar y sin grabación de pantalla."
+    },
+    {
+      "q": "¿Puedo descargar carruseles de fotos y presentaciones?",
+      "a": "Sí. Pega la URL de una presentación de TikTok o de un carrusel de Instagram y la app muestra todas las imágenes más la música de fondo original, si la publicación la tiene. Descárgalas una a una, en un archivo ZIP, o guarda el audio como MP3."
+    },
+    {
+      "q": "¿Admite videos de Twitter/X?",
+      "a": "Sí. Pega cualquier URL de estado de twitter.com o x.com y la herramienta extrae el video para previsualizarlo y descargarlo, incluidos los videos GIF en HD."
+    },
+    {
+      "q": "¿Puedo descargar reels y fotos de Instagram?",
+      "a": "Sí. Pega la URL de una publicación, reel o carrusel público de Instagram (instagram.com/p/… o instagram.com/reel/…) y la herramienta extrae el video, la foto suelta o todas las imágenes de un carrusel, sin iniciar sesión. Las cuentas privadas y las historias no son compatibles."
+    },
+    {
+      "q": "¿Puedo descargar videos y Shorts de YouTube?",
+      "a": "Sí. Pega cualquier enlace youtube.com/watch?v=…, youtu.be/… o /shorts/… y la herramienta resuelve el flujo para que lo previsualices, o descargues el MP4 en HD. El MP3 de YouTube es para quienes apoyan, porque YouTube ahora oculta su audio tras un inicio de sesión. Los videos con restricción de edad, privados o solo para miembros no son compatibles."
+    },
+    {
+      "q": "¿Admite videos y reels de Facebook?",
+      "a": "Sí. Pega la URL de un video, watch o reel público de Facebook (facebook.com/…/videos/…, fb.watch/… o facebook.com/reel/…) y la herramienta extrae el flujo HD para previsualizarlo y descargarlo. Las publicaciones privadas y los videos de grupos privados no son compatibles."
+    },
+    {
+      "q": "¿Funciona en iPhone, iPad y Android?",
+      "a": "Sí. Funciona por completo en el navegador de cualquier dispositivo moderno: iPhone, iPad, teléfono o tableta Android, Mac, Windows o Linux. No hace falta instalar ninguna app."
+    },
+    {
+      "q": "¿Funciona con sitios además de las catorce plataformas?",
+      "a": "Sí: pega cualquier enlace público de video y la app intentará resolverlo. El soporte dedicado cubre TikTok, X, Instagram, Facebook, YouTube, Pinterest, Reddit, Threads, Snapchat, Twitch, Vimeo, Dailymotion, LinkedIn y Telegram; fuera de ellas, el extractor lee el contenido que publica la página, así que los enlaces de sitios de video más pequeños, blogs y medios de noticias suelen resolverse también. Los sitios que exigen iniciar sesión o esconden su contenido no se pueden descargar."
+    },
+    {
+      "q": "¿Puedo importar una lista de reproducción o colección completa de una vez?",
+      "a": "Sí. Quienes apoyan el proyecto pueden pegar en la cola por lotes una lista de reproducción de YouTube, un subreddit o página de usuario de Reddit, un tablero de Pinterest o un canal de Vimeo, y se expande automáticamente en enlaces individuales, sin duplicados y con un tope por ejecución, y luego los resuelve como una cola. La cola por lotes es uno de los extras para quienes apoyan; descargar enlaces de uno en uno sigue siendo gratis, ilimitado y sin cuenta."
+    },
+    {
+      "q": "¿Puedo guardar los subtítulos junto con un video?",
+      "a": "Las pistas de subtítulos de YouTube, incluidas las generadas automáticamente, se pueden guardar como archivos SRT o WebVTT estándar que se reproducen en VLC o se cargan en editores. Eso forma parte de los extras para quienes apoyan; las descargas de video y audio siguen siendo gratis en cualquier caso."
+    },
+    {
+      "q": "¿En qué formatos y calidades están disponibles las descargas?",
+      "a": "Los videos se descargan como MP4 en HD (normalmente 1080p cuando la fuente lo permite). El audio se entrega como MP3. Las imágenes de carruseles se guardan como JPG o PNG, una a una o en un archivo ZIP."
+    },
+    {
+      "q": "¿Guardan los videos que descargo?",
+      "a": "No. La herramienta obtiene el contenido bajo demanda y lo envía directamente a tu dispositivo. No se guarda nada en nuestros servidores y no hace falta cuenta."
+    },
+    {
+      "q": "¿Es legal descargar videos de TikTok, Twitter/X, Instagram, Facebook o YouTube?",
+      "a": "Descargar videos públicos para uso personal y no comercial suele estar permitido, pero debes respetar los derechos del creador original y las condiciones de servicio de la plataforma. No redistribuyas ni monetices contenido que no te pertenezca."
+    },
+    {
+      "q": "¿Por qué mi enlace no se procesa?",
+      "a": "Comprueba que la publicación sea pública y que la URL sea el enlace para compartir (por ejemplo tiktok.com/@user/video/..., youtu.be/... o x.com/.../status/...). Las publicaciones privadas, eliminadas, bloqueadas por región o con restricción de edad no se pueden descargar."
+    }
+  ],
+  "platforms": {
+    "video-downloader": {
+      "brandLabel": "Descargador de cualquier video",
+      "metaTitle": "Descargar videos de cualquier web: MP4 HD y MP3",
+      "metaDescription": "Pega un enlace de cualquier sitio y guarda el video en HD, extrae el audio en MP3 o el contenido incrustado: gratis, sin iniciar sesión ni instalar nada.",
+      "h1": "Descargar videos de cualquier web: pega el enlace",
+      "tagline": "Un solo campo para todos los sitios: obtén el video, el audio o las imágenes de cualquier enlace público.",
+      "intro": "Pega cualquier enlace público de video, de las catorce plataformas dedicadas o de cualquier otro sitio. El extractor lee lo que publica la propia página (og:video, JSON-LD, configuraciones del reproductor, archivos directos) y comprueba que sirva contenido real antes de ofrecértelo, así que lo que obtienes es un archivo que se reproduce y no una página de error renombrada como .mp4. Si una página ofrece su video al público, normalmente se puede resolver. Sin iniciar sesión y sin instalar nada.",
+      "cards": [
+        {
+          "title": "🌐 Más allá de las catorce grandes",
+          "body": "Sitios de video pequeños, blogs, medios de noticias, foros: si la página publica su contenido, el extractor genérico encuentra la mejor versión y te entrega el archivo."
+        },
+        {
+          "title": "🛡️ Verificado antes de ofrecerse",
+          "body": "Cada URL obtenida se comprueba primero: debe servir bytes de video reales, no una página de error en HTML. Lo que llega a tu carpeta de descargas se reproduce."
+        },
+        {
+          "title": "🎵 MP3 de cualquier enlace resuelto",
+          "body": "Donde se resuelva el video, la banda sonora viene incluida: extrae el audio en MP3 incluso en plataformas sin descargador dedicado."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "¿Funciona con cualquier sitio web?",
+          "a": "Funciona donde la página sirva su contenido de forma pública. El soporte dedicado cubre TikTok, X, Instagram, Facebook, YouTube, Pinterest, Reddit, Threads, Snapchat, Twitch, Vimeo, Dailymotion, LinkedIn y Telegram; fuera de ellas, el extractor lee lo que publica la página, lo que resuelve la mayoría de los sitios de video más pequeños, blogs y páginas de noticias."
+        },
+        {
+          "q": "¿Y si un sitio bloquea el acceso automatizado?",
+          "a": "Algunos sitios muestran una página de bloqueo en lugar del contenido real a las IP de centros de datos. Esos enlaces se reintentan desde una dirección a la que el sitio sí responde (una página de inserción o de reproductor suele seguir abierta cuando la de visualización no) y, si ninguna funciona, el error indica que el sitio nos bloqueó en lugar de adivinar otra causa."
+        },
+        {
+          "q": "¿Puedo descargar de sitios que exigen iniciar sesión?",
+          "a": "No. Solo se puede acceder a lo que ya ve un visitante sin sesión: las cuentas privadas, los muros de pago y las transmisiones con DRM quedan fuera por diseño."
+        },
+        {
+          "q": "¿Cómo consigo la mejor calidad de un sitio cualquiera?",
+          "a": "Deja la calidad en HD. Cuando una página ofrece varias versiones, el extractor las ordena por resolución y elige la más alta verificada, en lugar de fiarse de la primera URL que aparezca."
+        },
+        {
+          "q": "¿Por qué falló mi enlace?",
+          "a": "Los tres motivos habituales: el contenido exige iniciar sesión, la página nunca expone un archivo directo (se emite con un reproductor ofuscado) o el sitio bloquea por completo las descargas automatizadas. El mensaje de error te dice cuál fue."
+        }
+      ],
+      "featureList": [
+        "Descarga videos de cualquier página web pública, no solo de las grandes plataformas",
+        "Lee og:video, contentUrl de JSON-LD, fuentes de <video> y configuraciones de reproductor",
+        "Ordena varias versiones por resolución y elige la mejor verificada",
+        "Extracción de MP3 en todos los enlaces que se resuelven como video",
+        "Recetas específicas por sitio que leen una página de inserción cuando la de visualización está bloqueada"
+      ],
+      "steps": [
+        {
+          "name": "Copia el enlace del vídeo",
+          "text": "Abre la página que tiene el vídeo. Copia su dirección de la barra del navegador, o usa el botón Compartir de ese sitio si lo tiene."
+        },
+        {
+          "name": "Pégalo en la caja",
+          "text": "Pega el enlace en la caja de la parte superior de esta página. La herramienta lo lee y muestra una vista previa."
+        },
+        {
+          "name": "Elige calidad o formato",
+          "text": "Revisa la vista previa y elige la calidad o el formato disponible."
+        },
+        {
+          "name": "Guarda el archivo",
+          "text": "Guárdalo. Si la página no tiene un vídeo público, la herramienta lo dice en lugar de darte un archivo roto."
+        }
+      ]
+    },
+    "tiktok-downloader": {
+      "brandLabel": "Descargador de videos de TikTok",
+      "metaTitle": "Descargar videos de TikTok: MP4 HD, MP3 y presentaciones",
+      "metaDescription": "Descarga videos públicos de TikTok en HD, extrae la banda sonora en MP3 o guarda todas las imágenes de un carrusel de fotos: gratis, sin iniciar sesión ni app.",
+      "h1": "Descargar videos de TikTok: HD, MP3 y presentaciones",
+      "tagline": "Guarda videos de TikTok en 1080p, extrae audio MP3 y descarga carruseles de fotos con su música original.",
+      "intro": "Pega cualquier enlace público de tiktok.com o vm.tiktok.com para descargar el video en su calidad original, sacar la banda sonora como MP3 o guardar todas las imágenes de un carrusel de fotos de TikTok, una a una o en un solo ZIP. Todo ocurre en tu navegador, sin app que instalar y sin registro.",
+      "cards": [
+        {
+          "title": "🎬 Video HD, calidad original",
+          "body": "Obtén clips públicos de TikTok en su calidad original de 1080p: el MP4 real, no una grabación de pantalla, para que se vea nítido al archivarlo o volver a verlo."
+        },
+        {
+          "title": "🎵 MP3 de cualquier TikTok",
+          "body": "Saca la banda sonora de cualquier video o presentación como MP3. ¿Un sonido en tendencia? Consíguelo en segundos sin grabar la pantalla."
+        },
+        {
+          "title": "🖼️ Carruseles de fotos",
+          "body": "Las presentaciones de TikTok llegan como una galería completa. Previsualiza cada imagen, elige tus favoritas y guárdalas una a una o en un ZIP, con la música original incluida."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "¿El video de TikTok descargado lleva marca de agua?",
+          "a": "Esta app no añade ninguna marca de agua ni logotipo. Guarda el archivo que TikTok sirve para la publicación pública, sin recodificarlo, y no promete quitar lo que TikTok haya dibujado sobre el video."
+        },
+        {
+          "q": "¿Qué calidad tienen los videos de TikTok descargados?",
+          "a": "El archivo original que TikTok ofrece para una publicación pública: hasta 1080p HD, sin recodificar y sin grabación de pantalla."
+        },
+        {
+          "q": "¿Puedo descargar un carrusel de fotos de TikTok (presentación)?",
+          "a": "Sí. Pega la URL de la presentación y la app lista todas las imágenes, la pista de fondo y, cuando TikTok la ofrece, el video renderizado de la presentación, para que consigas las fotos, el MP3 o el MP4 en un solo flujo."
+        },
+        {
+          "q": "¿Cómo extraigo el audio MP3 de un video de TikTok?",
+          "a": "Pega la URL de TikTok, haz clic en Descargar y usa el botón Extraer audio. El MP3 llega directo a tu dispositivo, sin grabar la pantalla."
+        },
+        {
+          "q": "¿Por qué mi enlace de TikTok no se procesa?",
+          "a": "Comprueba que la publicación sea pública y que la URL sea el enlace para compartir (tiktok.com/@user/video/… o vm.tiktok.com/…). Las publicaciones privadas, eliminadas, bloqueadas por región o con restricción de edad no se pueden descargar."
+        }
+      ],
+      "featureList": [
+        "Descarga videos públicos de TikTok en su calidad HD original",
+        "Extrae audio MP3 de cualquier video o presentación de TikTok",
+        "Guarda carruseles de fotos de TikTok, una a una o en un ZIP",
+        "Previsualiza el video y el audio antes de descargar",
+        "Sin iniciar sesión, sin instalar apps y sin límite diario de descargas"
+      ],
+      "steps": [
+        {
+          "name": "Copia el enlace de TikTok",
+          "text": "Abre el vídeo en TikTok, toca la flecha de Compartir y luego Copiar enlace. El enlace se parece a tiktok.com/@user/video/… o vm.tiktok.com/…."
+        },
+        {
+          "name": "Pégalo en la caja",
+          "text": "Pega el enlace de TikTok en la caja de la parte superior de esta página. La herramienta lo lee y muestra una vista previa."
+        },
+        {
+          "name": "Elige calidad o formato",
+          "text": "Revisa la vista previa y elige la calidad, o el MP3 si solo quieres el sonido."
+        },
+        {
+          "name": "Guarda el archivo",
+          "text": "Guárdalo en tu móvil u ordenador. No hace falta iniciar sesión ni instalar nada."
+        }
+      ]
+    },
+    "twitter-video-downloader": {
+      "brandLabel": "Descargador de videos de Twitter/X",
+      "metaTitle": "Descargar videos de Twitter / X: videos HD y GIF",
+      "metaDescription": "Guarda cualquier video de Twitter o X en HD, incluidos GIF y publicaciones largas. Pega una URL de twitter.com o x.com y descarga el MP4, sin iniciar sesión.",
+      "h1": "Descargar videos de Twitter / X: MP4 HD y GIF",
+      "tagline": "Guarda videos de Twitter, clips de X y tuits con GIF como MP4 en su calidad original.",
+      "intro": "Pega cualquier URL de estado de twitter.com o x.com y la herramienta obtiene el contenido de fondo (video HD, GIF o un hilo con varios archivos adjuntos) para que lo previsualices y descargues el MP4 directo a tu dispositivo. Sin iniciar sesión, sin extensiones y sin instalar nada.",
+      "cards": [
+        {
+          "title": "🎬 Descargas MP4 en HD",
+          "body": "Consigue la mayor tasa de bits disponible de cualquier video de un tuit, incluidas publicaciones largas y clips de cuentas con X Premium."
+        },
+        {
+          "title": "🌀 Tuits con GIF → MP4",
+          "body": "Los «GIF» de Twitter son en realidad MP4 H.264. La herramienta los extrae como un MP4 limpio que puedes reproducir, editar o convertir."
+        },
+        {
+          "title": "🔁 twitter.com y x.com",
+          "body": "Se admiten tanto las URL antiguas de twitter.com como las nuevas de x.com. Pega cualquiera: lo que importa es el ID del estado."
+        },
+        {
+          "title": "🖼️ Varios vídeos o fotos en una publicación",
+          "body": "Una publicación con más de un adjunto lista cada vídeo y cada foto en el orden en que X los muestra, y eliges cuáles guardar."
+        },
+        {
+          "title": "🎵 Solo el sonido como MP3",
+          "body": "Cambia el formato junto al cuadro de pegado a MP3 y el sonido del vídeo de la publicación se guarda como archivo de audio, para un clip que solo quieres escuchar."
+        },
+        {
+          "title": "📱 Enlaces de la app de X",
+          "body": "En la app de X, toca el icono de compartir bajo la publicación y luego Copiar enlace. Ese enlace de x.com funciona tal cual, y también un enlace corto t.co. El enlace de un perfil no es una publicación, y la herramienta pide el enlace de la publicación."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "¿Qué enlaces de Twitter y X funcionan?",
+          "a": "x.com/usuario/status/…, twitter.com/usuario/status/…, x.com/i/web/status/… y los enlaces cortos t.co. Ambos dominios abren la misma publicación. X no tiene una sección aparte de reels o vídeos: un vídeo es una publicación normal, así que se pega su enlace status. El enlace de un perfil como x.com/nombre no es una publicación."
+        },
+        {
+          "q": "¿Puedo descargar un GIF de Twitter como video?",
+          "a": "Sí. Los GIF de Twitter se almacenan como MP4 H.264; la herramienta los descarga como archivos MP4 limpios en su calidad original."
+        },
+        {
+          "q": "¿Puedo descargar vídeos de Twitter en HD?",
+          "a": "Sí. Obtienes el archivo de vídeo que X sirve para la publicación, tal cual y sin recodificar, así que un clip subido en HD llega en HD. La herramienta no añade marca de agua. Un clip de baja calidad sigue siéndolo, porque el archivo es el que subió el autor."
+        },
+        {
+          "q": "¿Puedo guardar una publicación con varios vídeos o fotos?",
+          "a": "Sí. Una publicación con más de un adjunto lista cada vídeo y cada foto, y guardas los que quieras. Una publicación solo de texto no tiene contenido multimedia, y la herramienta lo indica."
+        },
+        {
+          "q": "¿Necesito iniciar sesión, y por qué falla mi enlace?",
+          "a": "No hace falta iniciar sesión, seguir la cuenta ni usar una clave de API. La herramienta lee lo que ve un visitante sin sesión. Una cuenta protegida se indica como privada, una publicación eliminada o suspendida como no encontrada, y una solo de texto como sin vídeo ni imagen."
+        }
+      ],
+      "featureList": [
+        "Descarga videos de Twitter y X en HD",
+        "Guarda tuits con GIF como archivos MP4 limpios",
+        "Funciona con URL de twitter.com y x.com",
+        "Sin iniciar sesión, sin clave de API de Twitter y sin instalar nada",
+        "Previsualiza el video antes de descargar"
+      ],
+      "steps": [
+        {
+          "name": "Copia el enlace de X",
+          "text": "Abre la publicación en X, toca el icono de compartir debajo y luego Copiar enlace. El enlace se parece a x.com/user/status/…."
+        },
+        {
+          "name": "Pégalo en la caja",
+          "text": "Pega el enlace de X en la caja de la parte superior de esta página. La herramienta lo lee y muestra una vista previa."
+        },
+        {
+          "name": "Elige calidad o formato",
+          "text": "Revisa la vista previa y elige la calidad que quieras."
+        },
+        {
+          "name": "Guarda el archivo",
+          "text": "Guárdalo en tu móvil u ordenador. No hace falta iniciar sesión ni instalar nada."
+        }
+      ]
+    },
+    "instagram-downloader": {
+      "brandLabel": "Descargador de reels y fotos de Instagram",
+      "metaTitle": "Descargar reels y fotos de Instagram: gratis, sin login",
+      "metaDescription": "Descarga reels de Instagram en HD, guarda fotos sueltas o todas las imágenes de un carrusel, sin iniciar sesión ni instalar apps. Gratis y sin límite diario.",
+      "h1": "Descargar reels y fotos de Instagram: gratis, sin iniciar sesión",
+      "tagline": "Guarda reels, fotos y carruseles de Instagram en su resolución original.",
+      "intro": "Pega una URL pública de Instagram (un reel, una foto suelta o un carrusel) y la herramienta extrae el contenido en su resolución original. Los carruseles devuelven cada imagen por separado para que elijas las que quieras o las guardes todas en un ZIP. No hace falta iniciar sesión en Instagram.",
+      "cards": [
+        {
+          "title": "🎬 Reels en HD",
+          "body": "Guarda reels públicos de Instagram en su resolución de origen completa (vertical, cuadrado o apaisado) como el MP4 original, sin recodificar."
+        },
+        {
+          "title": "🖼️ Fotos sueltas",
+          "body": "Las publicaciones de fotos públicas de Instagram llegan a tamaño completo, sin la compresión de las miniaturas y sin necesidad de capturas de pantalla."
+        },
+        {
+          "title": "🗂️ Carruseles de fotos",
+          "body": "Los carruseles llegan como una galería. Elige las imágenes que quieras y guárdalas una a una, o descarga el conjunto completo en un ZIP."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "¿Puedo descargar reels de Instagram en HD?",
+          "a": "Sí: los reels se guardan en su resolución de origen y se conserva la proporción original."
+        },
+        {
+          "q": "¿Funciona con carruseles de fotos de Instagram?",
+          "a": "Sí. Pega una URL /p/ con varias fotos y cada imagen aparece por separado: descárgalas todas en un ZIP o solo las que quieras."
+        },
+        {
+          "q": "¿Necesito iniciar sesión en Instagram?",
+          "a": "No. La herramienta solo accede a publicaciones visibles públicamente. Las cuentas privadas, las historias y los mensajes directos quedan fuera."
+        },
+        {
+          "q": "¿Puedo descargar historias de Instagram?",
+          "a": "No. Las historias quedan fuera: solo se admiten publicaciones públicas del feed, reels, IGTV y carruseles."
+        },
+        {
+          "q": "¿Instagram ve quién descargó una publicación?",
+          "a": "No. No existe ninguna señal de «descargado por» que se muestre a los creadores. Dicho esto, respeta al creador original y las condiciones de Instagram si reutilizas el contenido."
+        }
+      ],
+      "featureList": [
+        "Descarga reels de Instagram en HD",
+        "Guarda fotos sueltas de Instagram a resolución completa",
+        "Saca todas las imágenes de un carrusel, una a una o en ZIP",
+        "Sin necesidad de iniciar sesión en Instagram",
+        "Solo publicaciones públicas: no se admiten cuentas privadas ni historias"
+      ],
+      "steps": [
+        {
+          "name": "Copia el enlace de Instagram",
+          "text": "Abre el reel o la publicación en Instagram, toca el icono del avión de papel y luego Copiar enlace. En un ordenador, copia la dirección de la barra del navegador. Se parece a instagram.com/reel/… o instagram.com/p/…."
+        },
+        {
+          "name": "Pégalo en la caja",
+          "text": "Pega el enlace de Instagram en la caja de la parte superior de esta página. La herramienta lo lee y muestra una vista previa."
+        },
+        {
+          "name": "Elige calidad o formato",
+          "text": "Revisa la vista previa. En un carrusel, elige imágenes sueltas o guárdalas todas en un ZIP. En un reel, elige la calidad."
+        },
+        {
+          "name": "Guarda el archivo",
+          "text": "Guárdalo en tu móvil u ordenador. No hace falta iniciar sesión ni instalar nada."
+        }
+      ]
+    },
+    "youtube-downloader": {
+      "brandLabel": "Descargador de YouTube y Shorts",
+      "metaTitle": "Descargar videos de YouTube y Shorts: MP4 HD y MP3",
+      "metaDescription": "Descarga videos y Shorts de YouTube en HD como MP4, o extrae el audio como MP3. Pega enlaces de youtube.com/watch, youtu.be o /shorts/, sin instalar nada.",
+      "h1": "Descargar videos de YouTube y Shorts: MP4 HD y MP3",
+      "tagline": "Guarda videos y Shorts de YouTube como MP4 HD o extrae audio MP3 limpio.",
+      "intro": "Pega cualquier enlace youtube.com/watch?v=…, youtu.be/… o /shorts/…. La herramienta resuelve el flujo para que lo previsualices, guardes el MP4 en HD o saques la banda sonora como MP3, útil para podcasts, clases o audios en tendencia. Los videos con restricción de edad, privados o solo para miembros no son compatibles.",
+      "cards": [
+        {
+          "title": "🎬 Video MP4 en HD",
+          "body": "Consigue la mayor calidad MP4 disponible, hasta 1080p cuando la fuente lo permite, sin extensión de navegador ni app instalada."
+        },
+        {
+          "title": "🎵 Extracción de audio MP3",
+          "body": "Saca solo la banda sonora como un MP3 limpio, para música, clases y podcasts. En YouTube es para quienes apoyan, porque ahora oculta su audio tras un inicio de sesión."
+        },
+        {
+          "title": "⚡ Listo para Shorts",
+          "body": "Los Shorts verticales de YouTube (/shorts/…) son ciudadanos de primera: se guardan en su proporción nativa 9:16 y a la resolución de origen."
+        },
+        {
+          "title": "📚 Listas de reproducción completas, un solo pegado",
+          "body": "Quienes apoyan el proyecto pueden pegar un enlace playlist?list=… y se expande automáticamente en videos individuales, sin duplicados y en cola por orden."
+        },
+        {
+          "title": "🔗 Todas las formas de enlace de YouTube",
+          "body": "Funcionan los enlaces youtube.com/watch?v=…, youtu.be/…, youtube.com/shorts/…, /embed/ y /live/, y las versiones m. y music. de los enlaces watch. El enlace de un canal o de un perfil no es un vídeo, y la herramienta lo indica."
+        },
+        {
+          "title": "📲 Compartir, copiar enlace y pegar",
+          "body": "En la app de YouTube toca Compartir bajo un vídeo o un Short, luego Copiar enlace, y pégalo arriba. Funciona en el navegador del iPhone, Android y ordenadores, sin instalar ninguna app."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "¿Puedo descargar Shorts de YouTube?",
+          "a": "Sí. Pega cualquier enlace youtube.com/shorts/…, o el enlace youtu.be/… que copia el botón Compartir, y la herramienta resuelve el flujo para que lo previsualices y guardes el MP4. Los Shorts son la versión de reels de YouTube y conservan su formato vertical."
+        },
+        {
+          "q": "¿Cómo descargo un Short de YouTube como MP3 o audio?",
+          "a": "Pega el enlace del Short y cambia el formato a MP3. El MP3 de YouTube es una función para quienes apoyan el proyecto, porque YouTube mantiene su audio tras un inicio de sesión. Guardar el Short como vídeo sigue siendo gratis."
+        },
+        {
+          "q": "¿Qué enlaces de YouTube funcionan?",
+          "a": "Enlaces youtube.com/watch?v=…, youtu.be/…, youtube.com/shorts/…, /embed/ y /live/, incluidas las versiones m. y music. El enlace de una lista de reproducción se expande en una fila por vídeo para quienes apoyan el proyecto. El enlace de un canal o de un perfil no es un vídeo, así que pega el enlace de un solo vídeo."
+        },
+        {
+          "q": "¿Cuál es la calidad máxima?",
+          "a": "Hasta MP4 1080p cuando la fuente lo permite. Algunos videos llegan como máximo a 720p según la subida original."
+        },
+        {
+          "q": "¿Por qué algunos vídeos no se pueden guardar?",
+          "a": "Los vídeos con restricción de edad, privados, solo para miembros o bloqueados por región no se pueden obtener. Cuando YouTube restringe la extracción gratuita de un vídeo, la herramienta recurre a una vista previa incrustada para que aún puedas verlo."
+        }
+      ],
+      "featureList": [
+        "Descarga videos de YouTube como MP4 HD",
+        "Guarda Shorts de YouTube en su formato vertical nativo",
+        "Extrae audio MP3 de cualquier video",
+        "Previsualiza antes de descargar",
+        "Sin extensión de navegador y sin instalar nada"
+      ],
+      "steps": [
+        {
+          "name": "Copia el enlace de YouTube",
+          "text": "Abre el vídeo o el Short en YouTube, toca Compartir debajo y luego Copiar. El enlace se parece a youtu.be/… o youtube.com/shorts/…."
+        },
+        {
+          "name": "Pégalo en la caja",
+          "text": "Pega el enlace de YouTube en la caja de la parte superior de esta página. La herramienta lo lee y muestra una vista previa."
+        },
+        {
+          "name": "Elige calidad o formato",
+          "text": "Revisa la vista previa y elige la calidad, o el MP3 si solo quieres el sonido."
+        },
+        {
+          "name": "Guarda el archivo",
+          "text": "Guárdalo en tu móvil u ordenador. No hace falta iniciar sesión ni instalar nada."
+        }
+      ]
+    },
+    "facebook-downloader": {
+      "brandLabel": "Descargador de videos y reels de Facebook",
+      "metaTitle": "Descargar reels y videos de Facebook online, HD",
+      "metaDescription": "Descarga reels y videos públicos de Facebook online, en HD. Pega el enlace de facebook.com, fb.watch o /reel/: gratis, sin login ni extensión.",
+      "h1": "Descargar reels de Facebook y videos online en HD",
+      "tagline": "Descarga videos, clips de Watch y reels de Facebook en HD directo a tu dispositivo.",
+      "intro": "Descarga reels de Facebook y videos públicos online: pega la URL (facebook.com/…/videos/…, fb.watch/… o facebook.com/reel/…) y la herramienta extrae el flujo HD para previsualizarlo y guardarlo. Sin iniciar sesión, sin extensión y sin app. Las publicaciones privadas y los videos de grupos privados no se pueden descargar.",
+      "cards": [
+        {
+          "title": "🎬 Video HD y clips de Watch",
+          "body": "Los videos públicos de Facebook y los clips de Watch llegan en la resolución de origen con la que se subieron, normalmente 720p o 1080p."
+        },
+        {
+          "title": "🎞️ Reels en vertical nativo",
+          "body": "Los Reels de Facebook se guardan en su formato vertical nativo 9:16, listos para volver a compartir o archivar."
+        },
+        {
+          "title": "🔗 Enlaces cortos fb.watch",
+          "body": "Las URL cortas fb.watch funcionan igual que las completas de facebook.com: la herramienta convierte el enlace corto en el video original automáticamente."
+        },
+        {
+          "title": "👥 Publicaciones públicas de páginas y grupos",
+          "body": "Un video dentro de una publicación pública (facebook.com/<página>/posts/… o una publicación de un grupo público) se resuelve igual que un enlace directo al video. Las publicaciones que exigen iniciar sesión o ser miembro no se pueden leer."
+        },
+        {
+          "title": "📎 Enlaces para compartir de la app",
+          "body": "Los enlaces facebook.com/share/… que copia el menú Compartir para videos, reels y publicaciones se siguen automáticamente hasta el video real, así que puedes pegar lo que te da la app."
+        },
+        {
+          "title": "🖼️ También publicaciones con fotos",
+          "body": "Un enlace facebook.com/photo o una publicación de foto se resuelve en la imagen, así que una sola caja sirve para un video, un reel o una foto."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "¿Cómo descargo un reel de Facebook en Android o iPhone?",
+          "a": "Abre el reel, toca Compartir y luego Copiar enlace. Abre esta página en el navegador del móvil, pega el enlace y guarda el archivo. No hay que instalar nada. El reel conserva su formato vertical 9:16 original."
+        },
+        {
+          "q": "¿Puedo descargar videos de Facebook Watch, páginas y grupos?",
+          "a": "Sí, siempre que sean públicos. Los clips de Watch (facebook.com/watch/?v=…), los videos de páginas y los videos dentro de publicaciones públicas o de grupos públicos se resuelven. Si hay que iniciar sesión o unirse al grupo para verlo, la herramienta no puede leerlo."
+        },
+        {
+          "q": "¿Puedo descargar un video privado de Facebook, de un grupo privado o una historia?",
+          "a": "No. La herramienta abre la publicación como lo haría un visitante sin sesión, así que los videos privados, los de grupos privados y las historias de Facebook (que solo se muestran a una cuenta con sesión iniciada) fallan con un mensaje claro. Nunca te pide tu contraseña de Facebook."
+        },
+        {
+          "q": "¿Qué enlaces de Facebook funcionan?",
+          "a": "Funcionan facebook.com/…/videos/…, fb.watch/…, facebook.com/reel/…, facebook.com/watch/?v=…, los enlaces facebook.com/share/… y los enlaces de publicaciones públicas. Pega el que te dé el menú Compartir."
+        },
+        {
+          "q": "¿Añade marca de agua y se entera quien lo publicó?",
+          "a": "La herramienta no añade marca de agua ni logo: guardas el archivo que Facebook sirve para el video. No existe un aviso de «descargado por», así que quien lo publicó no se entera. Respeta al creador y los términos de Facebook al reutilizar su contenido."
+        }
+      ],
+      "featureList": [
+        "Descarga videos de Facebook en HD",
+        "Guarda Reels de Facebook en formato vertical nativo",
+        "Funciona con enlaces cortos fb.watch",
+        "Solo publicaciones públicas: sin iniciar sesión y sin extensión",
+        "Previsualiza el video antes de descargar"
+      ],
+      "steps": [
+        {
+          "name": "Copia el enlace de Facebook",
+          "text": "Abre el vídeo o reel público en Facebook, toca Compartir y luego Copiar enlace. El enlace se parece a fb.watch/… o facebook.com/reel/…."
+        },
+        {
+          "name": "Pégalo en la caja",
+          "text": "Pega el enlace de Facebook en la caja de la parte superior de esta página. La herramienta lo lee y muestra una vista previa."
+        },
+        {
+          "name": "Elige calidad o formato",
+          "text": "Revisa la vista previa y elige la calidad, o el MP3 si solo quieres el sonido."
+        },
+        {
+          "name": "Guarda el archivo",
+          "text": "Guárdalo en tu móvil u ordenador. No hace falta iniciar sesión ni instalar nada."
+        }
+      ]
+    },
+    "pinterest-downloader": {
+      "brandLabel": "Descargador de videos e imágenes de Pinterest",
+      "metaTitle": "Descargar videos e imágenes de Pinterest, sin login",
+      "metaDescription": "Descarga videos e imágenes de pines de Pinterest en calidad completa. Pega un enlace pinterest.com/pin/ o pin.it y guárdalo: gratis, sin login ni app.",
+      "h1": "Descargar videos e imágenes de Pinterest: gratis, sin iniciar sesión",
+      "tagline": "Guarda pines de video e imágenes de Pinterest en resolución completa directo a tu dispositivo.",
+      "intro": "Pega cualquier enlace pinterest.com/pin/… o pin.it/… y la herramienta obtiene el contenido de fondo (un video de pin de ideas o una imagen a tamaño completo) para que lo previsualices y lo descargues directamente. Sin iniciar sesión en Pinterest, sin extensión de navegador y sin instalar nada. Los tableros privados y los pines secretos no se pueden descargar.",
+      "cards": [
+        {
+          "title": "🎬 Pines de video en HD",
+          "body": "Los videos de pines de ideas de Pinterest se guardan en su calidad de origen como un MP4 limpio, sin grabación de pantalla ni recodificación."
+        },
+        {
+          "title": "🖼️ Imágenes en resolución completa",
+          "body": "Los pines de imagen se descargan a tamaño completo, no en la miniatura comprimida que muestra la app: ideales para tableros de inspiración y referencias."
+        },
+        {
+          "title": "🔗 Enlaces cortos pin.it",
+          "body": "Las URL cortas pin.it funcionan igual que los enlaces completos de pinterest.com: la herramienta convierte el enlace corto en el pin original automáticamente."
+        },
+        {
+          "title": "📚 Descarga un tablero completo",
+          "body": "El enlace de un tablero se expande en sus pines a través del feed público del tablero: cada pin se convierte en una fila que puedes resolver en una sola ejecución."
+        },
+        {
+          "title": "🎞️ Pines de video, de ideas y de imagen",
+          "body": "Un pin de video se guarda como el archivo MP4 más grande que ofrece Pinterest. Un pin de ideas guarda su primer video. Un pin que es solo una imagen guarda la imagen original."
+        },
+        {
+          "title": "🧼 Sin marca de agua ni logo añadidos",
+          "body": "El archivo es el que Pinterest sirve para ese pin. Esta herramienta no le estampa nada y no lo recodifica, así que la imagen o el video guardado queda limpio para tu carpeta de referencias o tu tablero de inspiración."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "¿Puedo descargar videos, pines de ideas y reels de Pinterest?",
+          "a": "Sí. Pega el enlace del pin y la herramienta resuelve el MP4 para que lo previsualices y lo guardes. Pinterest no tiene un enlace de reel aparte: sus videos verticales cortos son pines de video y pines de ideas, y cada uno tiene un enlace de pin normal que funciona aquí."
+        },
+        {
+          "q": "¿Cómo descargo imágenes de Pinterest sin aplicaciones?",
+          "a": "Abre el pin, toca Compartir, Copiar enlace, pégalo en la caja de esta página y guarda la imagen. Funciona en cualquier navegador de móvil o de escritorio, sin app, sin extensión y sin cuenta de Pinterest. El archivo es la imagen original a tamaño completo, no la vista previa comprimida que se ve en el feed."
+        },
+        {
+          "q": "¿Qué enlaces de Pinterest funcionan? ¿Y los de pin.it?",
+          "a": "Los enlaces a un solo pin: pinterest.com/pin/…, un dominio de país como pinterest.co.uk/pin/… y los enlaces cortos pin.it/…, que la herramienta sigue hasta el pin. Copia el enlace desde el menú Compartir del pin, no desde una página de búsqueda ni desde un perfil."
+        },
+        {
+          "q": "¿Quita la marca de agua de Pinterest?",
+          "a": "No hay nada que quitar: la herramienta guarda el archivo que Pinterest sirve para el pin y no añade ninguna marca de agua ni logo."
+        },
+        {
+          "q": "¿Puedo descargar un tablero completo o un perfil?",
+          "a": "El enlace de un tablero se expande en sus pines para quienes apoyan el proyecto: pégalo y cada pin se convierte en su propia fila de la cola. Un enlace de perfil no es un pin, así que la herramienta te pide un enlace de pin o de tablero. Los tableros privados y los pines secretos no se pueden descargar."
+        }
+      ],
+      "featureList": [
+        "Descarga pines de video de Pinterest en HD",
+        "Guarda imágenes de Pinterest en resolución completa",
+        "Funciona con enlaces cortos pin.it",
+        "Sin iniciar sesión en Pinterest, sin extensión y sin instalar nada",
+        "Previsualiza el contenido antes de descargar"
+      ],
+      "steps": [
+        {
+          "name": "Copia el enlace de Pinterest",
+          "text": "Abre el pin en Pinterest, toca Compartir y luego Copiar enlace. El enlace se parece a pin.it/… o pinterest.com/pin/…."
+        },
+        {
+          "name": "Pégalo en la caja",
+          "text": "Pega el enlace de Pinterest en la caja de la parte superior de esta página. La herramienta lo lee y muestra una vista previa."
+        },
+        {
+          "name": "Elige calidad o formato",
+          "text": "Revisa la vista previa y elige la calidad del vídeo o la imagen a tamaño completo."
+        },
+        {
+          "name": "Guarda el archivo",
+          "text": "Guárdalo en tu móvil u ordenador. No hace falta iniciar sesión ni instalar nada."
+        }
+      ]
+    },
+    "reddit-video-downloader": {
+      "brandLabel": "Descargador de videos de Reddit",
+      "metaTitle": "Descargar videos de Reddit v.redd.it con audio",
+      "metaDescription": "Descarga videos de Reddit en HD con sonido. Reddit guarda video y audio por separado y esta herramienta los une. Pega un enlace reddit.com o v.redd.it.",
+      "h1": "Descargar videos de Reddit: HD, con sonido",
+      "tagline": "Guarda videos de Reddit con la pista de audio unida de nuevo, como deberían descargarse.",
+      "intro": "Reddit aloja el video y el audio de una publicación como dos flujos separados, y por eso un «guardar video» básico se lleva un clip mudo. Pega cualquier enlace reddit.com/r/…/comments/… o v.redd.it/… y la herramienta resuelve ambos flujos y los une para que obtengas el video con sonido. Sin iniciar sesión, sin extensión y sin instalar nada.",
+      "cards": [
+        {
+          "title": "🔊 Video con sonido",
+          "body": "Reddit separa video y audio en archivos distintos. La herramienta descarga ambos y los une, para que tu descarga no sea un clip mudo."
+        },
+        {
+          "title": "🎬 Calidad HD",
+          "body": "Los clips se guardan en la mayor resolución que ofrece la publicación original, hasta 1080p en los videos alojados en v.redd.it."
+        },
+        {
+          "title": "🔗 Todos los enlaces de Reddit",
+          "body": "Se admiten los enlaces permanentes completos de comentarios, los enlaces para compartir /s/ y las URL cortas v.redd.it / redd.it: pega cualquiera."
+        },
+        {
+          "title": "📚 Importa subreddits completos",
+          "body": "Pega la página de un subreddit o de un usuario y las publicaciones con contenido multimedia se convierten en filas de la cola: solo videos e imágenes, sin las publicaciones fijadas por moderadores."
+        },
+        {
+          "title": "📱 Copiar, pegar y guardar",
+          "body": "En la app de Reddit toca Compartir y luego Copiar enlace en la publicación, o copia la dirección en un ordenador. Pégala arriba y guarda un solo MP4 que ya lleva el sonido. Sin cuenta de Reddit y sin instalar nada."
+        },
+        {
+          "title": "🎚️ HD o Ahorro de datos",
+          "body": "HD guarda la versión ya unida de mayor altura que Reddit lista para la publicación. Ahorro de datos guarda la más pequeña, para un archivo más ligero."
+        },
+        {
+          "title": "🔁 GIF y publicaciones cruzadas",
+          "body": "Los GIF alojados en Reddit se guardan como MP4, y una publicación cruzada se resuelve al vídeo alojado original."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "¿Por qué los videos de Reddit se descargan sin sonido en otros sitios?",
+          "a": "Reddit almacena el video y el audio como dos flujos separados. Un «guardar» normal solo se lleva el video. Esta herramienta descarga ambos y los une para que la descarga tenga sonido."
+        },
+        {
+          "q": "¿Cómo descargo un vídeo de Reddit con su enlace?",
+          "a": "Abre la publicación, toca Compartir y luego Copiar enlace. Pégalo en el cuadro de esta página, elige HD o Ahorro de datos y guarda. Obtienes un solo MP4 con el sonido unido, gratis y sin iniciar sesión en Reddit."
+        },
+        {
+          "q": "¿Qué formatos de enlace de Reddit funcionan?",
+          "a": "Enlaces permanentes reddit.com/r/…/comments/… (también en old.reddit.com y m.reddit.com), publicaciones reddit.com/user/…/comments/…, enlaces /s/ de la app, enlaces de vídeo v.redd.it/… y enlaces cortos redd.it/…. Un enlace v.redd.it se sigue primero hasta su publicación. El enlace de un subreddit o de un usuario se expande en una cola para quienes apoyan el proyecto."
+        },
+        {
+          "q": "¿Puedo guardar vídeos de Reddit en HD?",
+          "a": "Sí. HD guarda la versión de mayor altura que Reddit lista para la publicación, hasta 1080p en vídeos alojados en v.redd.it, y Ahorro de datos guarda la más pequeña. El vídeo y el audio llegan unidos en ambos casos."
+        },
+        {
+          "q": "¿Qué publicaciones de Reddit no se pueden descargar?",
+          "a": "Las publicaciones de texto y de enlace no tienen vídeo. Las de comunidades privadas o en cuarentena, las restringidas por edad y las eliminadas no se pueden obtener, y la herramienta nunca pide tu inicio de sesión de Reddit. Un vídeo que Reddit solo incrusta desde otro sitio no es un vídeo de Reddit: pega el enlace propio de ese sitio."
+        }
+      ],
+      "featureList": [
+        "Descarga videos de Reddit con el audio unido",
+        "Guarda clips de v.redd.it en HD",
+        "Funciona con enlaces permanentes, enlaces para compartir /s/ y redd.it",
+        "GIF alojados en Reddit guardados como MP4",
+        "Sin iniciar sesión, sin app y sin extensión"
+      ],
+      "steps": [
+        {
+          "name": "Copia el enlace de Reddit",
+          "text": "Abre la publicación en Reddit, toca Compartir y luego Copiar enlace. En un ordenador, copia la dirección de la barra del navegador. Se parece a reddit.com/r/…/comments/… o v.redd.it/…."
+        },
+        {
+          "name": "Pégalo en la caja",
+          "text": "Pega el enlace de Reddit en la caja de la parte superior de esta página. La herramienta lo lee y muestra una vista previa."
+        },
+        {
+          "name": "Elige calidad o formato",
+          "text": "Revisa la vista previa y elige la calidad que quieras."
+        },
+        {
+          "name": "Guarda el archivo",
+          "text": "Guárdalo. El vídeo y su sonido vienen unidos en un solo archivo."
+        }
+      ]
+    },
+    "threads-video-downloader": {
+      "brandLabel": "Descargador de videos y fotos de Threads",
+      "metaTitle": "Descargar videos y fotos de Threads, sin login",
+      "metaDescription": "Descarga videos y fotos de Threads (threads.net) en calidad completa. Pega un enlace threads.net/@user/post y guárdalo al instante: gratis, sin login.",
+      "h1": "Descargar videos y fotos de Threads: gratis, sin iniciar sesión",
+      "tagline": "Guarda videos y fotos de publicaciones de Threads en su calidad original.",
+      "intro": "Pega cualquier URL de una publicación de threads.net (o threads.com), como threads.net/@username/post/…, y la herramienta obtiene el contenido adjunto para que previsualices y descargues el video o la foto directamente. Sin iniciar sesión en Threads ni en Instagram, sin extensión y sin instalar nada. Los perfiles privados no se pueden descargar.",
+      "cards": [
+        {
+          "title": "🎬 Videos en HD",
+          "body": "Los videos de Threads se guardan en su resolución de origen como un MP4 limpio, sin recodificar y sin pérdida de calidad."
+        },
+        {
+          "title": "🖼️ Fotos a tamaño completo",
+          "body": "Las fotos sueltas y las publicaciones de imágenes se descargan a resolución completa, no en la vista previa comprimida."
+        },
+        {
+          "title": "🧵 threads.net y threads.com",
+          "body": "Funcionan tanto el dominio threads.net como el más nuevo threads.com, además de los enlaces cortos /t/: pega el que hayas copiado."
+        },
+        {
+          "title": "📱 Enlaces de la app de Threads",
+          "body": "En la app de Threads toca el icono del avión de papel bajo la publicación y luego Copiar enlace. Ese enlace de compartir se sigue hasta la publicación real, así que funciona tal cual. Sin iniciar sesión en Threads ni en Instagram."
+        },
+        {
+          "title": "📝 Las publicaciones de solo texto lo indican",
+          "body": "Una publicación sin vídeo ni foto devuelve un mensaje claro de que no hay nada que descargar, en lugar de un archivo vacío."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "¿Puedo descargar vídeos de Threads?",
+          "a": "Sí. Pega el enlace de una publicación pública de Threads y la herramienta resuelve el vídeo para que lo previsualices y guardes el MP4. En la app, toca el icono del avión de papel, Copiar enlace y pégalo aquí. No hace falta iniciar sesión."
+        },
+        {
+          "q": "¿Cómo descargo fotos e imágenes de Threads?",
+          "a": "Pega el enlace de la publicación. Una publicación de fotos lista las fotos que muestra su vista incrustada, y una sola foto se guarda a tamaño completo. Una publicación con vídeo guarda ese vídeo, y un carrusel largo puede darte menos fotos de las que contiene."
+        },
+        {
+          "q": "¿Necesito iniciar sesión en Threads o en Instagram?",
+          "a": "No. Solo se accede a publicaciones visibles públicamente. Las publicaciones de perfiles privados no se pueden descargar."
+        },
+        {
+          "q": "¿Qué enlaces de Threads funcionan?",
+          "a": "threads.net/@usuario/post/…, threads.com/@usuario/post/…, los enlaces cortos threads.net/t/… y los enlaces threads.com/share/… que copia la app. El enlace de un perfil como threads.net/@usuario no es una publicación, y la herramienta pide el enlace de la publicación."
+        },
+        {
+          "q": "¿Qué calidad tiene un video de Threads descargado y lleva marca de agua?",
+          "a": "Obtienes el archivo que Threads sirve para la publicación, guardado tal cual. La app no lo recodifica ni añade marca de agua, y la resolución es la que subió quien publicó."
+        }
+      ],
+      "featureList": [
+        "Descarga videos de Threads en HD",
+        "Guarda fotos de Threads a resolución completa",
+        "Funciona con URL de threads.net y threads.com",
+        "Sin necesidad de iniciar sesión en Threads ni en Instagram",
+        "Previsualiza el contenido antes de descargar"
+      ],
+      "steps": [
+        {
+          "name": "Copia el enlace de Threads",
+          "text": "Abre la publicación en Threads, toca el icono del avión de papel y luego Copiar enlace. El enlace se parece a threads.net/@user/post/…."
+        },
+        {
+          "name": "Pégalo en la caja",
+          "text": "Pega el enlace de Threads en la caja de la parte superior de esta página. La herramienta lo lee y muestra una vista previa."
+        },
+        {
+          "name": "Elige calidad o formato",
+          "text": "Revisa la vista previa y elige la calidad que quieras."
+        },
+        {
+          "name": "Guarda el archivo",
+          "text": "Guárdalo en tu móvil u ordenador. No hace falta iniciar sesión ni instalar nada."
+        }
+      ]
+    },
+    "snapchat-downloader": {
+      "brandLabel": "Descargador de Snapchat Spotlight",
+      "metaTitle": "Descargar videos de Snapchat Spotlight, sin login",
+      "metaDescription": "Descarga videos públicos de Snapchat Spotlight en HD. Pega un enlace snapchat.com/spotlight o story.snapchat.com y guarda el MP4: gratis, sin login ni app.",
+      "h1": "Descargar videos de Snapchat Spotlight: HD, sin iniciar sesión",
+      "tagline": "Guarda clips públicos de Snapchat Spotlight e historias públicas directo a tu dispositivo.",
+      "intro": "Pega un enlace público de Snapchat (snapchat.com/spotlight/… o story.snapchat.com/…) y la herramienta resuelve el clip para que lo previsualices y descargues el MP4. Sin iniciar sesión en Snapchat, sin app y sin extensión. Los snaps privados y los mensajes temporales no son accesibles: solo el contenido que Snapchat publica de forma pública.",
+      "cards": [
+        {
+          "title": "🎬 Spotlight en HD",
+          "body": "Los clips públicos de Snapchat Spotlight se guardan en su resolución de origen como un MP4 vertical limpio, listo para volver a compartir o archivar."
+        },
+        {
+          "title": "📖 Historias públicas",
+          "body": "Las historias de perfiles públicos en story.snapchat.com se resuelven igual: previsualiza el clip y luego descárgalo."
+        },
+        {
+          "title": "🔒 Solo contenido público",
+          "body": "Solo se puede descargar el contenido que Snapchat publica de forma pública. Los snaps privados, los chats y los mensajes temporales nunca son accesibles."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "¿Puedo descargar videos de Snapchat Spotlight?",
+          "a": "Sí: pega un enlace snapchat.com/spotlight/… y la herramienta resuelve el MP4 para que lo previsualices y lo guardes."
+        },
+        {
+          "q": "¿Puedo descargar los snaps o chats privados de alguien?",
+          "a": "No. Solo se puede acceder al contenido publicado de forma pública (Spotlight e historias de perfiles públicos). Los snaps y mensajes privados nunca están incluidos."
+        },
+        {
+          "q": "¿Sabrá la otra persona que guardé su clip de Spotlight?",
+          "a": "No existe ninguna notificación de «descargado por» para el contenido público de Spotlight. Respeta al creador y las condiciones de Snapchat si lo reutilizas."
+        },
+        {
+          "q": "¿Qué formatos de URL de Snapchat se admiten?",
+          "a": "snapchat.com/spotlight/…, story.snapchat.com/… y los enlaces cortos snapchat.com/t/… son los que mejor funcionan."
+        },
+        {
+          "q": "¿Por qué mi enlace de Snapchat no se procesa?",
+          "a": "Comprueba que sea un enlace público de Spotlight o de una historia pública. Los snaps privados, las historias caducadas y los enlaces de perfil sin contenido público no se pueden descargar."
+        }
+      ],
+      "featureList": [
+        "Descarga clips públicos de Snapchat Spotlight en HD",
+        "Guarda historias de perfiles públicos como MP4",
+        "Conserva el formato vertical nativo",
+        "Sin iniciar sesión en Snapchat, sin app y sin extensión",
+        "Solo contenido público: nunca se accede a snaps privados"
+      ],
+      "steps": [
+        {
+          "name": "Copia el enlace de Snapchat",
+          "text": "Abre el Spotlight o la historia pública en Snapchat, toca Compartir y luego Copiar enlace. El enlace se parece a snapchat.com/spotlight/… o story.snapchat.com/…."
+        },
+        {
+          "name": "Pégalo en la caja",
+          "text": "Pega el enlace de Snapchat en la caja de la parte superior de esta página. La herramienta lo lee y muestra una vista previa."
+        },
+        {
+          "name": "Elige calidad o formato",
+          "text": "Revisa la vista previa y elige la calidad que quieras."
+        },
+        {
+          "name": "Guarda el archivo",
+          "text": "Guárdalo en tu móvil u ordenador. No hace falta iniciar sesión ni instalar nada."
+        }
+      ]
+    },
+    "twitch-clip-downloader": {
+      "brandLabel": "Descargador de clips y VOD de Twitch",
+      "metaTitle": "Descargar clips de Twitch y VOD en HD",
+      "metaDescription": "Descarga clips y VOD de Twitch en HD como MP4. Pega un enlace clips.twitch.tv, twitch.tv/…/clip/ o twitch.tv/videos/ y guarda al instante: gratis, sin login.",
+      "h1": "Descargar clips y VOD de Twitch: MP4 HD",
+      "tagline": "Guarda clips de Twitch y transmisiones pasadas (VOD) como MP4 en su calidad original.",
+      "intro": "Pega el enlace de un clip o VOD de Twitch (clips.twitch.tv/…, twitch.tv/<channel>/clip/… o twitch.tv/videos/…) y la herramienta resuelve el flujo para que lo previsualices y descargues el MP4. Sin iniciar sesión en Twitch, sin extensión y sin instalar nada. Los VOD solo para suscriptores y el contenido tras un muro de pago no se pueden descargar.",
+      "cards": [
+        {
+          "title": "🎬 Clips en HD",
+          "body": "Los clips de Twitch se guardan en su resolución de origen como un MP4 limpio, perfecto para recopilaciones, reacciones o volver a compartirlos fuera de la plataforma."
+        },
+        {
+          "title": "📼 Descargas de VOD",
+          "body": "Las transmisiones pasadas (twitch.tv/videos/…) se resuelven igual, así puedes archivar un directo antes de que caduque en el canal."
+        },
+        {
+          "title": "🔗 Enlaces de clips y de canal",
+          "body": "Se admiten tanto los enlaces cortos clips.twitch.tv como las URL completas twitch.tv/<channel>/clip/…: pega el que hayas copiado."
+        },
+        {
+          "title": "🎞️ Clip, VOD o directo",
+          "body": "Un clip es un archivo MP4 corto que Twitch conserva. Una transmisión pasada funciona con su enlace twitch.tv/videos/…, y una muy larga tarda más. Un directo no tiene archivo hasta que termina. El botón Clip de Twitch corta solo la parte que quieres."
+        },
+        {
+          "title": "🎚️ HD o Ahorro de datos",
+          "body": "HD guarda la versión de mayor resolución que Twitch lista para el clip. Ahorro de datos guarda la más pequeña, para un archivo más ligero con una conexión lenta."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "¿Puedo descargar clips de Twitch?",
+          "a": "Sí: pega un enlace clips.twitch.tv o twitch.tv/<channel>/clip/… y la herramienta resuelve el MP4 para que lo previsualices y lo guardes."
+        },
+        {
+          "q": "¿Qué enlaces de Twitch funcionan?",
+          "a": "clips.twitch.tv/<slug> y twitch.tv/<canal>/clip/<slug>. En Twitch, abre el clip, pulsa Compartir y luego Copiar enlace. El enlace de un canal como twitch.tv/nombre, o de un directo que sigue en marcha, aún no tiene un clip ni una transmisión terminada que guardar."
+        },
+        {
+          "q": "¿Puedo descargar un VOD completo de Twitch?",
+          "a": "Sí, se pueden descargar las transmisiones pasadas públicas (twitch.tv/videos/…). Los VOD muy largos tardan más en procesarse."
+        },
+        {
+          "q": "¿Qué calidad tienen los clips descargados?",
+          "a": "HD guarda la versión de mayor resolución que Twitch lista para el clip, a menudo 1080p en clips cortados de directos en HD. Ahorro de datos guarda la más pequeña. El archivo es el clip tal como lo conserva Twitch, sin nada añadido."
+        },
+        {
+          "q": "¿Por qué falla mi enlace de Twitch?",
+          "a": "El clip puede haberse eliminado o estar restringido por región, o el enlace puede ser de un canal o de un directo en lugar de un clip o un VOD. Los VOD solo para suscriptores y lo que requiera inicio de sesión no se pueden obtener, y la herramienta nunca pide tu contraseña de Twitch."
+        }
+      ],
+      "featureList": [
+        "Descarga clips de Twitch en MP4 HD",
+        "Guarda VOD públicos (transmisiones pasadas)",
+        "Funciona con clips.twitch.tv y con enlaces de clips de canal",
+        "Sin iniciar sesión en Twitch, sin extensión y sin instalar nada",
+        "Previsualiza el clip antes de descargar"
+      ],
+      "steps": [
+        {
+          "name": "Copia el enlace de Twitch",
+          "text": "Abre el clip en Twitch, haz clic en Compartir y luego en Copiar enlace. El enlace se parece a clips.twitch.tv/… o twitch.tv/canal/clip/…."
+        },
+        {
+          "name": "Pégalo en la caja",
+          "text": "Pega el enlace de Twitch en la caja de la parte superior de esta página. La herramienta lo lee y muestra una vista previa."
+        },
+        {
+          "name": "Elige calidad o formato",
+          "text": "Revisa la vista previa y elige la calidad que quieras."
+        },
+        {
+          "name": "Guarda el archivo",
+          "text": "Guárdalo en tu móvil u ordenador. No hace falta iniciar sesión ni instalar nada."
+        }
+      ]
+    },
+    "vimeo-downloader": {
+      "brandLabel": "Descargador de videos de Vimeo",
+      "metaTitle": "Vimeo a MP4: descargar videos de Vimeo en HD",
+      "metaDescription": "Convierte un enlace público de Vimeo en un archivo MP4. Pega el enlace de vimeo.com, elige HD o Ahorro de datos y guarda: gratis, sin login ni instalar nada.",
+      "h1": "Vimeo a MP4: descargar videos de Vimeo en HD",
+      "tagline": "Guarda videos públicos de Vimeo como MP4 en la mayor calidad que ofrezca la fuente.",
+      "intro": "Pega un enlace público de vimeo.com y obtén el video como un MP4 que puedes previsualizar y guardar. La herramienta lee la configuración del propio reproductor de Vimeo y devuelve el MP4 progresivo directo, en la mejor calidad que ofrezca el video (normalmente hasta 1080p). Sin iniciar sesión en Vimeo, sin extensión y sin instalar nada. Los videos privados, protegidos con contraseña o restringidos a un dominio no se pueden descargar, ni tampoco los pocos que Vimeo solo transmite en streaming.",
+      "cards": [
+        {
+          "title": "🎬 Descargas MP4 en HD",
+          "body": "Los videos públicos de Vimeo se guardan en la mayor versión progresiva disponible, normalmente hasta 1080p, como un MP4 limpio."
+        },
+        {
+          "title": "⚡ Directo desde Vimeo",
+          "body": "El video se resuelve a través de la propia configuración del reproductor de Vimeo, así que obtienes un archivo progresivo real, no una grabación de pantalla ni una recodificación."
+        },
+        {
+          "title": "🎚️ Atento a la calidad",
+          "body": "Elige HD para la mejor versión o Ahorro de datos para un archivo más ligero: la herramienta escoge la fuente progresiva que corresponda."
+        },
+        {
+          "title": "📚 Canales y usuarios en una sola ejecución",
+          "body": "El enlace de un canal o usuario de Vimeo se expande en sus videos públicos a través del feed: ponlos todos en cola en lugar de pegarlos uno a uno."
+        },
+        {
+          "title": "🔄 De Vimeo a MP4 sin conversor",
+          "body": "No hay nada que convertir ni subir. Vimeo publica un MP4 ya hecho para la mayoría de los vídeos públicos, y la herramienta guarda ese archivo directamente en tu dispositivo. Gratis y sin cuenta."
+        },
+        {
+          "title": "▶️ Cuando un vídeo solo se puede reproducir",
+          "body": "Algunos vídeos de Vimeo se publican solo como flujos adaptativos, sin archivo MP4. En esos casos la herramienta muestra el reproductor para que veas el vídeo, e indica que no se puede guardar como archivo."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "¿Cómo convierto un enlace de Vimeo a MP4?",
+          "a": "Pega arriba el enlace de vimeo.com, revisa la vista previa, elige HD o Ahorro de datos y guarda. No hay paso de conversión: Vimeo publica un MP4 ya hecho para la mayoría de los videos públicos y la herramienta descarga ese archivo. Si un video no lo tiene, solo se puede reproducir, no guardar."
+        },
+        {
+          "q": "¿Qué enlaces de Vimeo funcionan?",
+          "a": "Enlaces vimeo.com/<número>, player.vimeo.com/video/<número> y www.vimeo.com. Copia la dirección de la barra del navegador o del cuadro Compartir de Vimeo. El enlace de un canal o de un usuario se expande en una cola con sus vídeos públicos en lugar de un solo vídeo."
+        },
+        {
+          "q": "¿Qué calidad obtengo?",
+          "a": "La mayor versión progresiva que ofrece el video, a menudo hasta 1080p. Usa la opción Ahorro de datos para un archivo más pequeño."
+        },
+        {
+          "q": "¿Por qué un video de Vimeo solo se reproduce y no se descarga?",
+          "a": "Unos pocos videos de Vimeo se entregan solo como DASH adaptativo, sin MP4 progresivo. Esos no se pueden guardar como un único archivo."
+        },
+        {
+          "q": "¿Por qué falla mi enlace de Vimeo y qué vídeos no se pueden guardar?",
+          "a": "Los vídeos privados, protegidos con contraseña o restringidos a un dominio no se pueden obtener, y la herramienta nunca pide un inicio de sesión de Vimeo. Un vídeo eliminado, o un enlace que no sea una página de vídeo vimeo.com/<número>, también falla. Un vídeo que solo se transmite muestra el reproductor en lugar de un archivo."
+        }
+      ],
+      "featureList": [
+        "Descarga videos públicos de Vimeo como MP4 HD",
+        "Archivo progresivo directo mediante la configuración del reproductor de Vimeo",
+        "Selección de calidad HD o Ahorro de datos",
+        "Sin iniciar sesión en Vimeo, sin extensión y sin instalar nada",
+        "Previsualiza el video antes de descargar"
+      ],
+      "steps": [
+        {
+          "name": "Copia el enlace de Vimeo",
+          "text": "Abre el vídeo en Vimeo, haz clic en el icono de Compartir y copia el enlace. El enlace se parece a vimeo.com/123456789."
+        },
+        {
+          "name": "Pégalo en la caja",
+          "text": "Pega el enlace de Vimeo en la caja de la parte superior de esta página. La herramienta lo lee y muestra una vista previa."
+        },
+        {
+          "name": "Elige calidad o formato",
+          "text": "Revisa la vista previa y elige HD para la mayor calidad MP4 o Ahorro de datos para un archivo más ligero."
+        },
+        {
+          "name": "Guarda el archivo",
+          "text": "Guárdalo en tu móvil u ordenador. No hace falta iniciar sesión ni instalar nada."
+        }
+      ]
+    },
+    "dailymotion-downloader": {
+      "brandLabel": "Descargador de videos de Dailymotion",
+      "metaTitle": "Descargar videos de Dailymotion como MP4, sin login",
+      "metaDescription": "Descarga videos públicos de Dailymotion como MP4. Pega un enlace de dailymotion.com o dai.ly y guarda el archivo al instante: gratis, sin login ni apps.",
+      "h1": "Descargar videos de Dailymotion: MP4, sin iniciar sesión",
+      "tagline": "Guarda videos públicos de Dailymotion como archivos MP4 en tu móvil u ordenador.",
+      "intro": "Pega cualquier enlace público de dailymotion.com/video/… o dai.ly/… y la herramienta resuelve el video, muestra una vista previa y te deja guardarlo como archivo. Sin cuenta de Dailymotion, sin extensión y sin instalar nada. Los videos que exigen iniciar sesión o que están limitados a ciertos espectadores no se pueden obtener.",
+      "cards": [
+        {
+          "title": "🎬 Video guardado como MP4",
+          "body": "Los videos públicos de Dailymotion se resuelven en un único archivo de video que puedes previsualizar y guardar después."
+        },
+        {
+          "title": "🔗 Los enlaces cortos también valen",
+          "body": "Se reconocen tanto la dirección completa dailymotion.com/video/… como el enlace corto dai.ly/… del botón Compartir."
+        },
+        {
+          "title": "🎚️ Atento a la calidad",
+          "body": "Elige HD para la mejor versión que ofrezca la fuente o Ahorro de datos para un archivo más ligero."
+        },
+        {
+          "title": "🎵 Audio en MP3",
+          "body": "Cambia el formato a MP3 y un enlace de Dailymotion te da solo la banda sonora, para charlas, música y programas que solo quieres escuchar."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "¿Puedo descargar cualquier video de Dailymotion?",
+          "a": "Se pueden guardar los videos públicos. Los que exigen iniciar sesión o que el autor limita a ciertos espectadores o regiones no se pueden obtener."
+        },
+        {
+          "q": "¿Qué enlaces de Dailymotion funcionan?",
+          "a": "Los enlaces con la forma dailymotion.com/video/<id> y los enlaces cortos dai.ly/<id>. El ID es el código que empieza por x, como x8abc12, así que dailymotion.com/video/x8abc12 y dai.ly/x8abc12 abren el mismo video. Una página de canal o una lista de reproducción no tiene un único ID de video, así que pega el enlace de un solo video."
+        },
+        {
+          "q": "¿Cómo copio un enlace de Dailymotion desde la app?",
+          "a": "En la app de Dailymotion, abre el video, toca Compartir y luego Copiar enlace. La app copia un enlace corto dai.ly/…, y funciona aquí tal como se copia."
+        },
+        {
+          "q": "¿Funciona en iPhone y Android?",
+          "a": "Sí. Funciona en el navegador de iPhone, Android y computadoras, así que no se instala nada. En iPhone, Safari guarda el MP4 en Descargas dentro de la app Archivos, y desde ahí puedes guardarlo en Fotos."
+        },
+        {
+          "q": "¿Puedo guardar solo el audio de un video de Dailymotion?",
+          "a": "Sí. Cambia el formato junto a la caja de pegado a MP3, pega el enlace y obtendrás la banda sonora como archivo MP3. Si vuelves a elegir MP3 en un resultado de Dailymotion, el sitio lo recuerda para tus próximos enlaces de Dailymotion en este dispositivo."
+        }
+      ],
+      "featureList": [
+        "Descarga videos públicos de Dailymotion como MP4",
+        "Funciona con enlaces de dailymotion.com y dai.ly",
+        "Selección de calidad HD o Ahorro de datos",
+        "Sin iniciar sesión en Dailymotion, sin extensión y sin instalar nada",
+        "Previsualiza el video antes de descargar",
+        "Guarda solo la banda sonora en MP3"
+      ],
+      "steps": [
+        {
+          "name": "Copia el enlace de Dailymotion",
+          "text": "Abre el video en Dailymotion, pulsa Compartir y copia el enlace. Se parece a dailymotion.com/video/x8abc12 o dai.ly/x8abc12."
+        },
+        {
+          "name": "Pégalo en la caja",
+          "text": "Pega el enlace de Dailymotion en la caja de la parte superior de esta página. La herramienta lo lee y muestra una vista previa."
+        },
+        {
+          "name": "Elige calidad o formato",
+          "text": "Revisa la vista previa y elige la calidad que quieras."
+        },
+        {
+          "name": "Guarda el archivo",
+          "text": "Guárdalo en tu móvil u ordenador. No hace falta iniciar sesión ni instalar nada."
+        }
+      ]
+    },
+    "linkedin-video-downloader": {
+      "brandLabel": "Descargador de videos de LinkedIn",
+      "metaTitle": "Descargar videos de LinkedIn de publicaciones públicas",
+      "metaDescription": "Descarga videos de publicaciones públicas de LinkedIn. Pega un enlace de linkedin.com/posts o feed/update y guarda el archivo: gratis, sin login ni apps.",
+      "h1": "Descargar videos de LinkedIn: publicaciones públicas, sin login",
+      "tagline": "Guarda el video de una publicación pública de LinkedIn como un archivo que puedes conservar.",
+      "intro": "Pega el enlace de una publicación pública de LinkedIn (linkedin.com/posts/…, linkedin.com/feed/update/… o un enlace compartido lnkd.in) y la herramienta lee el video que publica la propia página, muestra una vista previa y te deja guardarlo. Las publicaciones que solo se ven con la sesión iniciada no se pueden obtener.",
+      "cards": [
+        {
+          "title": "🎬 Video de publicaciones públicas",
+          "body": "Cuando una publicación pública lleva un video, la herramienta lo lee de la página que la publica y lo guarda como archivo."
+        },
+        {
+          "title": "🔗 Los enlaces compartidos también valen",
+          "body": "Se reconocen los enlaces de publicación, los de feed/update y los lnkd.in de la opción Copiar enlace."
+        },
+        {
+          "title": "🚪 Claro con los límites",
+          "body": "LinkedIn muestra algunos videos solo a miembros con sesión iniciada. Esos no se pueden obtener, y la herramienta lo dice en vez de fallar sin avisar."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "¿Puedo descargar cualquier video de LinkedIn?",
+          "a": "Solo los videos de publicaciones públicas que la propia página publica. Las publicaciones que solo se ven con la sesión iniciada no se pueden obtener."
+        },
+        {
+          "q": "¿Qué enlaces de LinkedIn funcionan?",
+          "a": "linkedin.com/posts/…, linkedin.com/feed/update/…, artículos de linkedin.com/pulse/… con un video de portada y enlaces compartidos lnkd.in."
+        },
+        {
+          "q": "¿Necesito una cuenta de LinkedIn?",
+          "a": "No. La herramienta nunca te pide tu login de LinkedIn ni usa tu cuenta. Solo lee lo que publica una publicación pública."
+        },
+        {
+          "q": "¿Por qué mi enlace de LinkedIn dice que no se encontró ningún video?",
+          "a": "Puede que la publicación no tenga video o que LinkedIn lo muestre solo a miembros con sesión iniciada. Abre el enlace en una ventana del navegador sin sesión: si no ves el video allí, la herramienta tampoco puede obtenerlo."
+        },
+        {
+          "q": "¿Qué obtengo cuando funciona?",
+          "a": "El archivo de video que publica la publicación, con vista previa antes. LinkedIn decide la resolución, así que la herramienta no ofrece elegir calidad."
+        }
+      ],
+      "featureList": [
+        "Descarga videos de publicaciones públicas de LinkedIn",
+        "Funciona con enlaces de publicación, feed/update y lnkd.in",
+        "Sin iniciar sesión en LinkedIn, sin extensión y sin instalar nada",
+        "Mensaje claro cuando una publicación exige iniciar sesión",
+        "Previsualiza el video antes de descargar"
+      ],
+      "steps": [
+        {
+          "name": "Copia el enlace de la publicación",
+          "text": "En la publicación, abre el menú de tres puntos y elige Copiar enlace de la publicación. El enlace se parece a linkedin.com/posts/… o lnkd.in/…."
+        },
+        {
+          "name": "Pégalo en la caja",
+          "text": "Pega el enlace de LinkedIn en la caja de la parte superior de esta página. La herramienta lo lee y muestra una vista previa."
+        },
+        {
+          "name": "Revisa la vista previa",
+          "text": "Si la publicación es pública y lleva un video, aparece la vista previa. Si no, verás un mensaje que explica el motivo."
+        },
+        {
+          "name": "Guarda el archivo",
+          "text": "Guárdalo en tu móvil u ordenador. No hace falta iniciar sesión ni instalar nada."
+        }
+      ]
+    },
+    "telegram-downloader": {
+      "brandLabel": "Descargador de videos de Telegram",
+      "metaTitle": "Descargar videos de Telegram de canales públicos",
+      "metaDescription": "Descarga el video o las fotos de una publicación de un canal público de Telegram. Pega un enlace t.me y guarda el MP4 o las imágenes: gratis, sin login ni apps.",
+      "h1": "Descargar videos de Telegram: canales públicos, sin login",
+      "tagline": "Guarda el video o las fotos de una publicación de un canal público de Telegram como archivos que puedes conservar.",
+      "intro": "Pega el enlace de una publicación de un canal público de Telegram (t.me/<canal>/<número>) y la herramienta la resuelve, muestra una vista previa y te deja guardar un clip como MP4 o las fotos como imágenes. Sin cuenta de Telegram, sin extensión y sin instalar nada. Los chats privados, los grupos y los canales que no son públicos no se pueden obtener.",
+      "cards": [
+        {
+          "title": "🎬 Clips guardados como MP4",
+          "body": "Una publicación pública que contiene un clip de video se resuelve en un archivo de video que puedes previsualizar y guardar después."
+        },
+        {
+          "title": "🖼️ Fotos y álbumes",
+          "body": "Una publicación con una foto o un álbum te da cada imagen para guardar, sin hacer capturas de pantalla."
+        },
+        {
+          "title": "🚪 Claros con los límites",
+          "body": "Solo se pueden leer las publicaciones de canales públicos. Los chats privados, los grupos y los canales no públicos no se pueden obtener, y la herramienta lo dice."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "¿Puedo descargar cualquier video de Telegram?",
+          "a": "Solo de publicaciones de canales públicos, las que también puedes abrir en t.me/<canal>/<número> sin iniciar sesión. Los chats privados, los grupos y los canales que exigen invitación no se pueden obtener."
+        },
+        {
+          "q": "¿Qué enlaces de Telegram funcionan?",
+          "a": "Los enlaces de publicación con la forma t.me/<canal>/<número>, la vista web t.me/s/<canal>/<número> y los enlaces telegram.me. El enlace de un canal entero, un enlace de invitación o un enlace privado t.me/c/… no es una publicación pública suelta."
+        },
+        {
+          "q": "¿Necesito una cuenta de Telegram?",
+          "a": "No. La herramienta nunca te pide tu login de Telegram ni usa tu cuenta. Solo lee lo que muestra una publicación pública. Para guardar videos de TikTok, Instagram, YouTube o X sin salir de Telegram, envía el enlace a nuestro bot, @SocialDownloaderSpaceBot."
+        },
+        {
+          "q": "¿Por qué mi enlace de Telegram no se procesa?",
+          "a": "Puede que el canal no sea público, que la publicación no tenga video ni fotos, o que Telegram no muestre en su vista pública un video muy grande. Abre el enlace en un navegador sin sesión: si no ves el contenido allí, la herramienta tampoco puede obtenerlo."
+        },
+        {
+          "q": "¿Qué obtengo cuando funciona?",
+          "a": "El archivo de video o las fotos que publica la publicación, con vista previa antes. Telegram decide la calidad, así que la herramienta no ofrece elegirla."
+        }
+      ],
+      "featureList": [
+        "Descarga videos y fotos de publicaciones de canales públicos de Telegram",
+        "Funciona con enlaces de publicación t.me, t.me/s y telegram.me",
+        "Sin iniciar sesión en Telegram, sin extensión y sin instalar nada",
+        "Mensaje claro cuando una publicación no es pública",
+        "Previsualiza el contenido antes de descargar"
+      ],
+      "steps": [
+        {
+          "name": "Copia el enlace de la publicación",
+          "text": "En Telegram, abre la publicación de un canal público, tócala o haz clic derecho y elige Copiar enlace de la publicación. Se parece a t.me/nombrecanal/123."
+        },
+        {
+          "name": "Pégalo en la caja",
+          "text": "Pega el enlace en la caja de la parte superior de esta página. La herramienta lee la publicación y muestra una vista previa."
+        },
+        {
+          "name": "Revisa la vista previa",
+          "text": "Una publicación con video muestra el clip. Una con fotos muestra cada imagen, para que elijas qué guardar."
+        },
+        {
+          "name": "Guarda el archivo",
+          "text": "Guarda el MP4 o las imágenes en tu móvil u ordenador. No hace falta iniciar sesión ni instalar nada."
+        }
+      ]
+    }
+  }
+}

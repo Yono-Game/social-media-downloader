@@ -1,0 +1,1571 @@
+{
+  "copy": {
+    "nav": {
+      "home": "Beranda",
+      "breadcrumb": "Jejak navigasi",
+      "otherDownloaders": "Pengunduh lainnya",
+      "perPlatform": "Pengunduh per platform",
+      "currentPage": "(halaman saat ini)",
+      "allPlatforms": "← Semua platform"
+    },
+    "chips": {
+      "free": "Gratis selamanya",
+      "noLoginToDownload": "Tanpa login untuk mengunduh",
+      "noLoginRequired": "Tanpa perlu login",
+      "noLimits": "Tanpa batas unduhan",
+      "hd": "Kualitas HD",
+      "anyLink": "Link publik apa saja"
+    },
+    "home": {
+      "metaTitle": "Unduh Video Sosmed — Simpan Video Publik Apa Saja HD",
+      "metaDescription": "Unduh video publik dari TikTok, X, Instagram, Facebook, YouTube dan lainnya. Video HD, audio MP3 dan galeri foto, gratis tanpa login.",
+      "heroLabels": {
+        "tiktok-downloader": "Unduh video TikTok",
+        "twitter-video-downloader": "Unduh video Twitter/X",
+        "instagram-downloader": "Unduh reels & foto Instagram",
+        "facebook-downloader": "Unduh video & reels Facebook",
+        "youtube-downloader": "Unduh video YouTube & Shorts"
+      },
+      "h1Lead": "Unduh video publik apa saja,",
+      "h1Accent": "dalam kualitas asli",
+      "intro": "Simpan video, ekstrak audio MP3, atau ambil galeri gambar lengkap dari postingan publik di TikTok, X, Instagram, Facebook, YouTube, Pinterest, Reddit, Threads, Snapchat, Twitch, Vimeo, Dailymotion & LinkedIn.",
+      "featuresTitle": "Semua dari satu link",
+      "featuresSub": "Sekali tempel, empat cara menyimpan. Tanpa aplikasi, tanpa akun, tidak ada yang perlu dipasang.",
+      "features": {
+        "video": {
+          "label": "Video HD",
+          "sub": "File MP4 sumber dengan kualitas penuh, bukan rekaman layar — bisa digeser maju dan mundur."
+        },
+        "audio": {
+          "label": "Audio MP3",
+          "sub": "Ambil soundtrack-nya — cocok untuk suara yang lagi tren."
+        },
+        "gallery": {
+          "label": "Galeri foto",
+          "sub": "Carousel datang dalam resolusi penuh dan bisa kamu pilih sendiri."
+        },
+        "zip": {
+          "label": "ZIP sekaligus",
+          "sub": "Ambil semua gambar dalam slideshow sebagai satu unduhan."
+        }
+      },
+      "stepsTitle": "Tiga langkah, beberapa detik",
+      "stepsSub": "Tanpa tutorial. Tanpa pengaturan. Tempel lalu unduh.",
+      "steps": [
+        {
+          "title": "Salin URL video",
+          "sub": "TikTok, X, Instagram, YouTube — atau link video publik apa saja."
+        },
+        {
+          "title": "Tempel & unduh",
+          "sub": "Kami memproses medianya dalam hitungan detik — langsung di browser kamu."
+        },
+        {
+          "title": "Simpan",
+          "sub": "Video, MP3, atau galeri gambar lengkap. Selesai."
+        }
+      ],
+      "jumpTitle": "Langsung ke pengunduh khusus",
+      "jumpSub": "Lebih suka halaman yang dibuat untuk satu platform? Pilih punyamu.",
+      "whyEyebrow": "Kenapa ini berhasil",
+      "seoTitle": "Unduh Video TikTok, X, Instagram, Facebook & YouTube Gratis",
+      "seoParagraphs": [
+        "Simpan postingan publik TikTok, Twitter/X, Instagram, Facebook, atau YouTube dengan beberapa klik saja. Tempel link, lihat pratinjau kontennya, lalu unduh video berkualitas penuh, soundtrack MP3 aslinya, atau semua gambar dari carousel foto.",
+        "Semuanya berjalan di browser kamu — tanpa aplikasi, tanpa daftar, dan tanpa batas jumlah yang kamu simpan. Hanya postingan yang terlihat publik yang bisa diakses, dan kamu bertanggung jawab atas hak untuk apa pun yang kamu unduh."
+      ],
+      "formatsEyebrow": "Format link yang didukung",
+      "faqTitle": "Pertanyaan yang sering diajukan",
+      "whatsNewTitle": "Baru ditambahkan",
+      "whatsNewSub": "Alat ini terus dikembangkan — ini yang berubah belakangan ini.",
+      "whatsNew": [
+        {
+          "date": "16 Nov",
+          "title": "Bot Telegram",
+          "detail": "Kirim tautan ke @SocialDownloaderSpaceBot dan videonya dikirim balik di obrolan, dalam bahasamu."
+        },
+        {
+          "date": "16 Nov",
+          "title": "Tautan bagikan Threads",
+          "detail": "Tautan yang disalin dari aplikasi Threads kini bisa diunduh, begitu juga postingan yang hanya berisi foto."
+        },
+        {
+          "date": "13 Nov",
+          "title": "Tombol unduh lebih dulu",
+          "detail": "Hasil langsung menampilkan kontrol unduhan, dan progres tampil di satu baris status, bukan banner."
+        },
+        {
+          "date": "31 Okt",
+          "title": "Setiap halaman dalam bahasamu",
+          "detail": "Spanyol, Portugis, Indonesia, dan Arab (RTL) di semua halaman dan pesan. Pilih dari footer."
+        }
+      ]
+    },
+    "landing": {
+      "featuresTitle": "Dengan pengunduh {name} ini kamu bisa",
+      "othersTitle": "Coba juga pengunduh kami yang lain",
+      "othersSub": "Satu alat per platform — pilih yang kamu butuhkan.",
+      "whyEyebrow": "Kenapa ini berhasil",
+      "seoTitle": "{brand} gratis — {tagline}",
+      "formatsEyebrow": "Format URL {name} yang didukung",
+      "faqTitle": "Pengunduh {name} — Pertanyaan yang sering diajukan",
+      "stepsTitle": "Cara mengunduh video {name}"
+    },
+    "support": {
+      "compactTitle": "Situs ini gratis dan tanpa batas.",
+      "compactBody": "Menjaga resolver tetap hidup butuh biaya. ${monthly} sebulan menutup sebagian biayanya dan mengaktifkan antrean batch.",
+      "coffee": "Dukung ini",
+      "title": "Gratis selamanya. Tapi menjalankannya tidak gratis.",
+      "body": "Setiap unduhan di sini gratis, tanpa akun dan tanpa batas, dan itu tidak akan berubah. Keanggotaan menutup sebagian biaya menjaga resolver tetap hidup — dan mengaktifkan keempat fitur ini untukmu.",
+      "monthly": "Dukung — ${monthly}/bulan",
+      "lifetime": "Atau ${lifetime} sekali bayar, selamanya",
+      "note": "Untuk saat ini dukungan diatur lewat email. Batalkan kapan saja cukup dengan satu email.",
+      "allBenefits": "Lihat semua {count} fitur",
+      "benefits": [
+        {
+          "title": "Antrean batch",
+          "body": "Tempel hingga 20 link dan biarkan diproses bergantian — video tersimpan sendiri begitu masing-masing selesai."
+        },
+        {
+          "title": "Impor koleksi sekali tempel",
+          "body": "Playlist YouTube, subreddit atau profil Reddit, board Pinterest, atau channel Vimeo langsung jadi baris antrean — tanpa duplikat, dengan batas per batch."
+        },
+        {
+          "title": "Kecepatan batch yang bisa diatur",
+          "body": "Jalankan 1–3 jalur paralel. Cepat saat kamu terburu-buru; turunkan saat sebuah sumber mulai menolak lalu lintas."
+        },
+        {
+          "title": "Subtitle yang diingat",
+          "body": "Simpan track caption YouTube mana pun sebagai SRT atau VTT — termasuk yang dibuat otomatis — dan bahasa pilihanmu muncul paling atas di daftar berikutnya, tersinkron dengan akunmu."
+        },
+        {
+          "title": "Pemrosesan prioritas",
+          "body": "Link kamu diproses lebih dulu oleh resolver kami sendiri: tanpa pembatasan laju, tidak dibagi dengan internet publik."
+        },
+        {
+          "title": "Paket ZIP sekali ketuk",
+          "body": "Satu batch penuh dikumpulkan jadi satu arsip — dua puluh link masuk, satu file keluar — bukan dua puluh penyimpanan terpisah."
+        },
+        {
+          "title": "Menyimpan tanpa bertanya",
+          "body": "Aktifkan, dan link yang ditempel mulai terunduh begitu selesai diproses. Carousel tetap menunggu kamu memilih."
+        },
+        {
+          "title": "MP3 yang tahu jati dirinya",
+          "body": "Audio hasil ekstrak datang dengan tag — judul lagu, artis, album, dan sampul tertanam, sehingga perpustakaan musikmu menyusunnya, bukan menampilkan nama file."
+        },
+        {
+          "title": "Dua file, satu ketukan",
+          "body": "Jika sebuah postingan punya video dan soundtrack terpisah, simpan MP4 dan MP3 sekaligus, tanpa memprosesnya dua kali."
+        },
+        {
+          "title": "Memantau clipboard-mu",
+          "body": "Salin link di mana saja, kembali ke tab ini, dan link itu sudah diproses. Dengan pengaturan di atas, filenya sudah tersimpan."
+        },
+        {
+          "title": "Nama file sesuai maumu",
+          "body": "Atur polanya sekali — {date}, {platform}, {author}, {title}, {index} — dan setiap unduhan masuk dengan nama sesuai perpustakaan yang kamu kelola, di semua perangkat tempat kamu masuk."
+        },
+        {
+          "title": "Tanpa kartu sponsor",
+          "body": "Di seluruh situs, langsung aktif, di setiap halaman."
+        }
+      ]
+    },
+    "footer": {
+      "builtBy": "Dibuat oleh",
+      "portfolio": "Portofolio",
+      "privacy": "Kebijakan Privasi",
+      "terms": "Ketentuan",
+      "support": "Dukungan",
+      "languages": "Bahasa",
+      "questions": "Pertanyaan atau pemberitahuan penghapusan:",
+      "disclaimer": "Hanya postingan publik. {site} adalah alat independen, tidak berafiliasi dengan atau didukung oleh TikTok, X, Instagram, Facebook, YouTube, Pinterest, Reddit, Threads, Snapchat, Twitch, Vimeo, Dailymotion, LinkedIn atau Telegram; nama dan logo mereka milik pemiliknya masing-masing dan menunjukkan link mana yang diterima alat ini."
+    },
+    "howTo": {
+      "homeName": "Cara mengunduh video publik TikTok, X, Instagram, Facebook atau YouTube",
+      "homeDescription": "Simpan video publik, audio MP3, atau gambar carousel dari TikTok, Twitter/X, Instagram, Facebook, atau YouTube dalam tiga langkah — tanpa login, tanpa instal.",
+      "homeSupply": "URL postingan TikTok, Twitter/X, Instagram, Facebook atau YouTube",
+      "homeTool": "URL TikTok, Twitter/X, Instagram, Facebook atau YouTube",
+      "browserTool": "Browser modern apa saja",
+      "platformName": "Cara mengunduh dari {name}",
+      "platformDescription": "Simpan video, foto, atau MP3 publik {name} dalam empat langkah — tanpa login, tanpa instal.",
+      "platformSupply": "URL postingan publik {name}",
+      "platformTool": "URL postingan {name}"
+    },
+    "legal": {
+      "shared": {
+        "back": "Kembali ke pengunduh",
+        "backArrow": "← Kembali ke pengunduh",
+        "lastUpdated": "Terakhir diperbarui {date}",
+        "translationNote": "Halaman ini adalah terjemahan untuk kemudahan Anda. Jika berbeda dengan {english}, yang berlaku adalah versi bahasa Inggris.",
+        "englishVersion": "versi bahasa Inggris"
+      },
+      "pro": {
+        "metaTitle": "Dukung Social Media Downloader",
+        "metaDescription": "Pengunduh ini gratis dan tetap gratis. Pendukung juga mendapat antrean batch, impor playlist, unduhan subtitle, paket ZIP, dan pemrosesan prioritas.",
+        "badge": "Dukungan",
+        "h1Lead": "Gratis selamanya.",
+        "h1Accent": "Menjalankannya tidak gratis.",
+        "intro": "Setiap unduhan di situs ini gratis, tanpa akun dan tanpa batas, dan itu tidak akan berubah. Keanggotaan menutup sebagian biaya menjaga resolver tetap hidup — dan mengaktifkan beberapa fitur yang menghemat tenagamu agar tidak perlu menungguinya.",
+        "membership": "Jadi pendukung",
+        "membershipPrice": "${monthly}/bulan · ${yearly}/tahun",
+        "lifetime": "Seumur hidup",
+        "lifetimePrice": "${lifetime} sekali bayar · tidak diperpanjang",
+        "howItSwitches": "Kedua tombol membuka email untuk saya. Balasan otomatis berisi tautan tingkat GitHub Sponsors untuk membayar, dan fitur tambahan diberikan ke alamat yang Anda gunakan untuk masuk setelah pembayaran selesai.",
+        "extrasTitle": "Pendukung mendapat fitur tambahan",
+        "levels": "Paket bulanan mencakup pengunduh ini; paket seumur hidup mencakup setiap proyek yang saya buat, termasuk yang belum ada. Masuk di sini dengan alamat yang Anda sebutkan di email dan fitur tambahan sudah aktif.",
+        "oneOff": "Masuk dengan alamat yang berbeda dari yang Anda sebutkan? Kirim email ke {email} dan saya pindahkan, biasanya di hari yang sama.",
+        "directTitle": "Dan jalur langsung ke saya.",
+        "directBody": "Pendukung mendapat nomor saya — kirim pesan kapan saja, soal apa saja. Minta sebuah fitur dan saya akan membuatnya jika memang bisa dibuat. Daftarnya pendek, jadi ini janji sungguhan, bukan sekadar kalimat manis.",
+        "closing": "Semua di atas intinya mengerjakan hal yang sama tanpa harus menungguinya — sebuah antrean, bukan satu link sekali jalan; satu batch penuh dalam satu arsip, bukan dua puluh file; satu playlist, bukan dua puluh kali tempel; dan unduhan yang masuk dengan nama sesuai caramu menyimpan. Tak satu pun menjangkau sesuatu yang tidak bisa diunduh pengunjung tanpa fitur itu, dan tak satu pun membuat situs ini masuk ke mana pun atas namamu. Semua yang gratis hari ini tetap gratis, entah ada yang mendukung ini atau tidak.",
+        "tip": "Mendukung ini adalah tip, bukan pembelian: tidak ada faktur dari kami dan tidak ada kebijakan pengembalian dana, karena tidak ada yang dijual. Untuk saat ini diatur lewat email, dan menghentikannya cukup dengan satu email. Pertanyaan: {email}, dijawab oleh {author}."
+      },
+      "privacy": {
+        "metaTitle": "Kebijakan Privasi — Social Media Downloader",
+        "metaDescription": "Cara {site} menangani data Anda: tanpa perlu daftar, masuk dengan Google hanya untuk Pro, analitik penggunaan, tanpa pelacakan lintas situs.",
+        "title": "Kebijakan Privasi",
+        "sections": [
+          {
+            "heading": "Jika Anda tidak pernah masuk",
+            "paragraphs": [
+              "Tanpa akun dan tanpa pendaftaran. Daftar Terbaru Anda ditulis ke penyimpanan lokal browser Anda sendiri dan tidak pernah meninggalkan perangkat. Penggunaan diukur seperti dijelaskan di bagian Analitik di bawah."
+            ]
+          },
+          {
+            "heading": "Jika Anda masuk untuk Pro",
+            "paragraphs": [
+              "Masuk dengan Google membuat sebuah akun. Kami menyimpan alamat email Anda, ID akun Google Anda, nama tampilan Anda, tautan ke foto profil Google Anda, dan daftar sesi (perangkat/browser) yang sedang masuk — daftar itulah yang memungkinkan Anda keluar dari satu perangkat lewat perangkat lain, dan yang menegakkan batas 5 perangkat. Nama dan foto hanya dipakai untuk menunjukkan Anda masuk sebagai siapa. Kami tidak menyimpan kata sandi; Google yang menangani autentikasi dan kami tidak pernah melihatnya.",
+              "Nama, email, dan tautan foto Anda juga disimpan di penyimpanan browser Anda sendiri, agar tombol akun bisa tampil tanpa memanggil server kami di setiap halaman. Keluar akan menghapus salinan itu.",
+              "Kami tidak menyimpan alamat IP. Menghapus akun Anda, dari {account}, langsung menghapus catatan Anda dan semua sesi. Peristiwa analitik tetap ada, tetapi tidak ada lagi yang mengaitkannya dengan Anda."
+            ]
+          },
+          {
+            "heading": "Analitik",
+            "paragraphs": [
+              "Kami memakai PostHog untuk melihat bagaimana situs digunakan serta menemukan dan memperbaiki error. Itu mencakup halaman dan tombol yang dipakai serta apa yang diunduh: platform, link, judul, dan pembuatnya serta, untuk link yang gagal diambil, nama domain situsnya saja (tidak pernah sisa alamatnya). Sebagian kecil kunjungan direkam sebagai pemutaran ulang sesi, dengan teks yang diketik disembunyikan. Peristiwa membawa ID acak, atau ID akun Anda jika Anda masuk, dan tidak pernah nama atau email Anda. Tidak ada cookie yang dipasang. Kami juga memakai Cloudflare Web Analytics untuk jumlah tampilan halaman."
+            ]
+          },
+          {
+            "heading": "Link sponsor",
+            "paragraphs": [
+              "Setelah unduhan berhasil, kami mungkin menampilkan kartu sponsor. Jika Anda mengklik salah satunya, Anda dibawa ke situs milik perusahaan itu dan kami mungkin mendapat komisi atas pembelian, tanpa biaya tambahan bagi Anda. Kami hanya melihat bahwa sebuah klik terjadi, dilaporkan secara agregat oleh pengiklan. Kami tidak pernah menjual data Anda, dan kami tidak memasang popup, popunder, atau pengalihan."
+            ]
+          },
+          {
+            "heading": "Pembayaran",
+            "paragraphs": [
+              "Tidak ada yang dijual di situs ini, jadi kami tidak menerima pembayaran melaluinya dan tidak menyimpan data tagihan. Jika Anda mendukung proyek ini, hal itu diatur lewat email, dan kami tidak pernah melihat detail kartu Anda.",
+              "Kami menyimpan alamat email tempat dukungan diaktifkan, serta apakah itu bulanan, tahunan, atau seumur hidup, agar fitur tambahan bisa aktif untuk alamat tersebut, termasuk sebelum Anda masuk di sini. Data ini dihapus saat dukungan berakhir; catatan seumur hidup disimpan agar fitur tambahan tetap menjadi milik Anda. Menghapus akun Anda tidak menghapus catatan ini, karena catatan ini milik dukungan dan bukan milik akun: kirim email ke {email} dan kami akan menghapusnya."
+            ]
+          },
+          {
+            "heading": "Penanganan media",
+            "paragraphs": [
+              "Link diproses saat diminta dan tidak ada yang Anda unduh disimpan di server kami. Jika sebuah file dilewatkan lewat proxy, file itu dialirkan lalu dibuang."
+            ]
+          },
+          {
+            "heading": "Clipboard Anda",
+            "paragraphs": [
+              "Tombol Tempel membaca clipboard Anda satu kali, saat Anda menekannya. Pendukung juga bisa mengaktifkan pengaturan yang membacanya saat Anda kembali ke tab, sehingga link yang disalin di tempat lain diproses sendiri. Pengaturan itu mati kecuali Anda menyalakannya, browser Anda meminta izin sebelum pembacaan pertama, dan pembacaan terjadi di browser Anda: jika clipboard berisi link, link itu dikirim ke resolver kami persis seperti jika Anda menempelkannya, dan jika berisi hal lain, teksnya langsung dibuang dan tidak pernah dikirim ke mana pun. Tidak ada yang dibaca saat tab berada di latar belakang — browser tidak mengizinkannya, dan kami pun tidak akan melakukannya."
+            ]
+          },
+          {
+            "heading": "Kontak",
+            "paragraphs": [
+              "Pertanyaan soal privasi, atau permintaan menghapus data yang kami simpan, kirim ke {email}, dibaca oleh {author}. Anda juga bisa menghapus akun dan semua sesi sendiri, kapan saja, dari {account}."
+            ]
+          }
+        ]
+      },
+      "terms": {
+        "metaTitle": "Ketentuan Layanan — Social Media Downloader",
+        "metaDescription": "Ketentuan memakai {site}: layanan apa adanya, tanggung jawab Anda atas hak konten, dan apa yang termasuk dalam dukungan.",
+        "title": "Ketentuan Layanan",
+        "notAffiliated": "tidak berafiliasi dengan, tidak didukung oleh, dan tidak disponsori oleh",
+        "sections": [
+          {
+            "heading": "Disediakan apa adanya",
+            "paragraphs": [
+              "{site} disediakan “apa adanya” tanpa jaminan apa pun, tersurat maupun tersirat. Kami tidak menjamin akses tanpa gangguan, bahwa setiap link akan berhasil diproses, atau bahwa platform tertentu akan terus berfungsi."
+            ]
+          },
+          {
+            "heading": "Tanggung jawab Anda",
+            "paragraphs": [
+              "Anda bertanggung jawab memiliki hak untuk mengunduh konten apa pun yang Anda proses lewat situs ini — unggahan Anda sendiri, konten yang Anda punya izin untuk disimpan, atau materi yang secara hukum memang sah Anda unduh. Kami tidak menampung maupun menyaring media yang Anda tautkan."
+            ]
+          },
+          {
+            "heading": "Tidak boleh didistribusikan kembali secara komersial",
+            "paragraphs": [
+              "Media yang diunduh hanya untuk penggunaan pribadi. Anda tidak boleh menjual kembali, mengunggah ulang untuk keuntungan, atau mendistribusikan secara komersial konten yang tidak Anda buat atau lisensikan."
+            ]
+          },
+          {
+            "heading": "Yang tidak akan dilakukan situs ini",
+            "paragraphs": [
+              "{site} hanya menjangkau apa yang sudah dapat diakses publik. Situs ini tidak melewati DRM, tidak menembus paywall, tidak masuk atas nama Anda, dan tidak menjangkau akun privat, postingan khusus pelanggan, atau apa pun yang oleh platform hanya disajikan kepada penonton yang sudah login. Mendukung proyek ini tidak mengubah hal itu: apa yang didapat pendukung memengaruhi cara pekerjaan diantrekan dan cara hasil dikemas, tidak pernah apa yang bisa dijangkau sebuah link.",
+              "Memakai situs ini untuk melanggar hak cipta, atau untuk mengakses materi yang tidak berhak Anda akses, merupakan pelanggaran atas ketentuan ini. Kami dapat menolak layanan atau menutup akun karenanya."
+            ]
+          },
+          {
+            "heading": "Merek dagang dan afiliasi",
+            "paragraphs": [
+              "{site} adalah alat independen dan {notAffiliated} TikTok, X, Instagram, Facebook, YouTube, Pinterest, Reddit, Threads, Snapchat, Twitch, Vimeo, Dailymotion, LinkedIn, Telegram, atau platform lain mana pun yang disebut di situs ini. Nama dan logo tersebut milik pemiliknya masing-masing dan hanya dipakai untuk menjelaskan link mana yang diterima alat ini."
+            ]
+          },
+          {
+            "heading": "Pemegang hak",
+            "paragraphs": [
+              "Kami tidak menampung, menyimpan, atau mengindeks media. File diambil dari platform sumber pada saat Anda memintanya dan tidak pernah disimpan di server kami, jadi tidak ada yang bisa diturunkan di sini. Jika Anda yakin layanan ini dipakai untuk melanggar hak Anda, kirim email ke {email} dan kami akan menanggapi."
+            ]
+          },
+          {
+            "heading": "Mendukung proyek ini",
+            "paragraphs": [
+              "Tidak ada apa pun di {site} yang dijual melalui situs, dan situs ini tidak pernah menagih Anda. Jika Anda pernah ditagih oleh sesuatu yang mengaku sebagai situs ini dan tidak Anda atur lewat email dengan kami, itu bukan kami, dan kami ingin mengetahuinya.",
+              "Anda dapat mendukung proyek ini secara sukarela lewat email: keanggotaan bulanan atau tahunan yang berjalan sampai Anda meminta untuk menghentikannya, atau level seumur hidup yang dibayar sekali. Kirim email dan balasannya menjelaskan cara membayar. Dukungan mengaktifkan beberapa kemudahan untuk alamat yang Anda sebutkan, setelah Anda masuk di sini dengan alamat tersebut: antrean batch, bundel ZIP untuk satu rangkaian, resolve prioritas, nama file kustom, dan tanpa kartu sponsor. Kemudahan dari keanggotaan berakhir saat keanggotaannya berakhir. Jika Anda masuk dengan alamat yang berbeda, kirim email kepada kami dan kami akan memindahkannya secara manual.",
+              "Kemudahan tersebut adalah hadiah, bukan hak yang dibeli. Kami dapat mengubah atau menariknya kapan saja, dan karena kami tidak menjual apa pun, tidak ada yang perlu kami kembalikan. Tidak satu pun mengubah apa yang dapat dijangkau sebuah tautan; lihat di atas.",
+              "Jika Anda ingin pembayaran dibatalkan, kirim email ke {email}."
+            ]
+          },
+          {
+            "heading": "Perubahan pada layanan",
+            "paragraphs": [
+              "Layanan dapat berubah, dibatasi, atau dihentikan kapan saja tanpa pemberitahuan."
+            ]
+          },
+          {
+            "heading": "Kontak",
+            "paragraphs": [
+              "Permintaan dukungan dan pemberitahuan penurunan konten sama-sama dikirim ke {email}, dibaca oleh {author}."
+            ]
+          }
+        ]
+      },
+      "account": {
+        "metaTitle": "Akunmu — Social Media Downloader",
+        "badge": "Akun",
+        "h1Lead": "Paketmu.",
+        "h1Accent": "Keputusanmu.",
+        "intro": "Kelola langgananmu, preferensi unduhan, dan perangkat yang sedang masuk ke akun ini."
+      }
+    },
+    "webApp": {
+      "description": "Pengunduh gratis untuk postingan publik TikTok, X, Instagram, Facebook & YouTube — simpan video HD, Reels & Shorts, ekstrak audio MP3, atau ambil carousel foto.",
+      "browserRequirements": "Membutuhkan JavaScript. Membutuhkan HTML5.",
+      "featureList": [
+        "Unduh video publik TikTok dalam HD",
+        "Unduh video Twitter/X dalam HD (termasuk video GIF)",
+        "Unduh reels, video, dan foto Instagram",
+        "Unduh video dan Shorts YouTube dalam HD",
+        "Unduh video, klip Watch, dan reels Facebook dalam HD",
+        "Ekstrak audio MP3 dari video TikTok dan Facebook (YouTube untuk pendukung)",
+        "Unduh slideshow TikTok (carousel foto) beserta musik aslinya",
+        "Unduh carousel foto Instagram — setiap gambar satu per satu atau sebagai ZIP",
+        "Pratinjau video, audio, dan gambar sebelum mengunduh",
+        "Simpan gambar satu per satu atau sebagai arsip ZIP",
+        "Berfungsi di desktop, iPhone, iPad, dan Android — tanpa instal aplikasi",
+        "Tanpa login, tanpa batas harian, tanpa daftar"
+      ],
+      "dedicated": "Pengunduh khusus untuk {platforms}"
+    }
+  },
+  "homeFaqs": [
+    {
+      "q": "Apakah pengunduh video ini gratis?",
+      "a": "Ya. Alat ini sepenuhnya gratis, tidak perlu daftar atau akun, dan tidak ada batas unduhan harian."
+    },
+    {
+      "q": "Apa kualitas video yang diunduh?",
+      "a": "File sumber seperti yang disajikan platform untuk postingan publik — hingga HD 1080p, bukan hasil encode ulang atau rekaman layar."
+    },
+    {
+      "q": "Bisakah saya mengunduh carousel foto dan slideshow?",
+      "a": "Bisa. Tempel URL slideshow TikTok atau carousel Instagram dan aplikasi menampilkan setiap gambar beserta musik latar aslinya, jika postingan memilikinya — unduh satu per satu, sebagai arsip ZIP, atau simpan audionya sebagai MP3."
+    },
+    {
+      "q": "Apakah mendukung video Twitter/X?",
+      "a": "Ya. Tempel URL status twitter.com atau x.com apa saja dan alat ini akan mengekstrak videonya untuk pratinjau dan unduhan — termasuk video GIF dalam HD."
+    },
+    {
+      "q": "Bisakah saya mengunduh reels dan foto Instagram?",
+      "a": "Bisa. Tempel URL postingan, reel, atau carousel Instagram yang publik (instagram.com/p/… atau instagram.com/reel/…) dan alat ini mengekstrak videonya, foto tunggalnya, atau semua gambar dalam carousel — tanpa login. Akun yang dikunci dan story tidak didukung."
+    },
+    {
+      "q": "Bisakah saya mengunduh video dan Shorts YouTube?",
+      "a": "Bisa. Tempel link youtube.com/watch?v=…, youtu.be/…, atau /shorts/… apa saja dan alat ini memproses streamnya agar kamu bisa melihat pratinjau, atau mengunduh MP4 dalam HD. MP3 dari YouTube khusus pendukung, karena YouTube kini menyembunyikan audionya di balik login. Video dengan batasan usia, video yang dikunci, dan video khusus anggota tidak didukung."
+    },
+    {
+      "q": "Apakah mendukung video dan reels Facebook?",
+      "a": "Ya. Tempel URL video, watch, atau reel Facebook yang publik (facebook.com/…/videos/…, fb.watch/…, atau facebook.com/reel/…) dan alat ini mengekstrak stream HD untuk pratinjau dan unduhan. Postingan yang dikunci dan video dari grup yang dikunci tidak didukung."
+    },
+    {
+      "q": "Apakah bisa dipakai di iPhone, iPad, dan Android?",
+      "a": "Ya. Berjalan sepenuhnya di browser pada perangkat modern apa saja — iPhone, iPad, ponsel Android, tablet, Mac, Windows atau Linux. Tidak perlu instal aplikasi."
+    },
+    {
+      "q": "Apakah bisa dipakai untuk situs selain empat belas platform itu?",
+      "a": "Ya — tempel link video publik apa saja dan aplikasi akan mencoba memprosesnya. Dukungan khusus mencakup TikTok, X, Instagram, Facebook, YouTube, Pinterest, Reddit, Threads, Snapchat, Twitch, Vimeo, Dailymotion, LinkedIn dan Telegram; di luar itu, ekstraktor membaca media apa pun yang dipublikasikan halaman, jadi link dari situs hosting video kecil, blog, dan situs berita biasanya juga bisa diproses. Situs yang mewajibkan login atau menyembunyikan medianya tidak bisa diambil."
+    },
+    {
+      "q": "Bisakah saya mengimpor seluruh playlist atau koleksi sekaligus?",
+      "a": "Bisa. Pendukung dapat menempelkan playlist YouTube, subreddit atau halaman pengguna Reddit, board Pinterest, atau channel Vimeo ke antrean batch dan otomatis diurai menjadi link satu per satu — tanpa duplikat dan dengan batas per proses — lalu diproses sebagai antrean. Antrean batch itu sendiri adalah salah satu fitur tambahan untuk pendukung; mengunduh link satu per satu tetap gratis, tanpa batas, dan tanpa akun."
+    },
+    {
+      "q": "Bisakah saya menyimpan subtitle bersama video?",
+      "a": "Track subtitle YouTube — termasuk yang dibuat otomatis — bisa disimpan sebagai file SRT atau WebVTT standar yang bisa diputar di VLC atau dimuat ke editor. Itu bagian dari fitur tambahan untuk pendukung; unduhan video dan audionya sendiri tetap gratis dalam kondisi apa pun."
+    },
+    {
+      "q": "Unduhan tersedia dalam format dan kualitas apa?",
+      "a": "Video diunduh sebagai MP4 dalam HD (biasanya 1080p jika sumbernya mendukung). Audio dikirim sebagai MP3. Gambar carousel disimpan sebagai JPG atau PNG, satu per satu atau dalam arsip ZIP."
+    },
+    {
+      "q": "Apakah video yang saya unduh disimpan di server kalian?",
+      "a": "Tidak. Alat ini mengambil media sesuai permintaan dan mengalirkannya langsung ke perangkatmu. Tidak ada yang disimpan di server kami dan tidak perlu akun."
+    },
+    {
+      "q": "Apakah legal mengunduh video TikTok, Twitter/X, Instagram, Facebook atau YouTube?",
+      "a": "Mengunduh video publik untuk penggunaan pribadi non-komersial umumnya diperbolehkan, tetapi kamu harus menghormati hak pembuat aslinya dan ketentuan layanan platform. Jangan mendistribusikan ulang atau memonetisasi konten yang bukan milikmu."
+    },
+    {
+      "q": "Kenapa link saya gagal diproses?",
+      "a": "Pastikan postingannya publik dan URL-nya adalah link berbagi (misalnya tiktok.com/@user/video/..., youtu.be/... atau x.com/.../status/...). Postingan yang dikunci, dihapus, dibatasi wilayah, atau dibatasi usia tidak bisa diambil."
+    }
+  ],
+  "platforms": {
+    "video-downloader": {
+      "brandLabel": "Pengunduh video apa saja",
+      "metaTitle": "Unduh Video dari Situs Apa Saja — MP4 HD & MP3",
+      "metaDescription": "Tempel link dari situs apa saja dan simpan videonya dalam HD, ekstrak audio MP3, atau ambil media tersemat — gratis, tanpa login, tanpa instal.",
+      "h1": "Unduh Video dari Situs Apa Saja — Tempel Link",
+      "tagline": "Satu kolom tempel untuk semua situs: ambil video, audio, atau gambar dari link publik apa saja.",
+      "intro": "Tempel link video publik apa saja — dari empat belas platform khusus atau dari mana pun. Ekstraktor membaca apa yang dipublikasikan halaman itu sendiri (og:video, JSON-LD, konfigurasi player, file langsung) dan memastikan link itu benar-benar menyajikan media sebelum menawarkannya, jadi yang kamu dapat adalah file yang bisa diputar, bukan halaman error yang namanya diganti jadi .mp4. Jika sebuah halaman menyajikan videonya ke publik, biasanya ini bisa memprosesnya. Tanpa login, tidak ada yang dipasang.",
+      "cards": [
+        {
+          "title": "🌐 Di luar empat belas platform besar",
+          "body": "Situs hosting video kecil, blog, situs berita, forum — jika halamannya mempublikasikan medianya, ekstraktor umum menemukan versi terbaiknya dan menyerahkan filenya."
+        },
+        {
+          "title": "🛡️ Diverifikasi sebelum ditawarkan",
+          "body": "Setiap URL yang ditemukan diperiksa dulu: harus menyajikan byte media sungguhan, bukan halaman error HTML. Apa yang masuk ke folder unduhanmu pasti bisa diputar."
+        },
+        {
+          "title": "🎵 MP3 dari link apa saja yang berhasil diproses",
+          "body": "Di mana pun videonya berhasil diproses, soundtrack-nya ikut — ekstrak audio sebagai MP3 bahkan di platform yang tidak punya pengunduh khusus."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Apakah ini bisa dipakai di situs apa saja?",
+          "a": "Bisa selama halamannya menyajikan medianya secara publik. Dukungan khusus mencakup TikTok, X, Instagram, Facebook, YouTube, Pinterest, Reddit, Threads, Snapchat, Twitch, Vimeo, Dailymotion, LinkedIn dan Telegram; di luar itu, ekstraktor membaca apa pun yang dipublikasikan halaman, yang cukup untuk sebagian besar situs hosting video kecil, blog, dan halaman berita."
+        },
+        {
+          "q": "Bagaimana jika sebuah situs memblokir akses otomatis?",
+          "a": "Sebagian situs menyajikan halaman blokir, bukan markup aslinya, ke IP datacenter. Link seperti itu dicoba lagi lewat alamat yang dijawab situs tersebut — halaman embed atau player biasanya tetap terbuka saat halaman tontonnya tidak — dan jika keduanya gagal, pesan error menyebutkan bahwa situs itu memblokir kami, bukan menebak penyebab lain."
+        },
+        {
+          "q": "Bisakah mengunduh dari situs yang mewajibkan login?",
+          "a": "Tidak. Hanya yang sudah bisa dilihat pengunjung tanpa login yang bisa dijangkau — akun yang dikunci, paywall, dan stream DRM sengaja berada di luar jangkauan."
+        },
+        {
+          "q": "Bagaimana mendapat kualitas terbaik dari situs acak?",
+          "a": "Biarkan kualitas di HD. Saat halaman menawarkan beberapa versi, ekstraktor mengurutkannya berdasarkan resolusi dan memilih yang tertinggi yang sudah terverifikasi, bukan memercayai URL mana pun yang muncul pertama."
+        },
+        {
+          "q": "Kenapa link saya gagal?",
+          "a": "Tiga penyebab yang umum: medianya dikunci di balik login, halamannya tidak pernah menampilkan file langsung (disalurkan lewat player yang dikaburkan), atau situsnya memblokir pengambilan otomatis sama sekali. Pesan error memberi tahu yang mana."
+        }
+      ],
+      "featureList": [
+        "Unduh video dari halaman web publik mana pun, bukan hanya platform besar",
+        "Membaca og:video, contentUrl JSON-LD, sumber <video>, dan konfigurasi player",
+        "Mengurutkan beberapa versi berdasarkan resolusi dan memilih yang terbaik yang sudah terverifikasi",
+        "Ekstraksi MP3 pada setiap link yang berhasil diproses sebagai video",
+        "Resep khusus per situs yang membaca halaman embed saat halaman tontonnya terblokir"
+      ],
+      "steps": [
+        {
+          "name": "Salin link video",
+          "text": "Buka halaman yang memuat video. Salin alamatnya dari bilah peramban, atau pakai tombol Bagikan di situs itu jika ada."
+        },
+        {
+          "name": "Tempel di kotak",
+          "text": "Tempel link ke kotak di bagian atas halaman ini. Alat ini membacanya dan menampilkan pratinjau."
+        },
+        {
+          "name": "Pilih kualitas atau format",
+          "text": "Lihat pratinjau, lalu pilih kualitas atau format yang tersedia."
+        },
+        {
+          "name": "Simpan file",
+          "text": "Simpan. Jika halaman tidak punya video publik, alat ini bilang begitu, bukan memberi file rusak."
+        }
+      ]
+    },
+    "tiktok-downloader": {
+      "brandLabel": "Unduh video TikTok",
+      "metaTitle": "Unduh Video TikTok — MP4 HD, MP3 & Slideshow",
+      "metaDescription": "Unduh video TikTok publik dalam HD, ekstrak soundtrack sebagai MP3, atau simpan semua gambar dari carousel foto — gratis, tanpa login, tanpa instal aplikasi.",
+      "h1": "Unduh Video TikTok — HD, MP3 & Slideshow",
+      "tagline": "Simpan video TikTok dalam 1080p, ekstrak audio MP3, dan unduh carousel foto beserta musik aslinya.",
+      "intro": "Tempel link tiktok.com atau vm.tiktok.com yang publik untuk mengunduh video dalam kualitas aslinya, mengambil soundtrack sebagai MP3, atau menyimpan semua gambar dari carousel foto TikTok — satu per satu atau dalam satu ZIP. Semuanya berjalan di browser kamu, tanpa aplikasi dan tanpa daftar.",
+      "cards": [
+        {
+          "title": "🎬 Video HD, kualitas asli",
+          "body": "Dapatkan klip TikTok publik dalam kualitas sumber 1080p — MP4 aslinya, bukan rekaman layar, jadi tetap tajam saat kamu arsipkan atau tonton ulang."
+        },
+        {
+          "title": "🎵 MP3 dari TikTok apa saja",
+          "body": "Ambil soundtrack dari video atau slideshow apa saja sebagai MP3. Suara yang lagi tren? Ambil dalam hitungan detik tanpa rekam layar."
+        },
+        {
+          "title": "🖼️ Carousel foto",
+          "body": "Slideshow TikTok kembali sebagai galeri lengkap. Lihat tiap gambar, pilih favoritmu, lalu simpan satu per satu atau sebagai ZIP — musik aslinya ikut."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Apakah video TikTok yang diunduh memiliki watermark?",
+          "a": "Aplikasi ini tidak menambahkan watermark atau logo apa pun. Ia menyimpan file yang disajikan TikTok untuk postingan publik tanpa encode ulang, dan tidak menjanjikan penghapusan apa pun yang digambar TikTok sendiri pada video."
+        },
+        {
+          "q": "Apa kualitas video TikTok yang diunduh?",
+          "a": "File sumber yang disajikan TikTok untuk postingan publik — hingga HD 1080p, bukan hasil encode ulang atau rekaman layar."
+        },
+        {
+          "q": "Bisakah saya mengunduh carousel foto (slideshow) TikTok?",
+          "a": "Bisa. Tempel URL slideshow dan aplikasi menampilkan setiap gambar, trek latar, dan — jika TikTok menyediakannya — video slideshow yang sudah dirender, jadi kamu bisa mengambil foto, MP3, atau MP4 dalam satu alur."
+        },
+        {
+          "q": "Bagaimana cara mengekstrak audio MP3 dari video TikTok?",
+          "a": "Tempel URL TikTok, klik Unduh, lalu pakai tombol Ekstrak audio. MP3 langsung dikirim ke perangkatmu — tanpa rekam layar."
+        },
+        {
+          "q": "Kenapa link TikTok saya gagal diproses?",
+          "a": "Pastikan postingannya publik dan URL-nya adalah link berbagi (tiktok.com/@user/video/… atau vm.tiktok.com/…). Postingan yang dikunci, dihapus, dibatasi wilayah, atau dibatasi usia tidak bisa diambil."
+        }
+      ],
+      "featureList": [
+        "Unduh video TikTok publik dalam kualitas HD aslinya",
+        "Ekstrak audio MP3 dari video atau slideshow TikTok apa saja",
+        "Simpan carousel foto TikTok — satu per satu atau sebagai ZIP",
+        "Lihat pratinjau video dan audio sebelum mengunduh",
+        "Tanpa login, tanpa instal aplikasi, tanpa batas unduhan harian"
+      ],
+      "steps": [
+        {
+          "name": "Salin link TikTok",
+          "text": "Buka video di TikTok, ketuk panah Bagikan, lalu Salin tautan. Bentuk tautannya tiktok.com/@user/video/… atau vm.tiktok.com/…."
+        },
+        {
+          "name": "Tempel di kotak",
+          "text": "Tempel link TikTok ke kotak di bagian atas halaman ini. Alat ini membacanya dan menampilkan pratinjau."
+        },
+        {
+          "name": "Pilih kualitas atau format",
+          "text": "Lihat pratinjau, lalu pilih kualitas, atau MP3 jika kamu hanya butuh suaranya."
+        },
+        {
+          "name": "Simpan file",
+          "text": "Simpan ke ponsel atau komputer. Tanpa login dan tanpa aplikasi."
+        }
+      ]
+    },
+    "twitter-video-downloader": {
+      "brandLabel": "Unduh video Twitter/X",
+      "metaTitle": "Unduh Video Twitter / X — Simpan Video & GIF HD",
+      "metaDescription": "Simpan video Twitter atau X dalam HD, termasuk video GIF dan postingan panjang. Tempel URL status twitter.com atau x.com dan unduh MP4-nya, tanpa login.",
+      "h1": "Unduh Video Twitter / X — MP4 HD & GIF",
+      "tagline": "Simpan video Twitter, klip X, dan tweet GIF sebagai MP4 dalam kualitas aslinya.",
+      "intro": "Tempel URL status twitter.com atau x.com apa saja dan alat ini memproses media di baliknya — video HD, GIF, atau thread dengan banyak lampiran — sehingga kamu bisa melihat pratinjau dan mengunduh MP4 langsung ke perangkatmu. Tanpa login, tanpa ekstensi, tidak ada yang dipasang.",
+      "cards": [
+        {
+          "title": "🎬 Unduhan MP4 HD",
+          "body": "Dapatkan bitrate tertinggi yang tersedia dari video tweet apa saja — termasuk postingan berdurasi panjang dan klip dari akun X Premium."
+        },
+        {
+          "title": "🌀 Tweet GIF → MP4",
+          "body": "\"GIF\" Twitter sebenarnya adalah MP4 H.264. Alat ini mengekstraknya sebagai MP4 bersih yang bisa kamu putar ulang, edit, atau konversi."
+        },
+        {
+          "title": "🔁 twitter.com & x.com",
+          "body": "URL twitter.com yang lama dan URL x.com yang baru sama-sama didukung. Tempel yang mana saja — yang penting adalah ID statusnya."
+        },
+        {
+          "title": "🖼️ Beberapa video atau foto dalam satu postingan",
+          "body": "Postingan dengan lebih dari satu lampiran menampilkan setiap video dan foto sesuai urutan di X, jadi Anda bisa memilih mana yang disimpan."
+        },
+        {
+          "title": "🎵 Hanya suaranya sebagai MP3",
+          "body": "Ganti format di samping kotak tempel ke MP3 dan suara video postingan disimpan sebagai file audio, untuk klip yang hanya ingin Anda dengarkan."
+        },
+        {
+          "title": "📱 Tautan dari aplikasi X",
+          "body": "Di aplikasi X, ketuk ikon bagikan di bawah postingan, lalu Salin tautan. Tautan x.com itu langsung berfungsi, begitu juga tautan pendek t.co. Tautan profil bukan postingan, dan alat ini meminta tautan postingannya."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Tautan Twitter dan X mana yang berfungsi?",
+          "a": "x.com/pengguna/status/…, twitter.com/pengguna/status/…, x.com/i/web/status/… dan tautan pendek t.co. Kedua domain membuka postingan yang sama. X tidak punya bagian reels atau video terpisah: video adalah postingan biasa, jadi tempel tautan status-nya. Tautan profil seperti x.com/nama bukan postingan."
+        },
+        {
+          "q": "Bisakah saya mengunduh GIF Twitter sebagai video?",
+          "a": "Bisa. GIF Twitter disimpan sebagai MP4 H.264 — alat ini mengunduhnya sebagai file MP4 bersih dalam kualitas aslinya."
+        },
+        {
+          "q": "Bisakah saya mengunduh video Twitter dalam HD?",
+          "a": "Bisa. Anda mendapat file video yang disajikan X untuk postingan itu, apa adanya dan tanpa encode ulang, jadi klip yang diunggah dalam HD tiba dalam HD. Alat ini tidak menambahkan watermark. Klip berkualitas rendah tetap rendah, karena filenya adalah yang diunggah pemostingnya."
+        },
+        {
+          "q": "Bisakah saya menyimpan postingan dengan beberapa video atau foto?",
+          "a": "Bisa. Postingan dengan lebih dari satu lampiran menampilkan setiap video dan foto, dan Anda menyimpan yang diinginkan. Postingan yang hanya berisi teks tidak punya media, dan alat ini memberi tahu hal itu."
+        },
+        {
+          "q": "Apakah saya perlu login, dan mengapa tautan saya gagal?",
+          "a": "Tidak perlu login, mengikuti akun, atau kunci API. Alat ini membaca apa yang dilihat pengunjung tanpa login. Akun yang dilindungi dilaporkan sebagai privat, postingan yang dihapus atau ditangguhkan sebagai tidak ditemukan, dan postingan hanya teks sebagai tanpa video atau gambar."
+        }
+      ],
+      "featureList": [
+        "Unduh video Twitter dan X dalam HD",
+        "Simpan tweet GIF sebagai file MP4 bersih",
+        "Bisa dipakai dengan URL twitter.com maupun x.com",
+        "Tanpa login, tanpa kunci API Twitter, tanpa instal",
+        "Lihat pratinjau video sebelum mengunduh"
+      ],
+      "steps": [
+        {
+          "name": "Salin link X",
+          "text": "Buka kiriman di X, ketuk ikon bagikan di bawahnya, lalu Salin tautan. Bentuk tautannya x.com/user/status/…."
+        },
+        {
+          "name": "Tempel di kotak",
+          "text": "Tempel link X ke kotak di bagian atas halaman ini. Alat ini membacanya dan menampilkan pratinjau."
+        },
+        {
+          "name": "Pilih kualitas atau format",
+          "text": "Lihat pratinjau, lalu pilih kualitas yang kamu mau."
+        },
+        {
+          "name": "Simpan file",
+          "text": "Simpan ke ponsel atau komputer. Tanpa login dan tanpa aplikasi."
+        }
+      ]
+    },
+    "instagram-downloader": {
+      "brandLabel": "Unduh reels & foto Instagram",
+      "metaTitle": "Unduh Reels & Foto Instagram — Gratis, Tanpa Login",
+      "metaDescription": "Unduh reels Instagram dalam HD, simpan foto tunggal, atau ambil semua gambar dari carousel — tanpa login Instagram dan tanpa aplikasi. Gratis, tanpa batas.",
+      "h1": "Unduh Reels & Foto Instagram — Gratis, Tanpa Login",
+      "tagline": "Simpan reels, foto, dan postingan carousel Instagram dalam resolusi aslinya.",
+      "intro": "Tempel URL Instagram yang publik — reel, foto tunggal, atau carousel — dan alat ini mengekstrak medianya dalam resolusi aslinya. Carousel kembali dengan setiap gambar terpisah, jadi kamu bisa memilih yang kamu mau atau menyimpan semuanya sebagai ZIP. Tanpa login Instagram.",
+      "cards": [
+        {
+          "title": "🎬 Reels dalam HD",
+          "body": "Simpan reels Instagram publik dalam resolusi sumber penuh — vertikal, persegi, atau lanskap — sebagai MP4 aslinya, bukan hasil encode ulang."
+        },
+        {
+          "title": "🖼️ Foto tunggal",
+          "body": "Postingan foto Instagram publik kembali dalam ukuran penuh — tanpa kompresi thumbnail, tanpa perlu screenshot."
+        },
+        {
+          "title": "🗂️ Carousel foto",
+          "body": "Postingan carousel datang sebagai galeri. Pilih gambar yang kamu mau lalu simpan satu per satu, atau unduh seluruhnya sebagai ZIP."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Bisakah saya mengunduh reels Instagram dalam HD?",
+          "a": "Bisa — reels disimpan dalam resolusi sumbernya dan rasio aspek aslinya dipertahankan."
+        },
+        {
+          "q": "Apakah bisa dipakai untuk carousel foto Instagram?",
+          "a": "Ya. Tempel URL /p/ yang berisi beberapa foto dan setiap gambar didaftar terpisah — unduh semuanya sebagai ZIP atau hanya yang kamu mau."
+        },
+        {
+          "q": "Apakah saya perlu login ke Instagram?",
+          "a": "Tidak. Alat ini hanya mengakses postingan yang terlihat publik. Akun yang dikunci, story, dan DM berada di luar cakupan."
+        },
+        {
+          "q": "Bisakah saya mengunduh story Instagram?",
+          "a": "Tidak. Story di luar cakupan — hanya postingan feed publik, reels, IGTV, dan carousel yang didukung."
+        },
+        {
+          "q": "Apakah Instagram melihat siapa yang mengunduh sebuah postingan?",
+          "a": "Tidak. Tidak ada sinyal \"diunduh oleh\" yang ditampilkan ke pembuatnya. Meski begitu, hormati pembuat aslinya dan ketentuan Instagram saat memakai ulang konten."
+        }
+      ],
+      "featureList": [
+        "Unduh reels Instagram dalam HD",
+        "Simpan foto Instagram tunggal dalam resolusi penuh",
+        "Ambil semua gambar dari carousel — satu per satu atau sebagai ZIP",
+        "Tanpa login Instagram",
+        "Hanya postingan publik — akun yang dikunci dan story tidak didukung"
+      ],
+      "steps": [
+        {
+          "name": "Salin link Instagram",
+          "text": "Buka reel atau kiriman di Instagram, ketuk ikon pesawat kertas, lalu Salin link. Di komputer, salin alamat dari bilah peramban. Bentuknya instagram.com/reel/… atau instagram.com/p/…."
+        },
+        {
+          "name": "Tempel di kotak",
+          "text": "Tempel link Instagram ke kotak di bagian atas halaman ini. Alat ini membacanya dan menampilkan pratinjau."
+        },
+        {
+          "name": "Pilih kualitas atau format",
+          "text": "Lihat pratinjau. Untuk carousel, pilih gambar satu per satu atau simpan semuanya sebagai ZIP. Untuk reel, pilih kualitas."
+        },
+        {
+          "name": "Simpan file",
+          "text": "Simpan ke ponsel atau komputer. Tanpa login dan tanpa aplikasi."
+        }
+      ]
+    },
+    "youtube-downloader": {
+      "brandLabel": "Unduh video YouTube & Shorts",
+      "metaTitle": "Unduh Video YouTube & Shorts — MP4 HD & Audio MP3",
+      "metaDescription": "Unduh video dan Shorts YouTube dalam HD sebagai MP4, atau ekstrak audionya sebagai MP3. Tempel link youtube.com/watch, youtu.be, atau /shorts/ — tanpa instal.",
+      "h1": "Unduh Video YouTube & Shorts — MP4 HD & MP3",
+      "tagline": "Simpan video dan Shorts YouTube sebagai MP4 HD atau ekstrak audio MP3 yang bersih.",
+      "intro": "Tempel link youtube.com/watch?v=…, youtu.be/…, atau /shorts/… apa saja. Alat ini memproses streamnya agar kamu bisa melihat pratinjau, menyimpan MP4 dalam HD, atau mengambil soundtrack sebagai MP3 — berguna untuk podcast, kuliah, atau audio yang lagi tren. Video dengan batasan usia, video yang dikunci, dan video khusus anggota tidak didukung.",
+      "cards": [
+        {
+          "title": "🎬 Video MP4 HD",
+          "body": "Dapatkan kualitas MP4 tertinggi yang tersedia — hingga 1080p jika sumbernya mendukung — tanpa ekstensi browser atau aplikasi yang dipasang."
+        },
+        {
+          "title": "🎵 Ekstrak audio MP3",
+          "body": "Ambil soundtrack-nya saja sebagai MP3 yang bersih, untuk musik, kuliah, dan podcast. Di YouTube khusus pendukung, karena audionya kini di balik login."
+        },
+        {
+          "title": "⚡ Siap untuk Shorts",
+          "body": "YouTube Shorts vertikal (/shorts/…) diperlakukan sebagai yang utama — disimpan dalam rasio asli 9:16 pada resolusi sumber."
+        },
+        {
+          "title": "📚 Satu playlist utuh, sekali tempel",
+          "body": "Pendukung bisa menempelkan link playlist?list=… dan otomatis diurai jadi video satu per satu — tanpa duplikat dan diantrekan berurutan."
+        },
+        {
+          "title": "🔗 Semua bentuk tautan YouTube",
+          "body": "Tautan youtube.com/watch?v=…, youtu.be/…, youtube.com/shorts/…, /embed/ dan /live/, serta versi m. dan music. dari tautan watch semuanya berfungsi. Tautan kanal atau profil bukan video, dan alat ini memberi tahu."
+        },
+        {
+          "title": "📲 Bagikan, salin tautan, tempel",
+          "body": "Di aplikasi YouTube ketuk Bagikan di bawah video atau Short, lalu Salin tautan, dan tempel di atas. Berjalan di browser iPhone, Android, dan komputer, tanpa aplikasi tambahan."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Bisakah saya mengunduh YouTube Shorts?",
+          "a": "Bisa. Tempel tautan youtube.com/shorts/… apa pun, atau tautan youtu.be/… yang disalin tombol Bagikan, dan alat ini menyelesaikan alirannya agar Anda bisa melihat pratinjau dan menyimpan MP4. Shorts adalah versi reels YouTube dan tetap vertikal."
+        },
+        {
+          "q": "Bagaimana cara mengunduh Short YouTube sebagai MP3 atau audio?",
+          "a": "Tempel tautan Short dan ganti format ke MP3. MP3 dari YouTube adalah fitur pendukung, karena YouTube menyimpan audionya di balik login. Menyimpan Short sebagai video tetap gratis."
+        },
+        {
+          "q": "Tautan YouTube mana yang berfungsi?",
+          "a": "Tautan youtube.com/watch?v=…, youtu.be/…, youtube.com/shorts/…, /embed/ dan /live/, termasuk versi m. dan music. Tautan daftar putar diperluas menjadi satu baris per video untuk pendukung. Tautan kanal atau profil bukan video, jadi tempel tautan satu video."
+        },
+        {
+          "q": "Berapa kualitas maksimumnya?",
+          "a": "Hingga MP4 1080p jika sumbernya mendukung. Sebagian video maksimal hanya 720p, tergantung unggahan aslinya."
+        },
+        {
+          "q": "Mengapa sebagian video tidak bisa disimpan?",
+          "a": "Video dengan batasan usia, privat, khusus anggota, atau diblokir wilayah tidak bisa diambil. Saat YouTube membatasi ekstraksi gratis untuk sebuah video, alat ini beralih ke pratinjau tersemat agar Anda tetap bisa menontonnya."
+        }
+      ],
+      "featureList": [
+        "Unduh video YouTube sebagai MP4 HD",
+        "Simpan YouTube Shorts dalam format vertikal aslinya",
+        "Ekstrak audio MP3 dari video apa saja",
+        "Lihat pratinjau sebelum mengunduh",
+        "Tanpa ekstensi browser, tanpa instal"
+      ],
+      "steps": [
+        {
+          "name": "Salin link YouTube",
+          "text": "Buka video atau Short di YouTube, ketuk Bagikan di bawahnya, lalu Salin. Bentuk tautannya youtu.be/… atau youtube.com/shorts/…."
+        },
+        {
+          "name": "Tempel di kotak",
+          "text": "Tempel link YouTube ke kotak di bagian atas halaman ini. Alat ini membacanya dan menampilkan pratinjau."
+        },
+        {
+          "name": "Pilih kualitas atau format",
+          "text": "Lihat pratinjau, lalu pilih kualitas, atau MP3 jika kamu hanya butuh suaranya."
+        },
+        {
+          "name": "Simpan file",
+          "text": "Simpan ke ponsel atau komputer. Tanpa login dan tanpa aplikasi."
+        }
+      ]
+    },
+    "facebook-downloader": {
+      "brandLabel": "Unduh video & reels Facebook",
+      "metaTitle": "Unduh Video & Reels Facebook — HD, Tanpa Login",
+      "metaDescription": "Simpan video, klip watch, atau reel Facebook publik dalam HD. Tempel URL facebook.com/.../videos/, fb.watch, atau /reel/ — tanpa login atau ekstensi.",
+      "h1": "Unduh Video & Reels Facebook — HD, Tanpa Login",
+      "tagline": "Unduh video, klip watch, dan reels Facebook dalam HD langsung ke perangkatmu.",
+      "intro": "Tempel URL video, klip watch, atau reel Facebook yang publik — facebook.com/…/videos/…, fb.watch/…, atau facebook.com/reel/… — dan alat ini mengekstrak stream HD untuk pratinjau dan unduhan. Tanpa login Facebook, tanpa ekstensi, tanpa aplikasi. Postingan yang dikunci dan video dari grup yang dikunci tidak bisa diambil.",
+      "cards": [
+        {
+          "title": "🎬 Video HD & klip watch",
+          "body": "Video Facebook publik dan klip Watch datang dalam resolusi sumber saat diunggah — biasanya 720p atau 1080p."
+        },
+        {
+          "title": "🎞️ Reels — vertikal asli",
+          "body": "Facebook Reels disimpan dalam format vertikal asli 9:16, siap dibagikan ulang atau diarsipkan."
+        },
+        {
+          "title": "🔗 Link pendek fb.watch",
+          "body": "URL pendek fb.watch bekerja sama seperti URL facebook.com lengkap — alat ini otomatis menguraikan link pendek ke video di baliknya."
+        },
+        {
+          "title": "👥 Postingan publik Halaman dan grup",
+          "body": "Video di dalam postingan publik (facebook.com/<halaman>/posts/… atau postingan grup publik) diproses sama seperti link langsung ke video. Postingan yang mengharuskan login atau menjadi anggota tidak dapat dibaca."
+        },
+        {
+          "title": "📎 Link bagikan dari aplikasi",
+          "body": "Link facebook.com/share/… yang disalin menu Bagikan untuk video, reel, dan postingan diikuti otomatis sampai ke video aslinya, jadi Anda bisa menempel apa yang diberikan aplikasi."
+        },
+        {
+          "title": "🖼️ Postingan foto juga bisa",
+          "body": "Link facebook.com/photo atau postingan foto diproses menjadi gambarnya, jadi satu kotak cukup untuk video, reel, atau foto."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Bagaimana cara mengunduh reel Facebook di Android atau iPhone?",
+          "a": "Buka reel, ketuk Bagikan lalu Salin link. Buka halaman ini di browser ponsel, tempel link, lalu simpan file-nya. Tidak perlu menginstal apa pun. Reel tetap dalam format vertikal 9:16 aslinya."
+        },
+        {
+          "q": "Bisakah saya mengunduh video dari Facebook Watch, Halaman, dan grup?",
+          "a": "Bisa, selama bersifat publik. Klip Watch (facebook.com/watch/?v=…), video di Halaman, dan video di dalam postingan publik atau grup publik dapat diproses. Jika harus login atau bergabung ke grup untuk melihatnya, alat ini tidak bisa membacanya."
+        },
+        {
+          "q": "Bisakah saya mengunduh video Facebook privat, video grup privat, atau cerita?",
+          "a": "Tidak. Alat ini membuka postingan seperti pengunjung tanpa login, jadi video privat, video grup privat, dan cerita Facebook (yang hanya ditampilkan untuk akun yang login) gagal dengan pesan yang jelas. Alat ini tidak pernah meminta kata sandi Facebook Anda."
+        },
+        {
+          "q": "Link Facebook apa yang berfungsi?",
+          "a": "facebook.com/…/videos/…, fb.watch/…, facebook.com/reel/…, facebook.com/watch/?v=…, link facebook.com/share/…, dan link postingan publik semuanya berfungsi. Tempel yang diberikan menu Bagikan."
+        },
+        {
+          "q": "Apakah ada watermark, dan apakah pengunggah tahu?",
+          "a": "Alat ini tidak menambahkan watermark atau logo: Anda menyimpan file yang disajikan Facebook untuk video itu. Tidak ada pemberitahuan «diunduh oleh», jadi pengunggah tidak diberi tahu. Hormati kreator dan ketentuan Facebook saat memakai ulang kontennya."
+        }
+      ],
+      "featureList": [
+        "Unduh video Facebook dalam HD",
+        "Simpan Facebook Reels dalam format vertikal aslinya",
+        "Bisa dipakai dengan link pendek fb.watch",
+        "Hanya postingan publik — tanpa login, tanpa ekstensi",
+        "Lihat pratinjau video sebelum mengunduh"
+      ],
+      "steps": [
+        {
+          "name": "Salin link Facebook",
+          "text": "Buka video atau reel publik di Facebook, ketuk Bagikan, lalu Salin tautan. Bentuk tautannya fb.watch/… atau facebook.com/reel/…."
+        },
+        {
+          "name": "Tempel di kotak",
+          "text": "Tempel link Facebook ke kotak di bagian atas halaman ini. Alat ini membacanya dan menampilkan pratinjau."
+        },
+        {
+          "name": "Pilih kualitas atau format",
+          "text": "Lihat pratinjau, lalu pilih kualitas, atau MP3 jika kamu hanya butuh suaranya."
+        },
+        {
+          "name": "Simpan file",
+          "text": "Simpan ke ponsel atau komputer. Tanpa login dan tanpa aplikasi."
+        }
+      ]
+    },
+    "pinterest-downloader": {
+      "brandLabel": "Unduh video & gambar Pinterest",
+      "metaTitle": "Unduh Video & Gambar Pinterest — Tanpa Login",
+      "metaDescription": "Unduh video dan gambar pin Pinterest dalam kualitas penuh. Tempel link pinterest.com/pin/ atau pin.it dan simpan medianya — gratis, tanpa login, tanpa aplikasi.",
+      "h1": "Unduh Video & Gambar Pinterest — Gratis, Tanpa Login",
+      "tagline": "Simpan pin video dan gambar resolusi penuh dari Pinterest langsung ke perangkatmu.",
+      "intro": "Tempel link pinterest.com/pin/… atau pin.it/… apa saja dan alat ini memproses media di baliknya — video idea pin atau gambar ukuran penuh — sehingga kamu bisa melihat pratinjau dan mengunduhnya langsung. Tanpa login Pinterest, tanpa ekstensi browser, tidak ada yang dipasang. Board yang dikunci dan pin rahasia tidak bisa diambil.",
+      "cards": [
+        {
+          "title": "🎬 Pin video dalam HD",
+          "body": "Video idea pin Pinterest disimpan dalam kualitas sumber sebagai MP4 bersih — tanpa rekam layar, tanpa encode ulang."
+        },
+        {
+          "title": "🖼️ Gambar resolusi penuh",
+          "body": "Pin gambar diunduh dalam ukuran penuh, bukan thumbnail terkompresi yang ditampilkan aplikasi — ideal untuk moodboard dan referensi."
+        },
+        {
+          "title": "🔗 Link pendek pin.it",
+          "body": "URL pendek pin.it bekerja sama seperti link pinterest.com lengkap — alat ini otomatis menguraikan link pendek ke pin di baliknya."
+        },
+        {
+          "title": "📚 Unduh seluruh board",
+          "body": "Link board diurai menjadi pin-pinnya lewat feed publik board — setiap pin menjadi satu baris yang bisa kamu proses sekaligus."
+        },
+        {
+          "title": "🎞️ Pin video, pin ide, dan pin gambar",
+          "body": "Pin video disimpan sebagai file MP4 terbesar yang disediakan Pinterest. Pin ide menyimpan video pertamanya. Pin yang hanya berisi gambar menyimpan gambar aslinya."
+        },
+        {
+          "title": "🧼 Tanpa watermark atau logo tambahan",
+          "body": "File yang disimpan adalah file yang disajikan Pinterest untuk pin itu. Alat ini tidak menempelkan apa pun dan tidak meng-encode ulang, jadi gambar atau video yang tersimpan bersih untuk folder referensi atau mood board."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Bisakah saya mengunduh video, pin ide, dan reel Pinterest?",
+          "a": "Bisa. Tempel link pin dan alat ini mengambil MP4-nya agar Anda bisa melihat pratinjau dan menyimpannya. Pinterest tidak punya jenis link reel tersendiri: video vertikal pendeknya adalah pin video dan pin ide, dan masing-masing punya link pin biasa yang berfungsi di sini."
+        },
+        {
+          "q": "Bagaimana cara mengunduh gambar Pinterest tanpa aplikasi?",
+          "a": "Buka pin, ketuk Bagikan, Salin link, tempel ke kotak di halaman ini, lalu simpan gambarnya. Berfungsi di browser ponsel atau desktop mana pun, tanpa aplikasi, tanpa ekstensi, dan tanpa akun Pinterest. File-nya adalah gambar asli ukuran penuh, bukan pratinjau terkompresi yang tampil di feed."
+        },
+        {
+          "q": "Link Pinterest apa yang berfungsi? Bagaimana dengan pin.it?",
+          "a": "Link ke satu pin: pinterest.com/pin/…, domain negara seperti pinterest.co.uk/pin/…, dan link pendek pin.it/… yang diikuti alat ini sampai ke pin. Salin link dari menu Bagikan pada pin, bukan dari halaman pencarian atau profil."
+        },
+        {
+          "q": "Apakah alat ini menghapus watermark Pinterest?",
+          "a": "Tidak ada yang perlu dihapus: alat ini menyimpan file yang disajikan Pinterest untuk pin itu dan tidak menambahkan watermark maupun logo."
+        },
+        {
+          "q": "Bisakah saya mengunduh satu papan penuh atau profil?",
+          "a": "Link papan diperluas menjadi pin-pinnya bagi pendukung: tempel dan setiap pin menjadi barisnya sendiri di antrean. Link profil bukan pin, jadi alat ini meminta link pin atau papan. Papan privat dan pin rahasia tidak dapat diunduh."
+        }
+      ],
+      "featureList": [
+        "Unduh pin video Pinterest dalam HD",
+        "Simpan gambar Pinterest dalam resolusi penuh",
+        "Bisa dipakai dengan link pendek pin.it",
+        "Tanpa login Pinterest, tanpa ekstensi, tanpa instal",
+        "Lihat pratinjau media sebelum mengunduh"
+      ],
+      "steps": [
+        {
+          "name": "Salin link Pinterest",
+          "text": "Buka pin di Pinterest, ketuk Bagikan, lalu Salin tautan. Bentuk tautannya pin.it/… atau pinterest.com/pin/…."
+        },
+        {
+          "name": "Tempel di kotak",
+          "text": "Tempel link Pinterest ke kotak di bagian atas halaman ini. Alat ini membacanya dan menampilkan pratinjau."
+        },
+        {
+          "name": "Pilih kualitas atau format",
+          "text": "Lihat pratinjau, lalu pilih kualitas video atau gambar ukuran penuh."
+        },
+        {
+          "name": "Simpan file",
+          "text": "Simpan ke ponsel atau komputer. Tanpa login dan tanpa aplikasi."
+        }
+      ]
+    },
+    "reddit-video-downloader": {
+      "brandLabel": "Unduh video Reddit",
+      "metaTitle": "Unduh Video Reddit — Simpan Video v.redd.it dengan Suara",
+      "metaDescription": "Unduh video Reddit dalam HD lengkap dengan suara. Reddit menyimpan video dan audio terpisah — alat ini menggabungkannya. Tempel link reddit.com atau v.redd.it.",
+      "h1": "Unduh Video Reddit — HD, dengan Suara",
+      "tagline": "Simpan video Reddit dengan trek audio yang sudah digabung kembali — seperti seharusnya.",
+      "intro": "Reddit menyimpan video dan audio sebuah postingan sebagai dua stream terpisah, itulah sebabnya \"simpan video\" biasa menghasilkan klip tanpa suara. Tempel link reddit.com/r/…/comments/… atau v.redd.it/… apa saja dan alat ini memproses kedua stream lalu menggabungkannya agar kamu mendapat video dengan suara. Tanpa login, tanpa ekstensi, tidak ada yang dipasang.",
+      "cards": [
+        {
+          "title": "🔊 Video dengan suara",
+          "body": "Reddit memisahkan video dan audio ke file berbeda. Alat ini mengambil keduanya lalu menggabungkannya, jadi unduhanmu bukan klip tanpa suara."
+        },
+        {
+          "title": "🎬 Kualitas HD",
+          "body": "Klip disimpan dalam resolusi tertinggi yang ditawarkan postingan aslinya — hingga 1080p untuk video v.redd.it yang di-host Reddit."
+        },
+        {
+          "title": "🔗 Semua jenis link Reddit",
+          "body": "Permalink komentar lengkap, link berbagi /s/, dan URL pendek v.redd.it / redd.it semuanya didukung — tempel yang mana saja."
+        },
+        {
+          "title": "📚 Impor seluruh subreddit",
+          "body": "Tempel halaman subreddit atau pengguna dan postingan bermedia menjadi baris antrean — hanya video dan gambar, postingan sematan moderator dilewati."
+        },
+        {
+          "title": "📱 Salin, tempel, simpan",
+          "body": "Di aplikasi Reddit ketuk Bagikan lalu Salin tautan pada postingan, atau salin alamatnya di komputer. Tempel di atas dan simpan satu MP4 yang sudah berisi suara. Tanpa akun Reddit dan tanpa instalasi."
+        },
+        {
+          "title": "🎚️ HD atau Hemat data",
+          "body": "HD menyimpan versi gabungan tertinggi yang didaftarkan Reddit untuk postingan. Hemat data menyimpan yang terkecil, untuk file lebih ringan."
+        },
+        {
+          "title": "🔁 GIF dan crosspost",
+          "body": "GIF yang di-host Reddit tersimpan sebagai MP4, dan crosspost mengarah ke video asli yang di-host."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Kenapa video Reddit terunduh tanpa suara di tempat lain?",
+          "a": "Reddit menyimpan video dan audio sebagai dua stream terpisah. \"Simpan\" biasa hanya mengambil videonya. Alat ini mengambil keduanya lalu menggabungkannya agar unduhan punya suara."
+        },
+        {
+          "q": "Bagaimana cara mengunduh video Reddit lewat tautan?",
+          "a": "Buka postingan, ketuk Bagikan, lalu Salin tautan. Tempel di kotak pada halaman ini, pilih HD atau Hemat data, lalu simpan. Anda mendapat satu MP4 dengan suara yang sudah digabung, gratis dan tanpa login Reddit."
+        },
+        {
+          "q": "Format tautan Reddit apa yang berfungsi?",
+          "a": "Tautan permanen reddit.com/r/…/comments/… (juga di old.reddit.com dan m.reddit.com), postingan reddit.com/user/…/comments/…, tautan /s/ dari aplikasi, tautan video v.redd.it/… dan tautan pendek redd.it/…. Tautan v.redd.it diikuti dulu ke postingannya. Tautan subreddit atau pengguna diperluas menjadi antrean untuk pendukung."
+        },
+        {
+          "q": "Bisakah saya menyimpan video Reddit dalam HD?",
+          "a": "Bisa. HD menyimpan versi tertinggi yang didaftarkan Reddit untuk postingan, hingga 1080p pada video v.redd.it, dan Hemat data menyimpan yang terkecil. Video dan audio tergabung dalam kedua pilihan."
+        },
+        {
+          "q": "Postingan Reddit mana yang tidak bisa diunduh?",
+          "a": "Postingan teks dan tautan tidak punya video. Postingan di komunitas privat atau karantina, postingan dengan batasan usia, dan postingan yang dihapus tidak bisa diambil, dan alat ini tidak pernah meminta login Reddit Anda. Video yang hanya disematkan Reddit dari situs lain bukan video Reddit: tempel tautan situs aslinya."
+        }
+      ],
+      "featureList": [
+        "Unduh video Reddit dengan audio yang sudah digabung",
+        "Simpan klip v.redd.it dalam HD",
+        "Bisa dipakai dengan permalink, link berbagi /s/, dan redd.it",
+        "GIF yang di-host Reddit disimpan sebagai MP4",
+        "Tanpa login, tanpa aplikasi, tanpa ekstensi"
+      ],
+      "steps": [
+        {
+          "name": "Salin link Reddit",
+          "text": "Buka kiriman di Reddit, ketuk Bagikan, lalu Salin tautan. Di komputer, salin alamat dari bilah peramban. Bentuknya reddit.com/r/…/comments/… atau v.redd.it/…."
+        },
+        {
+          "name": "Tempel di kotak",
+          "text": "Tempel link Reddit ke kotak di bagian atas halaman ini. Alat ini membacanya dan menampilkan pratinjau."
+        },
+        {
+          "name": "Pilih kualitas atau format",
+          "text": "Lihat pratinjau, lalu pilih kualitas yang kamu mau."
+        },
+        {
+          "name": "Simpan file",
+          "text": "Simpan. Video dan suaranya sudah digabung dalam satu file."
+        }
+      ]
+    },
+    "threads-video-downloader": {
+      "brandLabel": "Unduh video & foto Threads",
+      "metaTitle": "Unduh Video & Foto Threads — Simpan Post, Tanpa Login",
+      "metaDescription": "Unduh video dan foto dari Threads (threads.net) dalam kualitas penuh. Tempel link threads.net/@user/post dan simpan medianya — gratis, tanpa login.",
+      "h1": "Unduh Video & Foto Threads — Gratis, Tanpa Login",
+      "tagline": "Simpan video dan foto dari postingan Threads dalam kualitas aslinya.",
+      "intro": "Tempel URL postingan threads.net (atau threads.com) apa saja — threads.net/@username/post/… — dan alat ini memproses media yang dilampirkan agar kamu bisa melihat pratinjau dan mengunduh video atau fotonya langsung. Tanpa login Threads atau Instagram, tanpa ekstensi, tidak ada yang dipasang. Profil yang dikunci tidak bisa diambil.",
+      "cards": [
+        {
+          "title": "🎬 Video dalam HD",
+          "body": "Postingan video Threads disimpan dalam resolusi sumber sebagai MP4 bersih — tanpa encode ulang, tanpa penurunan kualitas."
+        },
+        {
+          "title": "🖼️ Foto ukuran penuh",
+          "body": "Foto tunggal dan postingan gambar diunduh dalam resolusi penuh, bukan pratinjau terkompresi di feed."
+        },
+        {
+          "title": "🧵 threads.net & threads.com",
+          "body": "Domain threads.net maupun threads.com yang lebih baru sama-sama berfungsi, begitu juga link pendek /t/ — tempel yang kamu salin."
+        },
+        {
+          "title": "📱 Tautan dari aplikasi Threads",
+          "body": "Di aplikasi Threads ketuk ikon pesawat kertas di bawah postingan, lalu Salin tautan. Tautan bagikan itu diikuti ke postingan aslinya, jadi langsung berfungsi. Tanpa login Threads atau Instagram."
+        },
+        {
+          "title": "📝 Postingan hanya teks diberi tahu",
+          "body": "Postingan tanpa video atau foto mengembalikan pesan jelas bahwa tidak ada yang bisa diunduh, bukan file kosong."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Bisakah saya mengunduh video dari Threads?",
+          "a": "Bisa. Tempel tautan postingan Threads yang publik dan alat ini menyelesaikan videonya agar Anda bisa melihat pratinjau dan menyimpan MP4. Di aplikasi, ketuk ikon pesawat kertas, Salin tautan, lalu tempel di sini. Tidak perlu login."
+        },
+        {
+          "q": "Bagaimana cara mengunduh foto dan gambar Threads?",
+          "a": "Tempel tautan postingan. Postingan berisi foto menampilkan foto yang terlihat di tampilan sematnya, dan satu foto disimpan dalam ukuran penuh. Postingan dengan video menyimpan video itu, dan carousel panjang mungkin memberi lebih sedikit foto daripada isi postingan."
+        },
+        {
+          "q": "Apakah saya perlu login Threads atau Instagram?",
+          "a": "Tidak. Hanya postingan yang terlihat publik yang diakses. Postingan dari profil yang dikunci tidak bisa diunduh."
+        },
+        {
+          "q": "Tautan Threads mana yang berfungsi?",
+          "a": "threads.net/@pengguna/post/…, threads.com/@pengguna/post/…, tautan pendek threads.net/t/… dan tautan threads.com/share/… yang disalin aplikasi. Tautan profil seperti threads.net/@pengguna bukan postingan, dan alat ini meminta tautan postingannya."
+        },
+        {
+          "q": "Apa kualitas video Threads yang diunduh, dan apakah ada watermark?",
+          "a": "Anda mendapat file yang disajikan Threads untuk postingan itu, disimpan apa adanya. Aplikasi tidak melakukan encode ulang atau menambah watermark, dan resolusinya sama dengan yang diunggah pemosting."
+        }
+      ],
+      "featureList": [
+        "Unduh video Threads dalam HD",
+        "Simpan foto Threads dalam resolusi penuh",
+        "Bisa dipakai dengan URL threads.net dan threads.com",
+        "Tanpa login Threads atau Instagram",
+        "Lihat pratinjau media sebelum mengunduh"
+      ],
+      "steps": [
+        {
+          "name": "Salin link Threads",
+          "text": "Buka kiriman di Threads, ketuk ikon pesawat kertas, lalu Salin link. Bentuk tautannya threads.net/@user/post/…."
+        },
+        {
+          "name": "Tempel di kotak",
+          "text": "Tempel link Threads ke kotak di bagian atas halaman ini. Alat ini membacanya dan menampilkan pratinjau."
+        },
+        {
+          "name": "Pilih kualitas atau format",
+          "text": "Lihat pratinjau, lalu pilih kualitas yang kamu mau."
+        },
+        {
+          "name": "Simpan file",
+          "text": "Simpan ke ponsel atau komputer. Tanpa login dan tanpa aplikasi."
+        }
+      ]
+    },
+    "snapchat-downloader": {
+      "brandLabel": "Unduh video Snapchat Spotlight",
+      "metaTitle": "Unduh Video Snapchat Spotlight — Tanpa Login",
+      "metaDescription": "Unduh video Snapchat Spotlight publik dalam HD. Tempel link snapchat.com/spotlight atau story.snapchat.com dan simpan MP4-nya — gratis, tanpa login.",
+      "h1": "Unduh Video Snapchat Spotlight — HD, Tanpa Login",
+      "tagline": "Simpan klip Snapchat Spotlight publik dan story publik langsung ke perangkatmu.",
+      "intro": "Tempel link Snapchat yang publik — snapchat.com/spotlight/… atau story.snapchat.com/… — dan alat ini memproses kliknya agar kamu bisa melihat pratinjau dan mengunduh MP4-nya. Tanpa login Snapchat, tanpa aplikasi, tanpa ekstensi. Snap yang dikunci dan pesan yang menghilang tidak bisa diakses — hanya konten yang dipublikasikan Snapchat secara publik.",
+      "cards": [
+        {
+          "title": "🎬 Spotlight dalam HD",
+          "body": "Klip Snapchat Spotlight publik disimpan dalam resolusi sumber sebagai MP4 vertikal yang bersih — siap dibagikan ulang atau diarsipkan."
+        },
+        {
+          "title": "📖 Story publik",
+          "body": "Story profil publik di story.snapchat.com diproses dengan cara yang sama — lihat pratinjau kliknya, lalu unduh."
+        },
+        {
+          "title": "🔒 Hanya konten publik",
+          "body": "Hanya konten yang dipublikasikan Snapchat secara publik yang bisa diambil. Snap yang dikunci, obrolan, dan pesan yang menghilang tidak pernah bisa diakses."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Bisakah saya mengunduh video Snapchat Spotlight?",
+          "a": "Bisa — tempel link snapchat.com/spotlight/… dan alat ini memproses MP4-nya agar kamu bisa melihat pratinjau dan menyimpannya."
+        },
+        {
+          "q": "Bisakah saya mengunduh snap atau obrolan yang dikunci milik seseorang?",
+          "a": "Tidak. Hanya konten yang dipublikasikan secara publik (Spotlight dan story profil publik) yang bisa diakses. Snap dan pesan yang dikunci tidak pernah masuk cakupan."
+        },
+        {
+          "q": "Apakah orang itu akan tahu saya menyimpan klip Spotlight-nya?",
+          "a": "Tidak ada notifikasi \"diunduh oleh\" untuk konten Spotlight publik. Hormati pembuatnya dan ketentuan Snapchat saat memakainya ulang."
+        },
+        {
+          "q": "Format URL Snapchat apa yang didukung?",
+          "a": "snapchat.com/spotlight/…, story.snapchat.com/…, dan link pendek snapchat.com/t/… paling cocok."
+        },
+        {
+          "q": "Kenapa link Snapchat saya gagal diproses?",
+          "a": "Pastikan itu link Spotlight publik atau story publik. Snap yang dikunci, story yang sudah kedaluwarsa, dan link profil tanpa media publik tidak bisa diambil."
+        }
+      ],
+      "featureList": [
+        "Unduh klip Snapchat Spotlight publik dalam HD",
+        "Simpan story profil publik sebagai MP4",
+        "Format vertikal asli tetap terjaga",
+        "Tanpa login Snapchat, tanpa aplikasi, tanpa ekstensi",
+        "Hanya konten publik — snap yang dikunci tidak pernah diakses"
+      ],
+      "steps": [
+        {
+          "name": "Salin link Snapchat",
+          "text": "Buka Spotlight atau cerita publik di Snapchat, ketuk Bagikan, lalu Salin link. Bentuk tautannya snapchat.com/spotlight/… atau story.snapchat.com/…."
+        },
+        {
+          "name": "Tempel di kotak",
+          "text": "Tempel link Snapchat ke kotak di bagian atas halaman ini. Alat ini membacanya dan menampilkan pratinjau."
+        },
+        {
+          "name": "Pilih kualitas atau format",
+          "text": "Lihat pratinjau, lalu pilih kualitas yang kamu mau."
+        },
+        {
+          "name": "Simpan file",
+          "text": "Simpan ke ponsel atau komputer. Tanpa login dan tanpa aplikasi."
+        }
+      ]
+    },
+    "twitch-clip-downloader": {
+      "brandLabel": "Unduh klip & VOD Twitch",
+      "metaTitle": "Unduh Klip Twitch — Simpan Klip & VOD dalam HD",
+      "metaDescription": "Unduh klip dan VOD Twitch dalam HD sebagai MP4. Tempel link clips.twitch.tv, twitch.tv/…/clip/, atau twitch.tv/videos/ dan simpan — gratis, tanpa login.",
+      "h1": "Unduh Klip & VOD Twitch — MP4 HD",
+      "tagline": "Simpan klip Twitch dan siaran lampau (VOD) sebagai MP4 dalam kualitas aslinya.",
+      "intro": "Tempel link klip atau VOD Twitch — clips.twitch.tv/…, twitch.tv/<channel>/clip/…, atau twitch.tv/videos/… — dan alat ini memproses streamnya agar kamu bisa melihat pratinjau dan mengunduh MP4-nya. Tanpa login Twitch, tanpa ekstensi, tidak ada yang dipasang. VOD khusus subscriber dan konten di balik paywall tidak bisa diambil.",
+      "cards": [
+        {
+          "title": "🎬 Klip dalam HD",
+          "body": "Klip Twitch disimpan dalam resolusi sumber sebagai MP4 bersih — pas untuk kompilasi, reaksi, atau dibagikan ulang di luar platform."
+        },
+        {
+          "title": "📼 Unduh VOD",
+          "body": "Siaran lampau (twitch.tv/videos/…) diproses dengan cara yang sama, jadi kamu bisa mengarsipkan sebuah siaran sebelum kedaluwarsa dari channel."
+        },
+        {
+          "title": "🔗 Link klip & channel",
+          "body": "Link pendek clips.twitch.tv maupun URL lengkap twitch.tv/<channel>/clip/… sama-sama didukung — tempel yang kamu salin."
+        },
+        {
+          "title": "🎞️ Klip, VOD, atau siaran langsung",
+          "body": "Klip adalah file MP4 pendek yang disimpan Twitch. Siaran lampau berfungsi lewat tautan twitch.tv/videos/…, dan yang sangat panjang butuh waktu lebih lama. Siaran langsung belum punya file sampai selesai. Tombol Clip di Twitch memotong hanya bagian yang Anda mau."
+        },
+        {
+          "title": "🎚️ HD atau Hemat data",
+          "body": "HD menyimpan versi beresolusi tertinggi yang didaftarkan Twitch untuk klip. Hemat data menyimpan yang terkecil, untuk file lebih ringan di koneksi lambat."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Bisakah saya mengunduh klip Twitch?",
+          "a": "Bisa — tempel link clips.twitch.tv atau twitch.tv/<channel>/clip/… dan alat ini memproses MP4-nya agar kamu bisa melihat pratinjau dan menyimpannya."
+        },
+        {
+          "q": "Tautan Twitch mana yang berfungsi?",
+          "a": "clips.twitch.tv/<slug> dan twitch.tv/<kanal>/clip/<slug>. Di Twitch, buka klip, klik Bagikan, lalu Salin tautan. Tautan kanal seperti twitch.tv/nama, atau siaran yang masih berlangsung, belum punya klip atau siaran selesai untuk disimpan."
+        },
+        {
+          "q": "Bisakah saya mengunduh VOD Twitch utuh?",
+          "a": "Bisa, siaran lampau yang publik (twitch.tv/videos/…) bisa diunduh. VOD yang sangat panjang butuh waktu lebih lama untuk diproses."
+        },
+        {
+          "q": "Apa kualitas klip yang diunduh?",
+          "a": "HD menyimpan versi beresolusi tertinggi yang didaftarkan Twitch untuk klip, sering 1080p untuk klip dari siaran HD. Hemat data menyimpan yang terkecil. File-nya adalah klip seperti yang disimpan Twitch, tanpa tambahan apa pun."
+        },
+        {
+          "q": "Mengapa tautan Twitch saya gagal?",
+          "a": "Klip mungkin sudah dihapus atau dibatasi wilayah, atau tautannya halaman kanal atau siaran langsung, bukan klip atau VOD. VOD khusus pelanggan dan apa pun di balik login tidak bisa diambil, dan alat ini tidak pernah meminta kata sandi Twitch Anda."
+        }
+      ],
+      "featureList": [
+        "Unduh klip Twitch dalam MP4 HD",
+        "Simpan VOD publik (siaran lampau)",
+        "Bisa dipakai dengan clips.twitch.tv dan link klip channel",
+        "Tanpa login Twitch, tanpa ekstensi, tanpa instal",
+        "Lihat pratinjau klip sebelum mengunduh"
+      ],
+      "steps": [
+        {
+          "name": "Salin link Twitch",
+          "text": "Buka klip di Twitch, klik Bagikan, lalu Salin tautan. Bentuk tautannya clips.twitch.tv/… atau twitch.tv/channel/clip/…."
+        },
+        {
+          "name": "Tempel di kotak",
+          "text": "Tempel link Twitch ke kotak di bagian atas halaman ini. Alat ini membacanya dan menampilkan pratinjau."
+        },
+        {
+          "name": "Pilih kualitas atau format",
+          "text": "Lihat pratinjau, lalu pilih kualitas yang kamu mau."
+        },
+        {
+          "name": "Simpan file",
+          "text": "Simpan ke ponsel atau komputer. Tanpa login dan tanpa aplikasi."
+        }
+      ]
+    },
+    "vimeo-downloader": {
+      "brandLabel": "Unduh video Vimeo",
+      "metaTitle": "Vimeo ke MP4: Unduh Video Vimeo dalam HD",
+      "metaDescription": "Ubah link Vimeo publik jadi file MP4. Tempel link vimeo.com, pilih HD atau Hemat data, lalu simpan — gratis, tanpa login, tanpa instal apa pun.",
+      "h1": "Vimeo ke MP4: Unduh Video Vimeo dalam HD",
+      "tagline": "Simpan video Vimeo publik sebagai MP4 dalam kualitas tertinggi yang ditawarkan sumbernya.",
+      "intro": "Tempel link vimeo.com yang publik dan dapatkan videonya sebagai MP4 yang bisa kamu pratinjau dan simpan. Alat ini membaca konfigurasi player Vimeo sendiri dan mengembalikan MP4 progresif langsung dalam kualitas terbaik yang ditawarkan video (umumnya hingga 1080p). Tanpa login Vimeo, tanpa ekstensi, tidak ada yang dipasang. Video privat, yang dilindungi kata sandi, atau dibatasi domain tidak bisa diambil, begitu juga sedikit video yang hanya di-streaming Vimeo.",
+      "cards": [
+        {
+          "title": "🎬 Unduhan MP4 HD",
+          "body": "Video Vimeo publik disimpan dalam versi progresif tertinggi yang tersedia — umumnya hingga 1080p — sebagai MP4 bersih."
+        },
+        {
+          "title": "⚡ Langsung dari Vimeo",
+          "body": "Video diproses lewat konfigurasi player Vimeo sendiri, jadi kamu mendapat file progresif sungguhan — bukan rekaman layar atau hasil encode ulang."
+        },
+        {
+          "title": "🎚️ Peka kualitas",
+          "body": "Pilih HD untuk versi terbaik atau Data saver untuk file yang lebih ringan — alat ini memilih sumber progresif yang sesuai."
+        },
+        {
+          "title": "📚 Channel & pengguna sekali proses",
+          "body": "Link channel atau pengguna Vimeo diurai menjadi video publiknya lewat feed — antrekan semuanya, tidak perlu menempel satu per satu."
+        },
+        {
+          "title": "🔄 Vimeo ke MP4 tanpa konverter",
+          "body": "Tidak ada yang perlu dikonversi atau diunggah. Vimeo menerbitkan MP4 siap pakai untuk sebagian besar video publik, dan alat ini menyimpan file itu langsung ke perangkat Anda. Gratis dan tanpa akun."
+        },
+        {
+          "title": "▶️ Saat video hanya bisa diputar",
+          "body": "Sebagian video Vimeo hanya dirilis sebagai aliran adaptif tanpa file MP4. Untuk itu alat ini menampilkan pemutar agar Anda bisa menontonnya, dan menyatakan bahwa video tidak bisa disimpan sebagai file."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Bagaimana mengubah link Vimeo menjadi MP4?",
+          "a": "Tempel link vimeo.com di atas, periksa pratinjau, pilih HD atau Hemat data, lalu simpan. Tidak ada langkah konversi: Vimeo menyediakan MP4 jadi untuk sebagian besar video publik dan alat ini mengunduh file itu. Jika video tidak punya MP4, video hanya bisa diputar, tidak bisa disimpan."
+        },
+        {
+          "q": "Tautan Vimeo mana yang berfungsi?",
+          "a": "Tautan vimeo.com/<angka>, player.vimeo.com/video/<angka> dan www.vimeo.com. Salin alamat dari bilah browser atau dari dialog Bagikan di Vimeo. Tautan kanal atau pengguna diperluas menjadi antrean video publik mereka, bukan satu video."
+        },
+        {
+          "q": "Kualitas apa yang saya dapat?",
+          "a": "Versi progresif tertinggi yang ditawarkan videonya — sering kali hingga 1080p. Pakai opsi Data saver untuk file yang lebih kecil."
+        },
+        {
+          "q": "Kenapa video Vimeo hanya bisa di-stream dan tidak bisa diunduh?",
+          "a": "Sebagian video Vimeo hanya disajikan sebagai DASH adaptif tanpa MP4 progresif. Video seperti itu tidak bisa disimpan sebagai satu file."
+        },
+        {
+          "q": "Mengapa tautan Vimeo saya gagal, dan video apa yang tidak bisa disimpan?",
+          "a": "Video privat, dilindungi kata sandi, dan yang dibatasi domain tidak bisa diambil, dan alat ini tidak pernah meminta login Vimeo. Video yang dihapus, atau tautan yang bukan halaman video vimeo.com/<angka>, juga gagal. Video yang hanya streaming menampilkan pemutar, bukan file."
+        }
+      ],
+      "featureList": [
+        "Unduh video Vimeo publik sebagai MP4 HD",
+        "File progresif langsung lewat konfigurasi player Vimeo",
+        "Pilihan kualitas HD atau Data saver",
+        "Tanpa login Vimeo, tanpa ekstensi, tanpa instal",
+        "Lihat pratinjau video sebelum mengunduh"
+      ],
+      "steps": [
+        {
+          "name": "Salin link Vimeo",
+          "text": "Buka video di Vimeo, klik ikon Bagikan, lalu salin tautannya. Bentuk tautannya vimeo.com/123456789."
+        },
+        {
+          "name": "Tempel di kotak",
+          "text": "Tempel link Vimeo ke kotak di bagian atas halaman ini. Alat ini membacanya dan menampilkan pratinjau."
+        },
+        {
+          "name": "Pilih kualitas atau format",
+          "text": "Periksa pratinjau, lalu pilih HD untuk MP4 kualitas tertinggi atau Hemat data untuk file lebih kecil."
+        },
+        {
+          "name": "Simpan file",
+          "text": "Simpan ke ponsel atau komputer. Tanpa login dan tanpa aplikasi."
+        }
+      ]
+    },
+    "dailymotion-downloader": {
+      "brandLabel": "Pengunduh video Dailymotion",
+      "metaTitle": "Unduh Video Dailymotion sebagai MP4, Tanpa Login",
+      "metaDescription": "Unduh video publik Dailymotion sebagai MP4. Tempel link dailymotion.com atau dai.ly lalu simpan filenya seketika: gratis, tanpa login, tanpa pasang aplikasi.",
+      "h1": "Unduh Video Dailymotion: MP4, Tanpa Login",
+      "tagline": "Simpan video publik Dailymotion sebagai file MP4 di ponsel atau komputer Anda.",
+      "intro": "Tempel link publik dailymotion.com/video/… atau dai.ly/… dan alat ini memproses videonya, menampilkan pratinjau, lalu membiarkan Anda menyimpannya sebagai file. Tanpa akun Dailymotion, tanpa ekstensi, tanpa pemasangan apa pun. Video yang memerlukan login atau dibatasi untuk penonton tertentu tidak bisa diambil.",
+      "cards": [
+        {
+          "title": "🎬 Video disimpan sebagai MP4",
+          "body": "Video publik Dailymotion diproses menjadi satu file video yang bisa Anda lihat dulu pratinjaunya lalu simpan."
+        },
+        {
+          "title": "🔗 Link pendek juga bisa",
+          "body": "Alamat lengkap dailymotion.com/video/… maupun link pendek dai.ly/… dari tombol Bagikan sama-sama dikenali."
+        },
+        {
+          "title": "🎚️ Peka kualitas",
+          "body": "Pilih HD untuk versi terbaik dari sumbernya atau Hemat data untuk file yang lebih ringan."
+        },
+        {
+          "title": "🎵 Audio sebagai MP3",
+          "body": "Ubah format ke MP3 dan link Dailymotion memberimu suaranya saja, untuk ceramah, musik, dan acara yang hanya ingin kamu dengarkan."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Bisakah saya mengunduh video Dailymotion apa pun?",
+          "a": "Video publik bisa disimpan. Video yang memerlukan login, atau yang dibatasi pengunggah untuk penonton atau wilayah tertentu, tidak bisa diambil."
+        },
+        {
+          "q": "Link Dailymotion mana yang berfungsi?",
+          "a": "Link berbentuk dailymotion.com/video/<id> dan link pendek dai.ly/<id>. ID-nya adalah kode yang diawali huruf x, misalnya x8abc12, jadi dailymotion.com/video/x8abc12 dan dai.ly/x8abc12 membuka video yang sama. Halaman channel atau playlist tidak punya satu ID video, jadi tempel link ke satu video."
+        },
+        {
+          "q": "Bagaimana cara menyalin link Dailymotion dari aplikasi?",
+          "a": "Di aplikasi Dailymotion, buka videonya, ketuk Bagikan, lalu Salin link. Aplikasi menyalin link pendek dai.ly/…, dan link itu langsung bisa dipakai di sini."
+        },
+        {
+          "q": "Apakah bisa dipakai di iPhone dan Android?",
+          "a": "Bisa. Alat ini berjalan di browser iPhone, Android, dan komputer, jadi tidak ada yang perlu dipasang. Di iPhone, Safari menyimpan MP4 ke folder Unduhan di aplikasi File, dan dari sana Anda bisa menyimpannya ke Foto."
+        },
+        {
+          "q": "Bisakah saya menyimpan audionya saja dari video Dailymotion?",
+          "a": "Bisa. Ubah format di samping kotak tempel ke MP3, lalu tempel link-nya, dan kamu mendapatkan suaranya sebagai file MP3. Pilih MP3 lagi pada hasil Dailymotion, dan situs ini mengingatnya untuk link Dailymotion berikutnya di perangkat ini."
+        }
+      ],
+      "featureList": [
+        "Unduh video publik Dailymotion sebagai MP4",
+        "Bekerja dengan link dailymotion.com dan dai.ly",
+        "Pilihan kualitas HD atau Hemat data",
+        "Tanpa login Dailymotion, tanpa ekstensi, tanpa pemasangan",
+        "Pratinjau video sebelum mengunduh",
+        "Simpan suaranya saja sebagai MP3"
+      ],
+      "steps": [
+        {
+          "name": "Salin link Dailymotion",
+          "text": "Buka video di Dailymotion, ketuk Bagikan, lalu salin linknya. Bentuknya seperti dailymotion.com/video/x8abc12 atau dai.ly/x8abc12."
+        },
+        {
+          "name": "Tempel ke kotak",
+          "text": "Tempel link Dailymotion ke kotak di bagian atas halaman ini. Alat membacanya dan menampilkan pratinjau."
+        },
+        {
+          "name": "Pilih kualitas atau format",
+          "text": "Periksa pratinjau, lalu pilih kualitas yang Anda mau."
+        },
+        {
+          "name": "Simpan file",
+          "text": "Simpan ke ponsel atau komputer. Tanpa login dan tanpa aplikasi."
+        }
+      ]
+    },
+    "linkedin-video-downloader": {
+      "brandLabel": "Pengunduh video LinkedIn",
+      "metaTitle": "Unduh Video LinkedIn dari Postingan Publik",
+      "metaDescription": "Unduh video dari postingan publik LinkedIn. Tempel link linkedin.com/posts atau feed/update lalu simpan filenya: gratis, tanpa login, tanpa pasang aplikasi.",
+      "h1": "Unduh Video LinkedIn: Postingan Publik, Tanpa Login",
+      "tagline": "Simpan video dari postingan publik LinkedIn sebagai file yang bisa Anda simpan.",
+      "intro": "Tempel link postingan publik LinkedIn (linkedin.com/posts/…, linkedin.com/feed/update/…, atau link bagikan lnkd.in) dan alat ini membaca video yang dipublikasikan halaman itu sendiri, menampilkan pratinjau, lalu membiarkan Anda menyimpannya. Postingan yang hanya bisa dilihat saat sudah login tidak bisa diambil.",
+      "cards": [
+        {
+          "title": "🎬 Video dari postingan publik",
+          "body": "Saat postingan publik memuat video, alat ini membacanya dari halaman yang mempublikasikannya lalu menyimpannya sebagai file."
+        },
+        {
+          "title": "🔗 Link bagikan juga bisa",
+          "body": "Link postingan, link feed/update, dan link lnkd.in dari opsi Salin link sama-sama dikenali."
+        },
+        {
+          "title": "🚪 Jujur soal batasan",
+          "body": "LinkedIn menampilkan sebagian video hanya kepada anggota yang sudah login. Video itu tidak bisa diambil, dan alat ini menyatakannya, bukan gagal diam-diam."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Bisakah saya mengunduh video LinkedIn apa pun?",
+          "a": "Hanya video di postingan publik yang dipublikasikan halaman itu sendiri. Postingan yang hanya bisa dilihat saat sudah login tidak bisa diambil."
+        },
+        {
+          "q": "Link LinkedIn mana yang berfungsi?",
+          "a": "linkedin.com/posts/…, linkedin.com/feed/update/…, artikel linkedin.com/pulse/… dengan video pembuka, dan link bagikan lnkd.in."
+        },
+        {
+          "q": "Apakah saya perlu akun LinkedIn?",
+          "a": "Tidak. Alat ini tidak pernah meminta login LinkedIn Anda dan tidak memakai akun Anda. Ia hanya membaca apa yang dipublikasikan postingan publik."
+        },
+        {
+          "q": "Mengapa link LinkedIn saya menyatakan video tidak ditemukan?",
+          "a": "Postingan mungkin tidak memuat video, atau LinkedIn hanya menampilkannya kepada anggota yang sudah login. Buka link di jendela peramban tanpa login: jika video tidak terlihat di sana, alat ini juga tidak bisa mengambilnya."
+        },
+        {
+          "q": "Apa yang saya dapat saat berhasil?",
+          "a": "File video yang dipublikasikan postingan, dengan pratinjau lebih dulu. LinkedIn yang menentukan resolusinya, jadi alat ini tidak menawarkan pilihan kualitas."
+        }
+      ],
+      "featureList": [
+        "Unduh video dari postingan publik LinkedIn",
+        "Bekerja dengan link postingan, feed/update, dan lnkd.in",
+        "Tanpa login LinkedIn, tanpa ekstensi, tanpa pemasangan",
+        "Pesan jelas saat postingan memerlukan login",
+        "Pratinjau video sebelum mengunduh"
+      ],
+      "steps": [
+        {
+          "name": "Salin link postingan",
+          "text": "Di postingan, buka menu tiga titik lalu pilih Salin link ke postingan. Bentuk linknya seperti linkedin.com/posts/… atau lnkd.in/…."
+        },
+        {
+          "name": "Tempel ke kotak",
+          "text": "Tempel link LinkedIn ke kotak di bagian atas halaman ini. Alat membacanya dan menampilkan pratinjau."
+        },
+        {
+          "name": "Periksa pratinjau",
+          "text": "Jika postingannya publik dan memuat video, pratinjau muncul. Jika tidak, Anda akan melihat pesan yang menjelaskan alasannya."
+        },
+        {
+          "name": "Simpan file",
+          "text": "Simpan ke ponsel atau komputer. Tanpa login dan tanpa aplikasi."
+        }
+      ]
+    },
+    "telegram-downloader": {
+      "brandLabel": "Pengunduh video Telegram",
+      "metaTitle": "Unduh Video Telegram dari Channel Publik",
+      "metaDescription": "Unduh video atau foto dari postingan channel Telegram publik. Tempel link t.me lalu simpan MP4 atau gambarnya: gratis, tanpa login, tanpa aplikasi.",
+      "h1": "Unduh Video Telegram: Channel Publik, Tanpa Login",
+      "tagline": "Simpan video atau foto dari postingan channel Telegram publik sebagai file yang bisa Anda simpan.",
+      "intro": "Tempel link postingan di channel Telegram publik (t.me/<channel>/<nomor>) dan alat ini akan memprosesnya, menampilkan pratinjau, lalu membiarkan Anda menyimpan klip sebagai MP4 atau foto sebagai gambar. Tanpa akun Telegram, tanpa ekstensi, tanpa instalasi. Obrolan pribadi, grup, dan channel yang tidak publik tidak bisa diambil.",
+      "cards": [
+        {
+          "title": "🎬 Klip disimpan sebagai MP4",
+          "body": "Postingan publik yang berisi klip video diproses menjadi satu file video yang bisa Anda pratinjau dulu lalu simpan."
+        },
+        {
+          "title": "🖼️ Foto dan album",
+          "body": "Postingan dengan satu foto atau album memberi Anda setiap gambar untuk disimpan, tanpa tangkapan layar."
+        },
+        {
+          "title": "🚪 Jujur soal batasan",
+          "body": "Hanya postingan channel publik yang bisa dibaca. Obrolan pribadi, grup, dan channel tidak publik tidak bisa diambil, dan alat ini menyatakannya."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Bisakah saya mengunduh video Telegram apa pun?",
+          "a": "Hanya dari postingan channel publik, yang juga bisa dibuka di t.me/<channel>/<nomor> tanpa masuk akun. Obrolan pribadi, grup, dan channel yang memerlukan undangan tidak bisa diambil."
+        },
+        {
+          "q": "Link Telegram apa yang bisa dipakai?",
+          "a": "Link postingan berbentuk t.me/<channel>/<nomor>, tampilan web t.me/s/<channel>/<nomor>, dan link telegram.me. Link seluruh channel, link undangan, atau link pribadi t.me/c/… bukan satu postingan publik."
+        },
+        {
+          "q": "Apakah saya perlu akun Telegram?",
+          "a": "Tidak. Alat ini tidak pernah meminta login Telegram Anda dan tidak memakai akun Anda. Alat ini hanya membaca apa yang dipublikasikan sebuah postingan publik. Untuk menyimpan video TikTok, Instagram, YouTube, atau X tanpa keluar dari Telegram, kirim tautannya ke bot kami, @SocialDownloaderSpaceBot."
+        },
+        {
+          "q": "Mengapa link Telegram saya gagal diproses?",
+          "a": "Channel mungkin tidak publik, postingan mungkin tidak memuat video atau foto, atau Telegram mungkin tidak menampilkan video yang sangat besar di pratinjau publiknya. Buka link di peramban tanpa login: jika media tidak terlihat di sana, alat ini juga tidak bisa mengambilnya."
+        },
+        {
+          "q": "Apa yang saya dapat jika berhasil?",
+          "a": "File video atau foto yang dipublikasikan postingan, dengan pratinjau lebih dulu. Telegram yang menentukan kualitas, jadi alat ini tidak menawarkan pilihan."
+        }
+      ],
+      "featureList": [
+        "Unduh video dan foto dari postingan channel Telegram publik",
+        "Berfungsi dengan link postingan t.me, t.me/s, dan telegram.me",
+        "Tanpa login Telegram, tanpa ekstensi, tanpa instalasi",
+        "Pesan jelas saat postingan tidak publik",
+        "Pratinjau media sebelum mengunduh"
+      ],
+      "steps": [
+        {
+          "name": "Salin link postingan",
+          "text": "Di Telegram, buka postingan di channel publik, ketuk atau klik kanan, lalu pilih Salin Tautan Postingan. Bentuknya seperti t.me/namachannel/123."
+        },
+        {
+          "name": "Tempel di kotak",
+          "text": "Tempel link di kotak pada bagian atas halaman ini. Alat ini membaca postingan dan menampilkan pratinjau."
+        },
+        {
+          "name": "Periksa pratinjau",
+          "text": "Postingan dengan video menampilkan kliknya. Postingan dengan foto menampilkan setiap gambar, sehingga Anda bisa memilih yang disimpan."
+        },
+        {
+          "name": "Simpan file",
+          "text": "Simpan MP4 atau gambar ke ponsel atau komputer. Tanpa login dan tanpa aplikasi."
+        }
+      ]
+    }
+  }
+}

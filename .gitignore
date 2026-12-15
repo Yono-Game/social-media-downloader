@@ -1,0 +1,55 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# cloudflare (local wrangler state + generated types). Secrets live in .env;
+# a .dev.vars file would make wrangler ignore .env, so this repo has none.
+/.wrangler/
+/.worker-size-check/
+.dev.vars
+cloudflare-env.d.ts
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files. One real file, `.env`, ignored; one sample, committed.
+.env*
+!.env.sample
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# Local tooling scratch
+.zcode/
+.prof/
+.worker-size-check/
+
+# IndexNow plan written before a deploy
+/.indexnow-plan.json
+.ui-shots/

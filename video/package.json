@@ -1,0 +1,24 @@
+{
+  "name": "smd-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Promo films for Social Media Downloader. Its own package and deps; never bundled with the site.",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio",
+    "capture": "node tools/capture.mjs",
+    "beat": "node tools/beat.mjs",
+    "typecheck": "tsc --noEmit",
+    "build": "node tools/render.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "typescript": "7.0.2"
+  }
+}

@@ -1,0 +1,986 @@
+@import 'tailwindcss';
+
+/* Browser surfaces in the palette. In the base layer on purpose: any
+   component's own focus-visible ring or outline-none (utilities layer)
+   still wins, and everything that sets none falls back to this ring
+   instead of no indicator at all. */
+@layer base {
+  :where(a, button, summary, select, [role='button'], [tabindex]):focus-visible {
+    outline: 2px solid rgb(34 211 238 / 0.7);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: rgb(34 211 238 / 0.3);
+    color: #fff;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Ink + Cyan theme. Near-black graphite ground, a single electric-cyan accent,
+   one locked gradient. Replaces the old purple-gradient look.
+--------------------------------------------------------------------------- */
+:root {
+  --base: #08080a;
+  --panel: #101014;
+  --panel-2: #17171d;
+  --line: rgba(255, 255, 255, 0.08);
+  --line-strong: rgba(56, 211, 238, 0.3);
+  --txt: #fafafa;
+  --accent: #22d3ee;
+  --accent-ink: #04171b;
+  --grad: linear-gradient(120deg, #2dd4bf 0%, #22d3ee 42%, #38bdf8 100%);
+}
+
+html,
+body {
+  background-color: var(--base);
+  min-height: 100%;
+}
+
+/* Tailwind v4's preflight resets buttons to `cursor: default`, matching the
+   native control. Nothing on this site is a form widget — every button is a
+   call to action — so the pointer is what people expect. This had been patched
+   by hand with `cursor-pointer` on twelve elements and still missed most of
+   them (the account controls, every toggle, the whole account page). One rule
+   instead. `summary` is here for the same reason: the FAQ's native fallback
+   is a disclosure, and a UA gives it a text cursor. */
+button:not(:disabled),
+[role='button']:not([aria-disabled='true']),
+summary {
+  cursor: pointer;
+}
+
+@theme {
+  --animate-accordion-down: accordion-down 0.2s ease-out;
+  --animate-accordion-up: accordion-up 0.2s ease-out;
+
+  @keyframes accordion-down {
+    from {
+      height: 0;
+    }
+    to {
+      height: var(--radix-accordion-content-height);
+    }
+  }
+
+  @keyframes accordion-up {
+    from {
+      height: var(--radix-accordion-content-height);
+    }
+    to {
+      height: 0;
+    }
+  }
+}
+
+/* Custom line clamp utilities */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ---------------------------------------------------------------------------
+   Interactive background: slow grid pan, a cursor spotlight that lights up the
+   grid lines in the accent hue, plus drifting accent blobs that ease toward the
+   pointer. Pointer offsets (--mx/--my) and spotlight (--px/--py) are set in JS.
+--------------------------------------------------------------------------- */
+.bg-grid {
+  position: absolute;
+  inset: -2px;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+  /* Static grid — panning it repainted a full-screen layer every frame for a
+     44s drift no one could perceive. Pure idle cost, removed. */
+  -webkit-mask-image: radial-gradient(
+    ellipse 90% 70% at 50% 22%,
+    #000 42%,
+    transparent 82%
+  );
+  mask-image: radial-gradient(
+    ellipse 90% 70% at 50% 22%,
+    #000 42%,
+    transparent 82%
+  );
+}
+.bg-grid-hot {
+  position: absolute;
+  inset: -2px;
+  background-image:
+    linear-gradient(to right, rgba(56, 211, 238, 0.5) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 211, 238, 0.5) 1px, transparent 1px);
+  background-size: 48px 48px;
+  /* Only repaints when the cursor moves (mask follows --px/--py) — interactive,
+     not idle cost. No pan needed. */
+  -webkit-mask-image: radial-gradient(
+    220px 220px at var(--px, 50%) var(--py, 40%),
+    #000 0%,
+    transparent 70%
+  );
+  mask-image: radial-gradient(
+    220px 220px at var(--px, 50%) var(--py, 40%),
+    #000 0%,
+    transparent 70%
+  );
+}
+.bg-blob {
+  position: absolute;
+  border-radius: 50%;
+  /* 60px (was 80px): still a soft glow, cheaper to rasterise. Blobs only move
+     when the pointer moves, so there is no idle cost — desktop-only, hidden on
+     phones where .app-bg reproduces the glow statically. */
+  filter: blur(60px);
+  will-change: transform;
+}
+.bg-blob-1 {
+  width: 46rem;
+  height: 46rem;
+  background: rgba(34, 211, 238, 0.16);
+  top: -16rem;
+  left: -12rem;
+  transform: translate(calc(var(--mx, 0) * 40px), calc(var(--my, 0) * 40px));
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.bg-blob-2 {
+  width: 42rem;
+  height: 42rem;
+  background: rgba(45, 212, 191, 0.13);
+  bottom: -18rem;
+  right: -10rem;
+  transform: translate(calc(var(--mx, 0) * -55px), calc(var(--my, 0) * -40px));
+  transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.bg-blob-3 {
+  width: 30rem;
+  height: 30rem;
+  background: rgba(56, 189, 248, 0.12);
+  top: 30%;
+  left: 44%;
+  transform: translate(calc(var(--mx, 0) * 30px), calc(var(--my, 0) * 24px));
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Fine grain to kill gradient banding on the dark ground. */
+.bg-grain {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.045;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ---------------------------------------------------------------------------
+   SURFACE — the one card. Every panel on this site is this class, applied by
+   <Surface> (src/components/Surface.tsx). There is deliberately no second way
+   to draw a card.
+
+   The fill is OPAQUE, and that is the entire point of the class existing. The
+   page ground carries a grid, a grain layer and three blurred accent blobs
+   (.bg-blob-*). Every translucent card fill this site has shipped —
+   bg-white/[0.03], bg-white/[0.04], bg-cyan-400/[0.06], --panel at 88% — let
+   that blob gradient paint straight through the card interior, so a panel read
+   as a smear of cyan light rising off the page instead of a solid object
+   sitting on it. The fix is an opaque fill; keeping the fill in ONE class is
+   what stops the leak from being reintroduced by the next hand-rolled panel.
+
+   Tints are mixed INTO the opaque panel colour, never layered over the page as
+   an alpha film, for the same reason.
+
+   --surface-bg-hover is read by .card-lift / .card-hover below, so a hovered
+   card steps up from its own resting fill instead of every tone snapping to
+   the same grey.
+
+   MUTED TEXT FLOOR: text-white/50 on this fill. Measured against --panel
+   (#101014), white/40 reads 3.82:1 — under the 4.5:1 AA minimum for body text —
+   while /50 reads 5.33:1. Muted copy site-wide was /35–/45 and was raised in
+   one sweep; a new hint line should use /50, not a fresh guess. Deliberately
+   not extracted into a .text-muted class: this stylesheet is unlayered and
+   would outrank the `hover:text-white/80` utility every one of those elements
+   also carries, killing the hover. The one exemption is a disabled control,
+   which must read as unavailable (see DISABLED_BUTTON_CLASS in AccountPanel).
+--------------------------------------------------------------------------- */
+/* Registered so `transition-colors` can actually tween the border between
+   states (the paste bar's idle → focus → error). An unregistered custom
+   property snaps. This is a 1px border colour, not a gradient — nothing like
+   the per-frame conic repaint the old glow ring caused. */
+@property --surface-line {
+  syntax: '<color>';
+  inherits: false;
+  initial-value: rgba(255, 255, 255, 0.08);
+}
+.surface {
+  --surface-bg: var(--panel);
+  --surface-bg-hover: var(--panel-2);
+  /* Border colour goes through a custom property rather than a Tailwind
+     `border-*` utility, because .surface is unlayered CSS and would win over
+     any utility a caller tried to pass in. A card that needs a state colour
+     (the paste bar's error/focus ring) sets --surface-line instead. */
+  --surface-line: var(--line);
+  position: relative;
+  background-color: var(--surface-bg);
+  border: 1px solid var(--surface-line);
+}
+/* A card that sits ON another surface. Two identical fills stacked read flat,
+   and the old answer to that was to make the inner one translucent — which is
+   what let the background through. It steps up one stop instead. */
+.surface-raised {
+  --surface-bg: var(--panel-2);
+  --surface-bg-hover: #1e1e26;
+}
+.surface-accent {
+  --surface-bg: color-mix(in srgb, var(--panel) 94%, #22d3ee);
+  --surface-bg-hover: color-mix(in srgb, var(--panel) 88%, #22d3ee);
+  --surface-line: rgba(34, 211, 238, 0.22);
+}
+.surface-positive {
+  --surface-bg: color-mix(in srgb, var(--panel) 94%, #34d399);
+  --surface-bg-hover: color-mix(in srgb, var(--panel) 88%, #34d399);
+  --surface-line: rgba(52, 211, 153, 0.25);
+}
+
+/* ---------------------------------------------------------------------------
+   Glow card: a .surface plus a slow, low-luminance cyan sheen that glides the
+   perimeter (a single comet with a long faint tail — no bright hot core). A
+   cursor spotlight lifts the surface where the pointer sits. The fill and the
+   border come from .surface; this class only adds the ring and the bloom.
+--------------------------------------------------------------------------- */
+.glow-card {
+  position: relative;
+  /* No background and no border here — .surface owns both, and a glow card is
+     always rendered with it (<Surface glow>). The `--panel 88%` fill this rule
+     used to carry was the biggest single leak: the hero card, the /pro card and
+     the 404 card all showed the blobs through their middle. */
+  /* Static bloom halo: one paint, no per-frame cost, no mask/filter layer. This
+     replaces the old animated drop-shadow on the ring, which forced a per-frame
+     filtered recomposite of a masked layer and blanked the card on weak mobile
+     GPUs (the "disappearing card" bug). */
+  box-shadow: 0 0 24px -6px rgba(34, 211, 238, 0.18);
+}
+/* The ring: <span class="glow-ring"><span class="glow-ring-spin"/></span>,
+   rendered by <Surface glow>. The outer span is masked down to a 1.4px border
+   ring; the inner one holds a STATIC conic gradient and rotates.
+
+   It used to be a ::before whose conic `from` angle (@property --bd) was
+   animated. That regenerates the gradient image every frame: a full repaint, at
+   60fps, forever, on every desktop tab (measured: ~695 paints/s with nobody
+   touching the page, `pnpm perf:idle`). Rotating a fixed gradient about the
+   card's centre draws the same sweep, but a transform runs on the compositor and
+   paints nothing.
+
+   At rest it is hidden and paused, and fades in and runs only under the pointer:
+   even a compositor animation keeps the GPU producing frames. Hidden rather than
+   frozen, because a parked bright arc looks worse than no ring. The base border +
+   box-shadow carry the card at rest, as on phones.
+
+   NO filter here. An animated filter on this masked element forces a per-frame
+   filtered recomposite that drops the layer (blank/black card) on weak mobile
+   GPUs. */
+.glow-card > .glow-ring {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: inherit;
+  padding: 1.4px;
+  overflow: hidden;
+  container-type: size;
+  background: linear-gradient(rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.05));
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.4s ease-out;
+}
+.glow-ring-spin {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  /* W + H is always at least the diagonal, so the square covers the whole ring
+     at every angle, on wide and tall cards alike. */
+  width: calc(100cqw + 100cqh + 4px);
+  aspect-ratio: 1;
+  background: conic-gradient(
+    transparent 0deg,
+    transparent 225deg,
+    rgba(45, 212, 191, 0.04) 265deg,
+    rgba(34, 211, 238, 0.1) 305deg,
+    rgba(34, 211, 238, 0.22) 335deg,
+    rgba(103, 232, 249, 0.42) 352deg,
+    rgba(125, 235, 250, 0.5) 358deg,
+    rgba(103, 232, 249, 0.42) 360deg
+  );
+  transform: translate(-50%, -50%);
+  animation: ring-spin 22s linear infinite paused;
+}
+.glow-card:hover > .glow-ring {
+  opacity: 1;
+}
+.glow-card:hover .glow-ring-spin {
+  animation-play-state: running;
+}
+@keyframes ring-spin {
+  to {
+    transform: translate(-50%, -50%) rotate(360deg);
+  }
+}
+.glow-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0;
+  transition: opacity 0.3s;
+  background: radial-gradient(
+    320px 320px at var(--cx, 50%) var(--cy, 0%),
+    rgba(56, 211, 238, 0.12),
+    transparent 65%
+  );
+}
+.glow-card:hover::after {
+  opacity: 1;
+}
+.glow-card > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* ---------------------------------------------------------------------------
+   Reusable accent pieces.
+--------------------------------------------------------------------------- */
+.text-grad {
+  /* Palindromic ramp, and the size is what makes it visible.
+     `background-size: 260%` used to show only the first 38% of the stops in the
+     resting frame — teal into cyan, no sky, no indigo — so the headline read as
+     one flat colour for everyone who never gets the sweep (touch, low-power,
+     reduced-motion, and every desktop first paint). At 200% the resting frame
+     shows exactly half the ramp, and mirroring the stops puts the full
+     teal -> cyan -> sky -> indigo travel inside that half.
+     200% is also the seamless loop distance: the offset moves by
+     position x (100% - 200%) = -1 element width, so a 200% sweep displaces
+     exactly one tile and wraps with no jump. The old 260%/260% pairing moved
+     2.77 tiles and snapped at the loop. */
+  background: linear-gradient(
+    100deg,
+    #5eead4,
+    #22d3ee,
+    #38bdf8,
+    #818cf8,
+    #38bdf8,
+    #22d3ee,
+    #5eead4
+  );
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  /* Static, on every device. The desktop-only sweep (`text-flow 14s infinite`)
+     repainted the whole text area every frame for as long as the tab was open,
+     the second of two loops that kept an idle desktop tab painting at 60fps. */
+}
+
+/* Loud gradient button: dark ink label for AA contrast on bright cyan.
+   The solid background-color is a fallback: the dark-ink label must stay
+   readable even if the gradient image ever fails to paint. */
+/* The accent ramp as a fill, with no elevation of its own — avatar rings,
+   badges, monograms: anything small enough that a cast glow would read as a
+   smudge rather than a light. `.btn-grad` is this plus the shadow, so the
+   gradient itself is defined once. */
+.grad-fill {
+  background-color: var(--accent);
+  background-image: linear-gradient(120deg, #2dd4bf, #22d3ee, #38bdf8);
+  color: var(--accent-ink);
+}
+
+.btn-grad {
+  background-color: var(--accent);
+  background-image: linear-gradient(120deg, #2dd4bf, #22d3ee, #38bdf8);
+  color: var(--accent-ink);
+  box-shadow:
+    0 10px 30px -8px rgba(34, 211, 238, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+.btn-grad:hover:not(:disabled) {
+  box-shadow:
+    0 14px 38px -8px rgba(34, 211, 238, 0.65),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+/* Quiet secondary button for toggles. */
+.btn-ghost {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--line);
+  color: #cffafe;
+}
+.btn-ghost:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.09);
+  border-color: var(--line-strong);
+}
+
+/* The one destructive button style: closing an account, and confirming it.
+   Outlined rather than filled — a solid red block competes with the accent for
+   attention on a page whose primary action is not deleting anything. */
+.btn-danger {
+  background: rgba(248, 113, 113, 0.08);
+  border: 1px solid rgba(248, 113, 113, 0.35);
+  color: #fca5a5;
+}
+.btn-danger:hover:not(:disabled) {
+  background: rgba(248, 113, 113, 0.16);
+  border-color: rgba(248, 113, 113, 0.6);
+  color: #fecaca;
+}
+
+/* CSS micro-interactions — a drop-in replacement for the old motion.button
+   whileHover:{y:-1} / whileTap:{scale:0.985}. Visually identical (1px rise,
+   ~1.5% press), but pure compositor transform: no JS, no rAF, no library.
+   One shared utility for every primary/ghost/gradient button on the page. */
+.btn-press {
+  transition:
+    transform 0.18s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.3s ease-out,
+    border-color 0.2s ease-out;
+  will-change: transform;
+}
+.btn-press:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+.btn-press:active:not(:disabled) {
+  transform: scale(0.985);
+}
+
+/* One hover language for every card on the site — feature tiles, how-it-works
+   steps, platform links, FAQ panels, Recent rows.
+
+   These used to carry ad-hoc mixes of `hover:` utilities: the feature tiles
+   lifted, the platform links lifted by a different amount with `transition-all`,
+   and the how-it-works steps did nothing at all, so a pointer moving down the
+   page kept getting different answers about what was interactive. Collapsing
+   them onto one class fixes that and puts the tuning in a single place.
+
+   Everything expensive sits behind a hover-capable pointer query. A touch
+   device can never trigger these rules, so it should not pay the cost of the
+   box-shadow paint or carry the extra compositor layer. */
+/* Three primitives, so no surface has to invent its own hover again:
+
+     .card-lift  — a tile that lifts: feature cards, platform links, pills.
+     .card-hover — the same surface treatment with NO movement, for things that
+                   must not shift under the pointer: accordion rows that expand
+                   on click, list rows in a scrolling panel.
+     .icon-lift  — the small platform chips, which are a ring around an icon
+                   rather than a panel, so they take an accent ring and a
+                   smaller rise instead of the full card treatment.
+
+   Neutral control hovers (`hover:bg-white/10` on a close button, the lightbox
+   arrows) are a DIFFERENT language and stay as utilities — they tint a control,
+   they don't pretend to be a card. src/lib/hoverStyles.test.ts enforces the
+   split. */
+.card-hover,
+.card-lift,
+.icon-lift {
+  transition:
+    transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.22s ease-out,
+    border-color 0.22s ease-out,
+    box-shadow 0.22s ease-out;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .icon-lift:hover {
+    transform: translateY(-2px);
+    /* A chip is 40px of icon — an inset pool would have nowhere to land, so the
+       accent is carried by the ring alone. */
+    box-shadow: 0 0 0 1px rgba(34, 211, 238, 0.4);
+  }
+
+  .card-lift:hover {
+    transform: translateY(-3px);
+  }
+
+  .card-hover:hover,
+  .card-lift:hover {
+    /* An OPAQUE panel, not a lighter translucent film. The card sits over the
+       grid and the cyan blobs, and a translucent hover surface let all of that
+       read straight through the card — the label and sub-copy ended up
+       competing with the background instead of standing on the card. Going
+       solid gives the type a stable, dark ground and is what actually makes the
+       hovered tile read as lifted.
+
+       The value comes from the card's own tone (.surface sets it), so an accent
+       or raised card steps up from ITS fill rather than every tone snapping to
+       the same grey on hover. The fallback covers the handful of non-.surface
+       controls that borrow this class. */
+    background-color: var(--surface-bg-hover, var(--panel));
+    border-color: rgba(34, 211, 238, 0.45);
+    /* The accent stays INSIDE the card, matching .glow-card. An outward cyan
+       bloom (the old `0 18px 40px -20px`) lit the page background instead of
+       the card: in a four-across band the halo bled over the neighbours and
+       read as a backdrop effect, not as "this tile is active". So the ring and
+       the light pool are both inset, and the only outward layer is a tight,
+       neutral shadow that carries elevation without tinting anything.
+
+       The pool is deliberately shallow: at `-26px` spread and 0.5 alpha it
+       washed the top of the card — exactly where the icon and the label sit —
+       and dropped their contrast. Pulled tighter and dimmer, it grazes the top
+       edge and leaves the type on clean panel. */
+    box-shadow:
+      inset 0 0 0 1px rgba(34, 211, 238, 0.22),
+      inset 0 14px 30px -24px rgba(34, 211, 238, 0.34),
+      0 8px 18px -14px rgba(0, 0, 0, 0.85);
+  }
+}
+
+/* Touch has no hover state, but a tap should still be acknowledged. */
+.card-lift:active,
+.icon-lift:active {
+  transform: scale(0.99);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card-hover,
+  .card-hover:hover,
+  .icon-lift,
+  .icon-lift:hover,
+  .icon-lift:active,
+  .card-lift,
+  .card-lift:hover,
+  .card-lift:active {
+    transform: none;
+    transition:
+      background-color 0.2s ease-out,
+      border-color 0.2s ease-out;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bg-grid,
+  .bg-grid-hot,
+  .glow-ring-spin {
+    animation: none;
+  }
+  .bg-blob {
+    transition: none;
+  }
+}
+
+/* Skips layout and paint for a whole band until it nears the viewport, which is
+   most of the work a phone does on these long pages. The height is a guess for
+   the scrollbar only: `auto` swaps in the real one once a band has rendered. */
+.defer-render {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 560px;
+}
+
+/* SSR-friendly entrance animations — content stays visible the whole time */
+@keyframes card-enter {
+  from {
+    transform: translateY(14px) scale(0.985);
+    opacity: 0.6;
+  }
+  to {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes fade-in-up {
+  from {
+    transform: translateY(10px);
+    opacity: 0.4;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes soft-fade {
+  from {
+    opacity: 0.5;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Section reveal — the ONLY mechanic for showing/hiding card sections (preview,
+   gallery, status message). Pure compositor (opacity + transform), one-shot on
+   mount via `both`. Unlike framer's height:0→auto it never depends on a JS rAF
+   that mobile image-decoding can starve, so a section is NEVER left invisible or
+   half-open. Under reduced-motion `animation:none` drops the fill entirely and
+   the element renders at its base opacity:1 — visible, not stuck at 0. */
+@keyframes section-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-card-enter {
+  animation: card-enter 650ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 600ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-soft-fade {
+  animation: soft-fade 500ms ease-out both;
+}
+
+.animate-section-in {
+  animation: section-in 220ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Indeterminate download bar — a short segment sweeping the track, used when a
+   download response has no Content-Length so no real percentage is known. */
+@keyframes progress-indeterminate {
+  0% {
+    transform: translateX(-120%);
+  }
+  100% {
+    transform: translateX(420%);
+  }
+}
+.animate-progress-indeterminate {
+  animation: progress-indeterminate 1.1s ease-in-out infinite;
+}
+
+/* In-button download progress (TransferProgress.tsx). The busy button turns
+   into a quiet track, full opacity rather than the dimmed disabled look, and a
+   copy of the gradient fills it from the reading edge. The fill is clipped,
+   not scaled, so its label stays put and only the colour boundary moves. */
+.xfer[data-busy='true'] {
+  background: rgba(255, 255, 255, 0.06);
+  background-image: none;
+  border-color: var(--line);
+  color: #cffafe;
+  box-shadow: inset 0 0 0 1px var(--line);
+  cursor: progress;
+  opacity: 1;
+}
+.xfer-fill {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  clip-path: inset(0 calc(100% - var(--xfer-pct, 0) * 1%) 0 0);
+  transition: clip-path 240ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+[dir='rtl'] .xfer-fill {
+  clip-path: inset(0 0 0 calc(100% - var(--xfer-pct, 0) * 1%));
+}
+/* Waiting for the first byte: one soft light crossing the track, not a
+   bouncing bar. */
+.xfer-sheen {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(34, 211, 238, 0.16),
+    transparent
+  );
+  transform: translateX(-100%);
+  animation: xfer-sheen 1.6s cubic-bezier(0.77, 0, 0.175, 1) infinite;
+  pointer-events: none;
+}
+@keyframes xfer-sheen {
+  to {
+    transform: translateX(100%);
+  }
+}
+/* Two faces in one grid cell. Hiding delays `visibility` until the fade ends
+   so the hidden face's Cancel cannot take focus; showing flips it at once. */
+.xfer-layer {
+  grid-area: 1 / 1;
+  transition:
+    opacity 160ms ease,
+    visibility 0s linear 0s;
+}
+.xfer-layer[data-on='false'] {
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 160ms ease,
+    visibility 0s linear 160ms;
+}
+/* The hand-off to the browser's downloads: the accent, but quieter than the
+   Download button above it, and kept inside its own edge. */
+.xfer-background {
+  background: linear-gradient(180deg, rgba(34, 211, 238, 0.2), rgba(34, 211, 238, 0.08));
+  border: 1px solid rgba(34, 211, 238, 0.4);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  color: #cffafe;
+}
+.xfer-background-icon {
+  transition: transform 160ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+@media (hover: hover) {
+  .xfer-background:hover {
+    border-color: rgba(34, 211, 238, 0.7);
+  }
+  .xfer-background:hover .xfer-background-icon {
+    transform: translateY(2px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .xfer-background-icon {
+    transition: none;
+  }
+  .xfer-sheen {
+    animation: none;
+    opacity: 0;
+  }
+}
+
+/* Modal entrance. Short on purpose: a confirmation is a response to something
+   the user just clicked, so it has to feel like an answer, not a scene. The
+   backdrop and the panel are separate animations because `::backdrop` cannot
+   inherit one. Transform and opacity only, so it composites. */
+@keyframes dialog-in {
+  from {
+    transform: translateY(8px) scale(0.97);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+@keyframes backdrop-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+dialog[open] > .animate-dialog-in {
+  animation: dialog-in 190ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+dialog[open]::backdrop {
+  animation: backdrop-in 190ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-card-enter,
+  .animate-fade-in-up,
+  .animate-soft-fade,
+  .animate-section-in,
+  dialog[open] > .animate-dialog-in,
+  dialog[open]::backdrop {
+    animation: none;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Static ambient gradient — the page ground on EVERY device.
+
+   One paint, no animation, no blur elements, no fixed-attachment, so it costs
+   nothing per frame and never repaints on scroll. Cyan/teal glows pooled near
+   the hero, easing into graphite. On desktop the InteractiveBackground (grid +
+   drifting blobs + cursor spotlight) layers its live motion on top of this; on
+   mobile that field is switched off and this gradient is the whole background —
+   fancy, polished, and free.
+--------------------------------------------------------------------------- */
+.app-bg {
+  background-color: var(--base);
+  background-image:
+    radial-gradient(
+      58rem 34rem at 50% -6rem,
+      rgba(34, 211, 238, 0.16),
+      transparent 62%
+    ),
+    radial-gradient(
+      46rem 34rem at 100% 4rem,
+      rgba(56, 189, 248, 0.1),
+      transparent 58%
+    ),
+    radial-gradient(
+      44rem 34rem at 0% 22rem,
+      rgba(45, 212, 191, 0.11),
+      transparent 58%
+    );
+  background-repeat: no-repeat;
+
+  /* Clearance for the fixed account control (src/components/AccountControl.tsx).
+     Nothing in any page's layout knows that control is there, so the room it
+     needs is reserved once, here, on the wrapper every page already uses —
+     rather than as a top padding each page has to remember to carry.
+
+     Only on small screens: at `sm` the pages already open with `py-16`, which
+     clears the control on its own. On a phone they open with `py-10`, which put
+     the control's lower edge inside the top-right corner of the hero card.
+
+     The safe-area term is what keeps the first card out from under the status
+     bar in an installed iOS app, where `black-translucent` (see the
+     `appleWebApp` metadata) deliberately draws the page behind it. */
+  padding-top: calc(env(safe-area-inset-top, 0px) + 1.75rem);
+}
+
+@media (min-width: 40rem) {
+  .app-bg {
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+}
+
+/* The fixed corner controls' own offsets — the account control top-right, the
+   home button top-left. Fixed elements are positioned against the viewport, so
+   they take the inset themselves; the padding above does nothing for them.
+   `max()` rather than a sum: on every device without a notch the inset is 0 and
+   the control keeps its designed 12px margin.
+
+   One shared class, because the two corners have to agree. They sit on the same
+   line, hide on the same scroll and return together, and when the offsets lived
+   in two places one corner drifted the moment the other was adjusted. */
+.corner-slot {
+  top: max(0.75rem, env(safe-area-inset-top, 0px));
+}
+.corner-slot--right {
+  right: max(0.75rem, env(safe-area-inset-right, 0px));
+}
+.corner-slot--left {
+  left: max(0.75rem, env(safe-area-inset-left, 0px));
+}
+
+/* Auto-hide, phones only.
+   A desktop viewport has room to spare and the controls never cover anything,
+   so they simply stay. A phone does not, so scrolling down takes them away and
+   scrolling up brings them back, unless the reader has pinned the account one.
+
+   `transform` and `opacity` only: this is compositor work, no layout, no paint.
+   The class is set from a ref rather than React state (see usePeekOnScroll in
+   lib/clientEnv), so a scroll never re-renders the tree. It is gated to this
+   media query as well as in the script, so a stale class can never strand a
+   control off-screen on a viewport that was never meant to hide it. */
+@media (max-width: 39.99rem) {
+  .corner-slot {
+    transition:
+      transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+      opacity 0.2s ease-out;
+  }
+  .corner-slot--away {
+    transform: translateY(-160%);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .corner-slot {
+    transition: none;
+  }
+}
+@media (min-width: 40rem) {
+  .corner-slot {
+    top: max(1rem, env(safe-area-inset-top, 0px));
+  }
+  .corner-slot--right {
+    right: max(1rem, env(safe-area-inset-right, 0px));
+  }
+  .corner-slot--left {
+    left: max(1rem, env(safe-area-inset-left, 0px));
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   CAPABILITY-BASED PERFORMANCE GUARD
+
+   We no longer blanket-disable effects by screen width (that punished flagships
+   and tablets). Instead we split effects into two tiers:
+
+   CHEAP (everywhere): one-shot entrance animations, the card's perimeter ring,
+     the static grid, grain, gradient TEXT (frozen), gradient fills. These are
+     one-paint or compositor-only and never cause jank.
+
+   HEAVY (capable devices only): the cursor spotlight grid, the drifting blurred
+     blobs, and the live gradient-text sweep. These continuously re-rasterise full
+     layers every frame. They drop on (a) coarse pointers via @media(hover:none)
+     — a touch screen can't use a cursor effect anyway, and (b) low-power-flagged
+     devices (the head script in layout.tsx sets .low-power on ≤4 cores / ≤4GB
+     RAM / Save-Data / slow net). A powerful desktop or tablet keeps the lot.
+
+   The result: a poor phone gets the full static look (fancy, no jank), and a
+   capable device loses nothing. No animation is removed from any tier.
+--------------------------------------------------------------------------- */
+
+/* Touch devices can't use pointer-driven effects — drop the spotlight layer and
+   the blob-follow (both are cursor-reactive). The blobs' static glow lives on
+   via .app-bg, so the look is unchanged. */
+@media (hover: none) {
+  .bg-blob,
+  .bg-grid-hot {
+    display: none !important;
+  }
+  /* Remove the perimeter sweep entirely on touch. A touch screen has no hover to
+     reveal it, and an extra masked layer is memory a weak mobile GPU can use
+     elsewhere. Merely freezing it parked the gradient's bright 352–360° stop at
+     the top edge, leaving a weird static hairline segment. Dropping the layer is
+     cleaner: the card keeps its base `border` + soft `box-shadow` bloom, so it
+     still reads as a defined, premium card — just without the moving ring. */
+  .glow-ring {
+    display: none !important;
+  }
+  /* A full-screen mix-blend-mode: overlay layer forces a blend pass on every
+     composite (and on every scroll repaint). At 0.045 opacity the grain is
+     imperceptible on a phone screen — drop the whole layer on touch. */
+  .bg-grain {
+    display: none !important;
+  }
+}
+
+/* Low-power flag (≤4 cores / ≤4GB RAM / Save-Data / slow net): drop the perimeter
+   sheen and the cursor-reactive layers. The one-shot entrance animations stay — they're cheap and compositor-only.
+   Capable devices are untouched. */
+.low-power .bg-blob,
+.low-power .bg-grid-hot,
+/* On a flagged weak device strip the static full-screen layers too: the masked
+   grid holds a viewport-sized rasterised layer in memory, and the grain adds a
+   blend pass. The .app-bg radial gradient alone carries the look — one paint,
+   no extra layers. */
+.low-power .bg-grid,
+.low-power .bg-grain {
+  display: none !important;
+}
+/* Same as touch: drop the sheen layer, don't just freeze it (a parked bright
+   arc looks worse than no ring). Base border + box-shadow carry the card. */
+.low-power .glow-ring {
+  display: none !important;
+}
+
+/* Arabic is a joined script: tracking pulls the letters of a word apart. */
+:lang(ar) [class*='tracking-'] {
+  letter-spacing: 0;
+}
+
+/* A supporter's page, before paint: free-only elements (the "free, no limits"
+   hero line, support panel, nudges, the promo slot's reserved box) are never
+   painted, instead of painted and then pulled out from under the paste bar.
+   The mark is set by the head script in src/lib/proFlag.ts. */
+html[data-pro] [data-free-only] {
+  display: none !important;
+}
+/* The other half: supporter-only elements live in the static HTML too, so they
+   are present from the first paint instead of arriving and pushing the page. */
+html:not([data-pro]) [data-pro-only] {
+  display: none !important;
+}
+/* Recent's box before hydration, at the height it last rendered at. The head
+   script in src/lib/recentReserve.ts sets the mark and --recent-h. */
+html:not([data-recent]) [data-recent-slot] {
+  display: none !important;
+}
