@@ -193,10 +193,6 @@ clicks.
 Sponsor lines in this README end on their own date: `pnpm sponsors:expire`
 removes an expired one, and CI runs it daily.
 
-<!-- sponsor:proxy-seller until=2026-12-13T12:00:00Z -->
-[Proxy-Seller](https://proxy-seller.com/?partner=YCKV39B16YFQUX) sponsors this month: residential, mobile, ISP and datacenter proxies with HTTP(S) and SOCKS5. Code `SMD15` takes 15% off.
-<!-- /sponsor:proxy-seller -->
-
 **Support it yourself.** Supporting is a donation: $5 a month, $50 for a year,
 or $99 once for life. [Email booogado@gmail.com](mailto:booogado@gmail.com?subject=Downloader%20supporter%20%E2%80%94%20Any%20plan) and the reply has how to pay.
 The extras (batch queue, ZIP bundling, priority resolve, no sponsor card) are
